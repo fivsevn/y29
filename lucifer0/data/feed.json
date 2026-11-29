@@ -8346,9 +8346,781 @@
       "kind": "guest",
       "sourceWork": "",
       "inFollowing": false
+    },
+    {
+      "id": "guest-02a5122e778523ce",
+      "handle": "guest_5ac31ef33be41009943f",
+      "name": "elle_2953",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-37a7550f53851d80",
+      "handle": "guest_0eb8e4dfd6fcf980176b",
+      "name": "3200小椰",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-96650f3251b6cd36",
+      "handle": "guest_6bd4a4b2bbf57d0fb4b7",
+      "name": "5086慢半步",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-8de28d3f13ec6cd9",
+      "handle": "guest_4b01b4ebcdc12e47655e",
+      "name": "R.1129",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-977c067489e8545a",
+      "handle": "guest_84f29c2efa3883b86c36",
+      "name": "Mio6686",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-290f16fefe377fb4",
+      "handle": "guest_d897c0d2b6315299d8ca",
+      "name": "4113咸鱼",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-9766621831ee677b",
+      "handle": "guest_c1e29e94099060ce5a2e",
+      "name": "6712一颗豆",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-6fa13661b7efbdc6",
+      "handle": "guest_1e41b6e9eafff94e8a04",
+      "name": "818Haku",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-95657f699a12b7cd",
+      "handle": "guest_1939af77cc0d83c11f72",
+      "name": "8979阿迟",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-7d4f6310ef0c799c",
+      "handle": "guest_590bc0da742cdb27e2ff",
+      "name": "9623团团",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-bf29c5680d01319b",
+      "handle": "guest_d940d7eb56ae2d52689c",
+      "name": "石头_862",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-d0e9f6aed685df35",
+      "handle": "guest_6cd59d9cb6067312588d",
+      "name": "阿敏5599",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-5c5d8011beb8cf4e",
+      "handle": "guest_2520397d3cacbb8d14d3",
+      "name": "Jun1499",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-9f27d0bb8ddecb71",
+      "handle": "guest_568602eddbcfb3db2732",
+      "name": "3964路人甲",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-87101190f17ad834",
+      "handle": "guest_886e4e361616e95e6cf6",
+      "name": "kiwi8652",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-a6bf431cf3762a78",
+      "handle": "guest_786fb2c056f62c836af9",
+      "name": "小青307",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-3e7fcfc819888042",
+      "handle": "guest_6a8de042030a6745ac29",
+      "name": "3884aya_",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-878cfd65d226d33a",
+      "handle": "guest_71230d33563a6c1cbf40",
+      "name": "Mio_5019",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-3e9a22dc5b3d7ce6",
+      "handle": "guest_a14cef2a48239bc6e544",
+      "name": "晴_1092",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-67968df699147703",
+      "handle": "guest_1dd2c319f8c102206ba6",
+      "name": "7771晴",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-b108fa05c9c6dc03",
+      "handle": "guest_f86f5957bfbd5ede89f0",
+      "name": "aya__3852",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
     }
   ],
   "posts": [
+    {
+      "id": "l0-20261129040712-8d964ffd-count",
+      "author": "guest-7d4f6310ef0c799c",
+      "createdAt": "2026-11-29T03:58:13.375Z",
+      "replyTo": "l0-20261129040712-8d964ffd-a93a366e1600",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "9623团团"
+      },
+      "text": "我数着是 30 个变更集，合起来 38 处修改。这个量我还不会叫它“大规模导入”，不过这种开头确实不大好。我去其中一个变更集底下问问，也让对方来看看大家在争什么。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-553c4ccb5a39",
+      "author": "guest-37a7550f53851d80",
+      "createdAt": "2026-11-29T03:44:00.300Z",
+      "replyTo": null,
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "3200小椰"
+      },
+      "text": "Rivulet，安卓上的开源 RSS 阅读器，订阅内容优先存在本机。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-done",
+      "author": "guest-02a5122e778523ce",
+      "createdAt": "2026-11-29T03:34:04.254Z",
+      "replyTo": "l0-20261129040712-8d964ffd-samebug",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "elle_2953"
+      },
+      "text": "你再点点看？我这边刚才碰运气按了一次，升过去了。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-later",
+      "author": "guest-02a5122e778523ce",
+      "createdAt": "2026-11-29T03:18:10.488Z",
+      "replyTo": "l0-20261129040712-8d964ffd-upstream",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "elle_2953"
+      },
+      "text": "嗯，我猜的也是那边，一看见报错又不太敢信自己。那就晚点再试，谢谢。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-unwanted",
+      "author": "guest-d0e9f6aed685df35",
+      "createdAt": "2026-11-29T03:11:32.090Z",
+      "replyTo": "l0-20261129040712-8d964ffd-spam",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "阿敏5599"
+      },
+      "text": "偏偏我介意的就是这个。就算它碰巧全填对了，以后每次也得别人去查，谁乐意给它收拾？"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-spam",
+      "author": "guest-bf29c5680d01319b",
+      "createdAt": "2026-11-29T03:08:56.090Z",
+      "replyTo": "l0-20261129040712-8d964ffd-script",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "石头_862"
+      },
+      "text": "我也觉得措辞像机器写的。但我烦的是一看见这个味儿，就连营业时间到底对不对也懒得看，张口就是垃圾。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-sugar",
+      "author": "guest-6fa13661b7efbdc6",
+      "createdAt": "2026-11-29T02:48:59.187Z",
+      "replyTo": "l0-20261129040712-8d964ffd-67e5df42fbea",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "818Haku"
+      },
+      "text": "爆个玉米都得腾块台面供着一台机器，卖机器的当然这么说。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-date",
+      "author": "guest-bf29c5680d01319b",
+      "createdAt": "2026-11-29T02:30:03.375Z",
+      "replyTo": "l0-20261129040712-8d964ffd-script",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "石头_862"
+      },
+      "text": "不只编辑少，注册日期也近。资料页上写的是 11 月 27 日。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-samebug",
+      "author": "visitor-pi-upper",
+      "createdAt": "2026-11-29T02:28:31.254Z",
+      "replyTo": "l0-20261129040712-8d964ffd-01193dc3db39",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "text": "我这儿也不行。刚试的，又白等一趟。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-script",
+      "author": "guest-5c5d8011beb8cf4e",
+      "createdAt": "2026-11-29T02:27:49.375Z",
+      "replyTo": "l0-20261129040712-8d964ffd-a93a366e1600",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "Jun1499"
+      },
+      "text": "数量小我倒没意见。我不信的是这些营业时间真是一家一家手填的。一个刚开始改图的人，每条说明都齐整成这样，连逗号都在一个地方。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-upstream",
+      "author": "visitor-theta-upper",
+      "createdAt": "2026-11-29T02:23:04.254Z",
+      "replyTo": "l0-20261129040712-8d964ffd-01193dc3db39",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "text": "照你说的，是到仓库那一步才断的吧。那我会先等一等再试，重装相册怪折腾的。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-01193dc3db39",
+      "author": "guest-02a5122e778523ce",
+      "createdAt": "2026-11-29T02:21:06.254Z",
+      "replyTo": null,
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "elle_2953"
+      },
+      "text": "旧笔记本跑 YunoHost 12.1.43。今天提示我把 Piwigo 从 16.4.0~ynh1 升到 16.5.0~ynh1，才开了个头就停了。看日志像是仓库连不上，我又怕自己看错。最烦这种，机器都搬出来了，还不知道该动它还是该等。也有人卡这儿吗？"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-fast",
+      "author": "guest-3e7fcfc819888042",
+      "createdAt": "2026-11-29T02:12:43.689Z",
+      "replyTo": "l0-20261129040712-8d964ffd-tv",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "3884aya_"
+      },
+      "text": "这么快就到你手上啦！"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-tv",
+      "author": "visitor-iota",
+      "createdAt": "2026-11-29T01:56:27.689Z",
+      "replyTo": "l0-20261129040712-8d964ffd-d2b8c6e0f95d",
+      "likes": 7,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/11/l0-20261129040712-8d964ffd-d2b8c6e0f95d/media/box.webp",
+          "alt": "电视旁立着一张冬景卡，雪地里的信箱是红色的"
+        }
+      ],
+      "text": "轮到我收啦。这张第一眼真像窗户外头下雪，拿近了才看出是卡。我把它立在电视边上了，黑屏的时候那点红更好看。谢谢你！"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-social",
+      "author": "guest-5c5d8011beb8cf4e",
+      "createdAt": "2026-11-29T01:29:52.375Z",
+      "replyTo": "l0-20261129040712-8d964ffd-tools",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "Jun1499"
+      },
+      "text": "框再大也拦不住人乱填。大家现在追问的是他改之前和谁商量过，这事换个编辑器就能解决了？"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-surprise",
+      "author": "guest-3e9a22dc5b3d7ce6",
+      "createdAt": "2026-11-29T01:26:27.737Z",
+      "replyTo": "l0-20261129040712-8d964ffd-cover",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "晴_1092"
+      },
+      "text": "是给还没收到的人留个惊喜啦。我画的也没两张完全一样，可有四张一看就知道是一套。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-cover",
+      "author": "guest-3e7fcfc819888042",
+      "createdAt": "2026-11-29T01:08:08.737Z",
+      "replyTo": "l0-20261129040712-8d964ffd-hidden",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "3884aya_"
+      },
+      "text": "等一下，遮图是规定，还是怕别人提前看到？我寄出去的每张都不一样，我倒不介意先看。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-words",
+      "author": "guest-b108fa05c9c6dc03",
+      "createdAt": "2026-11-29T01:07:04.737Z",
+      "replyTo": "l0-20261129040712-8d964ffd-tree",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "aya__3852"
+      },
+      "text": "我先看见树，再放大才开始读字。最下面那行伸出去的两头，刚好是两根树枝。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-tree",
+      "author": "guest-67968df699147703",
+      "createdAt": "2026-11-29T01:04:22.737Z",
+      "replyTo": "l0-20261129040712-8d964ffd-d2b8c6e0f95d",
+      "likes": 10,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/11/l0-20261129040712-8d964ffd-d2b8c6e0f95d/media/tree.webp",
+          "alt": "信封旁的浅色贺卡用一行行绿字排成树，旁边散着星星贴纸"
+        }
+      ],
+      "guest": {
+        "name": "7771晴"
+      },
+      "text": "我那张昨天就到了，大概因为寄得近。拆开才发现树枝是一行一行字排的，信封角里还有两颗星星贴纸，差点让我连信封一起扔了。谢谢！"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-hidden",
+      "author": "guest-878cfd65d226d33a",
+      "createdAt": "2026-11-29T01:02:54.737Z",
+      "replyTo": "l0-20261129040712-8d964ffd-d2b8c6e0f95d",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [
+        {
+          "src": "assets/emotes/l0/speechless.webp",
+          "alt": "L0抬眼向上看，嘴边有一团呼气线。",
+          "kind": "emote",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "Mio_5019"
+      },
+      "text": "我已经收到两张了！正准备发才发现自己又忘了怎么把图先遮起来。每回都在这一步干瞪眼。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-d2b8c6e0f95d",
+      "author": "guest-a6bf431cf3762a78",
+      "createdAt": "2026-11-29T01:01:52.737Z",
+      "replyTo": null,
+      "likes": 6,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/11/l0-20261129040712-8d964ffd-d2b8c6e0f95d/media/gallery.webp",
+          "alt": "第五轮圣诞卡互寄收件展示，米色卡面上印着三株绿树"
+        }
+      ],
+      "guest": {
+        "name": "小青307"
+      },
+      "text": "第五轮圣诞卡互寄，收到的往这儿贴！我想看看同一批寄出去的卡，先到的是哪一张。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-film",
+      "author": "guest-8de28d3f13ec6cd9",
+      "createdAt": "2026-11-29T00:57:27.187Z",
+      "replyTo": "l0-20261129040712-8d964ffd-67e5df42fbea",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/11/l0-20261129040712-8d964ffd-67e5df42fbea/media/cinema.webp",
+          "alt": "影厅点单页写着焦糖小桶二十九元，加一元升级大桶"
+        },
+        {
+          "src": "assets/emotes/l0/flat.webp",
+          "alt": "L0趴下伸舌头，头上有一圈弯线。",
+          "kind": "emote",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "R.1129"
+      },
+      "text": "我恨这个加一块。买小桶觉得亏，抱个大桶又觉得上当，手倒是已经点上了。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-manual",
+      "author": "guest-d0e9f6aed685df35",
+      "createdAt": "2026-11-28T22:59:17.375Z",
+      "replyTo": "l0-20261129040712-8d964ffd-a93a366e1600",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "阿敏5599"
+      },
+      "text": "“手动 API 编辑”，这什么说法。头一次来画地图的人，怎么就刚巧挑了这条路？我一看这措辞就烦，第一反应是全撤了。也可能是我看什么都像机器写的。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-tools",
+      "author": "guest-9f27d0bb8ddecb71",
+      "createdAt": "2026-11-28T22:55:33.375Z",
+      "replyTo": "l0-20261129040712-8d964ffd-a93a366e1600",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "3964路人甲"
+      },
+      "text": "要是一次改好几家的营业时间，编辑框先弹出来问一句“这些时间从哪来的”，会不会比一群人事后猜强点？"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-a93a366e1600",
+      "author": "guest-95657f699a12b7cd",
+      "createdAt": "2026-11-28T22:53:21.375Z",
+      "replyTo": null,
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "8979阿迟"
+      },
+      "text": "有人看过瑞士地图上刚改的那批商店营业时间吗？连续好几家，改的又都是同一栏。我越看越像是成批填进去的，翻了半天没找到之前讨论的地方。要是早就说过，麻烦指一下。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-kettle",
+      "author": "guest-290f16fefe377fb4",
+      "createdAt": "2026-11-28T22:09:49.187Z",
+      "replyTo": "l0-20261129040712-8d964ffd-67e5df42fbea",
+      "likes": 7,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/11/l0-20261129040712-8d964ffd-67e5df42fbea/media/poll.webp",
+          "alt": "家庭投票里买一台得一票，先翻出华夫饼机得五票"
+        }
+      ],
+      "guest": {
+        "name": "4113咸鱼"
+      },
+      "text": "还买？我们家上回投票就一个人要买，那人连华夫饼机放哪儿都不记得了。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-lid",
+      "author": "guest-96650f3251b6cd36",
+      "createdAt": "2026-11-28T21:58:19.187Z",
+      "replyTo": "l0-20261129040712-8d964ffd-shaker",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "5086慢半步"
+      },
+      "text": "没有，爆的那口挺干净。要洗的是我后来单独熬糖那口。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-shaker",
+      "author": "guest-9766621831ee677b",
+      "createdAt": "2026-11-28T21:43:46.187Z",
+      "replyTo": "l0-20261129040712-8d964ffd-67e5df42fbea",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [
+        {
+          "src": "assets/emotes/l0/doubt.webp",
+          "alt": "L0双臂交叉，眯眼看向一侧。",
+          "kind": "emote",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "6712一颗豆"
+      },
+      "text": "锅也挺冤的，明明是自己把糖粘住了，怎么最后挨钢丝球的又是它。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-hard",
+      "author": "guest-977c067489e8545a",
+      "createdAt": "2026-11-28T21:20:23.187Z",
+      "replyTo": "l0-20261129040712-8d964ffd-67e5df42fbea",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "Mio6686"
+      },
+      "text": "我在家里吃最烦的是最后那一把，手一抄全倒嘴里，然后总有一粒根本没爆开。它混进去的时候怎么一声不吭的。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-67e5df42fbea",
+      "author": "guest-96650f3251b6cd36",
+      "createdAt": "2026-11-28T21:18:15.187Z",
+      "replyTo": null,
+      "likes": 8,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "5086慢半步"
+      },
+      "text": "锅盖终于顶起来了，满满一锅爆米花。刚才那条“没机器你还想吃焦糖的”是谁说的，出来洗锅。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-off",
+      "author": "visitor-chi",
+      "createdAt": "2026-11-28T16:18:35.890Z",
+      "replyTo": "l0-20261129040712-8d964ffd-windows",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "text": "那先关一下格式化插件再撤一次呢？这种东西能动编辑器的撤销记录。具体到你装的这个，我没用过。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-order",
+      "author": "baiyanyan",
+      "createdAt": "2026-11-28T16:16:10.890Z",
+      "replyTo": "l0-20261129040712-8d964ffd-windows",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "text": "它那个实验性的代码排序折腾过我，存一下，几段代码的位置都变了。你看看这项开没开，我后来给它关了。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-windows",
+      "author": "guest-87101190f17ad834",
+      "createdAt": "2026-11-28T16:15:44.890Z",
+      "replyTo": "l0-20261129040712-8d964ffd-os",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "kiwi8652"
+      },
+      "text": "Windows 11。我装了 gd-script-formatter，系统里没找着跟撤销撞上的快捷键。刚发帖忘了说插件。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-suspect",
+      "author": "guest-87101190f17ad834",
+      "createdAt": "2026-11-28T16:15:39.890Z",
+      "replyTo": "l0-20261129040712-8d964ffd-cf3decf26b21",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "kiwi8652"
+      },
+      "text": "看着是有点像格式化插件。还不能说准。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-os",
+      "author": "visitor-upsilon-upper",
+      "createdAt": "2026-11-28T16:13:49.890Z",
+      "replyTo": "l0-20261129040712-8d964ffd-cf3decf26b21",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "text": "我按了一下没跳。你用什么系统和键盘？光知道版本，猜不到是编辑器自己跳还是别处也占着这组快捷键。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-cf3decf26b21",
+      "author": "guest-87101190f17ad834",
+      "createdAt": "2026-11-28T16:12:52.890Z",
+      "replyTo": null,
+      "likes": 6,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "kiwi8652"
+      },
+      "text": "Godot 4.7.1 的脚本编辑器是不是跟我过不去？按一次 Ctrl+Z，光标先蹿到文件第一行，什么也没撤掉。再按一次它才回去把字改掉。我要撤五处，就看它上下蹦十趟。也有人这样吗？"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-362dcfdb73e0",
+      "author": "visitor-upsilon-upper",
+      "createdAt": "2026-11-28T15:59:56.247Z",
+      "replyTo": null,
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "text": "桌子擦干净了，抹布上粘着最后一个胜利点。就这还跟我说全数过了。"
+    },
+    {
+      "id": "l0-20261129040712-8d964ffd-0584eec49fab",
+      "author": "visitor-upsilon-upper",
+      "createdAt": "2026-11-28T15:59:50.597Z",
+      "replyTo": null,
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "text": "Wwwet，一个在浏览器里用的客户端，支持 WebAuthn、SSH 和 ET。"
+    },
     {
       "id": "l0-20261128155949-fcc99114-four",
       "author": "guest-18283e6036170720",
@@ -23217,6 +23989,31 @@
     }
   ],
   "thumbnails": {
+    "posts/2026/11/l0-20261129040712-8d964ffd-d2b8c6e0f95d/media/box.webp": {
+      "src": "data/thumbnails/50a7b5e0ae2c9ff5d280661a919bbcb0050942ce5bf24828317afed2b6d9c436.webp",
+      "width": 238,
+      "height": 320
+    },
+    "posts/2026/11/l0-20261129040712-8d964ffd-d2b8c6e0f95d/media/tree.webp": {
+      "src": "data/thumbnails/10933db2569592cd96234d6d6d26086828836a94877d9ba8feb5dc271154a138.webp",
+      "width": 238,
+      "height": 320
+    },
+    "posts/2026/11/l0-20261129040712-8d964ffd-d2b8c6e0f95d/media/gallery.webp": {
+      "src": "data/thumbnails/df460e6a6cb04b9804ef395ae882431a018e6572f8579fc9269c8c29916aa343.webp",
+      "width": 252,
+      "height": 320
+    },
+    "posts/2026/11/l0-20261129040712-8d964ffd-67e5df42fbea/media/cinema.webp": {
+      "src": "data/thumbnails/59c7876f6cc01c9995bfae538aa4ae05f9d0863070b2be1c6bc8127890611aa5.webp",
+      "width": 304,
+      "height": 320
+    },
+    "posts/2026/11/l0-20261129040712-8d964ffd-67e5df42fbea/media/poll.webp": {
+      "src": "data/thumbnails/4f232d5fddbc46c805888671bcff36737fb8a403c4eee9308b1025d48f630579.webp",
+      "width": 320,
+      "height": 215
+    },
     "posts/2026/11/l0-20261128155949-fcc99114-7aad1b671c75/media/clips.webp": {
       "src": "data/thumbnails/fc148ca945530d400dbb5c710de9fe10158475a95321be93a2583837b98c627e.webp",
       "width": 239,
