@@ -8934,9 +8934,588 @@
       "kind": "guest",
       "sourceWork": "",
       "inFollowing": false
+    },
+    {
+      "id": "guest-dc286a26bed2da11",
+      "handle": "guest_216c7f8ce87058571e1f",
+      "name": "sora1876",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-fb966423938ef30a",
+      "handle": "guest_da803f7810dd11f208d3",
+      "name": "9171aya_",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-4fb3782ca48e2b1d",
+      "handle": "guest_f2f964b10bf4e5f6df14",
+      "name": "R.3169",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-a308a5e40ffee14e",
+      "handle": "guest_3cac41ffea2196687d55",
+      "name": "8522名字没想好",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-441dd573e81a4bc4",
+      "handle": "guest_3e321779133b1868d5a9",
+      "name": "拾柒2989",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-7f36f3ad8fd2cfe3",
+      "handle": "guest_058670208a1f4b661d3d",
+      "name": "YY_3867",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-e49847db9b6c6a4b",
+      "handle": "guest_4cfb2da9778c69d4dfa9",
+      "name": "Haku8148",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-b4c37a9873c89fcc",
+      "handle": "guest_251003198c6c9f9299ab",
+      "name": "6806圆圆",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-940bcd749de1d81e",
+      "handle": "guest_327ba9f97e0b833ad002",
+      "name": "2115米粒",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-5b7ee979b40c4cf4",
+      "handle": "guest_79a0d82b2de0bdc15461",
+      "name": "木木5039",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-830855ed448035ab",
+      "handle": "guest_a1508bfa6b8d8489a6f9",
+      "name": "4852一一",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-fabf249ae72d09e2",
+      "handle": "guest_866f8eaf930cf915ad4b",
+      "name": "sora_7780",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-cce260b91471be54",
+      "handle": "guest_ee5484cb2c4bc7b2e92d",
+      "name": "6736n7",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-266245e525bcd931",
+      "handle": "guest_c3b66cece50083982413",
+      "name": "8433elle",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-fedfc7cc24b2a73d",
+      "handle": "guest_ff6053a718376b9d4b22",
+      "name": "ququ6545",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-c7b2c1fba418f3eb",
+      "handle": "guest_4d70dc83693d681d8e8e",
+      "name": "七号_2816",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-a8e2229712372201",
+      "handle": "guest_9b04b0bcfe08368423b8",
+      "name": "7063林檎",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-7eba416c4828ea56",
+      "handle": "guest_6179aea7ee96983b2fd8",
+      "name": "lea2872",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-b79827d29540df62",
+      "handle": "guest_796c6b7b3fc621cca449",
+      "name": "木木_5776",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
     }
   ],
   "posts": [
+    {
+      "id": "l0-20261130040035-91b15442-door",
+      "author": "guest-cce260b91471be54",
+      "createdAt": "2026-11-30T02:59:36.267Z",
+      "replyTo": "l0-20261130040035-91b15442-c54f1abc3600",
+      "likes": 9,
+      "canon": "derivative",
+      "media": [
+        {
+          "src": "assets/emotes/l0/leave.webp",
+          "alt": "L0向一旁迈步，回头看，身后有几条速度线。",
+          "kind": "emote",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "6736n7"
+      },
+      "text": "门锁着算客气的。我那盘每次点继续，门口有个人就要跟我道一次别。第一次还挺舍不得他的，后来只要看见他站起来，我就往回跑。"
+    },
+    {
+      "id": "l0-20261130040035-91b15442-game",
+      "author": "guest-266245e525bcd931",
+      "createdAt": "2026-11-30T02:58:23.267Z",
+      "replyTo": "l0-20261130040035-91b15442-c54f1abc3600",
+      "likes": 8,
+      "canon": "derivative",
+      "media": [
+        {
+          "src": "assets/emotes/l0/speechless.webp",
+          "alt": "L0抬眼向上看，嘴边有一团呼气线。",
+          "kind": "emote",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "8433elle"
+      },
+      "text": "还有人说你可以再玩一遍。是啊，留给我一百个小时，我还能把厨房的凳子按颜色排两遍呢。游戏肯记得我拿了几个成就，怎么连我回家开个门都记不住。"
+    },
+    {
+      "id": "l0-20261130040035-91b15442-c54f1abc3600",
+      "author": "guest-fabf249ae72d09e2",
+      "createdAt": "2026-11-30T02:57:29.267Z",
+      "replyTo": null,
+      "likes": 11,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "sora_7780"
+      },
+      "text": "我们几个打完同一个单机游戏，有人问下一部什么时候出。我就想知道片尾字幕滚完，凭什么一按“继续”，我又站在最终任务门口？房子好不容易攒钱布置好了，我还把厨房那张歪桌子掉了个头，就等忙完了能回去看一眼。现在路过，门上还挂着旧锁。群里有人说开发组肯定把东西留给以后卖的内容了。这我倒没证据，可一想到最后一次出门时我居然还顺手带了门，就好气。"
+    },
+    {
+      "id": "l0-20261130040035-91b15442-fish",
+      "author": "visitor-lambda-upper",
+      "createdAt": "2026-11-30T02:26:57.015Z",
+      "replyTo": "l0-20261130040035-91b15442-686e74c79d44",
+      "likes": 8,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/11/l0-20261130040035-91b15442-686e74c79d44/media/herring.webp",
+          "alt": "纸托里的鲱鱼面包夹着碎洋葱和酸黄瓜，后面是运河"
+        }
+      ],
+      "text": "我惦记的倒是街边这个。面包一掰，里头是鲱鱼、碎洋葱和酸黄瓜。搜 Broodje Haring 就能认出来。"
+    },
+    {
+      "id": "l0-20261130040035-91b15442-scrap",
+      "author": "visitor-omicron-upper",
+      "createdAt": "2026-11-30T01:20:13.672Z",
+      "replyTo": "l0-20261130040035-91b15442-f07725764c14",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "text": "我也试了半天，跟你那版比一点长进都没有，白折腾。图就不贴了。"
+    },
+    {
+      "id": "l0-20261130040035-91b15442-a80e0bb9af84",
+      "author": "guest-830855ed448035ab",
+      "createdAt": "2026-11-30T01:11:00.438Z",
+      "replyTo": null,
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "4852一一"
+      },
+      "text": "有人在学校课程以外自己考过日语 GCSE 吗？我想明年或者后年考，搜来搜去，还是没弄明白到底要满足什么条件才能报。"
+    },
+    {
+      "id": "l0-20261130040035-91b15442-knit",
+      "author": "guest-5b7ee979b40c4cf4",
+      "createdAt": "2026-11-30T00:08:49.118Z",
+      "replyTo": "l0-20261130040035-91b15442-958bc71a4699",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "木木5039"
+      },
+      "text": "侧边那段要是实在算不出来，要不要试试隔几行收几针？轮廓会比较好看出来。也有能选“下摆”的引返计算器，不过那个我自己没用过。"
+    },
+    {
+      "id": "l0-20261130040035-91b15442-thanks",
+      "author": "guest-7f36f3ad8fd2cfe3",
+      "createdAt": "2026-11-29T22:26:57.015Z",
+      "replyTo": "l0-20261130040035-91b15442-museum",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "YY_3867"
+      },
+      "text": "记下了！我先去看看梵高那家的票。0[·‿·]"
+    },
+    {
+      "id": "l0-20261130040035-91b15442-tram",
+      "author": "guest-b4c37a9873c89fcc",
+      "createdAt": "2026-11-29T22:12:16.015Z",
+      "replyTo": "l0-20261130040035-91b15442-686e74c79d44",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "6806圆圆"
+      },
+      "text": "我那趟最值的是电车日票。白天走累了就搭一段，晚上再坐船看运河，窗子里亮灯以后跟白天完全两样。吃荷兰菜可以看看 De Blauwe Hollander。"
+    },
+    {
+      "id": "l0-20261130040035-91b15442-museum",
+      "author": "guest-e49847db9b6c6a4b",
+      "createdAt": "2026-11-29T22:01:30.015Z",
+      "replyTo": "l0-20261130040035-91b15442-686e74c79d44",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "Haku8148"
+      },
+      "text": "国立博物馆和梵高博物馆我都喜欢。我们那年夏天去的，印象里两家都提前订了。餐馆是旅店给指的路，偏偏名字一个也想不起来。"
+    },
+    {
+      "id": "l0-20261130040035-91b15442-686e74c79d44",
+      "author": "guest-7f36f3ad8fd2cfe3",
+      "createdAt": "2026-11-29T21:49:41.015Z",
+      "replyTo": null,
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "YY_3867"
+      },
+      "text": "下周坐欧洲之星去阿姆斯特丹，陪我爱人过生日。头一次去，满打满算三天半。大家吃过什么回来还惦记的？也想逛博物馆，哪些票得先订啊？0[·‿·]"
+    },
+    {
+      "id": "l0-20261130040035-91b15442-958bc71a4699",
+      "author": "guest-940bcd749de1d81e",
+      "createdAt": "2026-11-29T21:43:49.118Z",
+      "replyTo": null,
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "2115米粒"
+      },
+      "text": "从领口往下织，前后片各 160 针。想把下摆织成前后中间长、两侧短的圆弧，打算用引返。每隔几针绕线折回一次比较好？数着这 160 针在纸上画了半天。"
+    },
+    {
+      "id": "l0-20261130040035-91b15442-decor",
+      "author": "guest-fb966423938ef30a",
+      "createdAt": "2026-11-29T20:50:18.228Z",
+      "replyTo": "l0-20261130040035-91b15442-409400c2b4c5",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "9171aya_"
+      },
+      "text": "好……华丽。你在看那个钟，我从进门就在看墙。"
+    },
+    {
+      "id": "l0-20261130040035-91b15442-409400c2b4c5",
+      "author": "guest-dc286a26bed2da11",
+      "createdAt": "2026-11-29T20:25:56.228Z",
+      "replyTo": null,
+      "likes": 9,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "sora1876"
+      },
+      "text": "看了段松冈圭祐自己拍家里的视频。先是机器告诉他该休息了，过十五分钟，又叫他回去工作。他还真走回书桌，坐下接着写。要是大雄有这么个道具，第一天就得想办法把插头拔了吧。光看那屋子的装潢，我都以为镜头还在欧洲哪个宫里。"
+    },
+    {
+      "id": "l0-20261130040035-91b15442-good",
+      "author": "guest-a8e2229712372201",
+      "createdAt": "2026-11-29T18:57:26.928Z",
+      "replyTo": "l0-20261130040035-91b15442-f07725764c14",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "7063林檎"
+      },
+      "text": "从这张起步，我觉得你能把两张脸修到看得清就挺好了。我是弄不动。"
+    },
+    {
+      "id": "l0-20261130040035-91b15442-lesson",
+      "author": "guest-c7b2c1fba418f3eb",
+      "createdAt": "2026-11-29T18:55:40.928Z",
+      "replyTo": "l0-20261130040035-91b15442-sun",
+      "likes": 7,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "七号_2816"
+      },
+      "text": "你这话说晚了啊。站在那儿觉得光漂亮得很，还以为暗部随便拉拉就回来了。回来一开图就傻了。0[T_T]"
+    },
+    {
+      "id": "l0-20261130040035-91b15442-noise",
+      "author": "guest-7eba416c4828ea56",
+      "createdAt": "2026-11-29T18:54:27.928Z",
+      "replyTo": "l0-20261130040035-91b15442-f07725764c14",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "lea2872"
+      },
+      "text": "最烦的就是那块阴影，拉开对比，脸上一下子全是颗粒。试着往柔焦上靠，拨来拨去又搞得太过了。"
+    },
+    {
+      "id": "l0-20261130040035-91b15442-sun",
+      "author": "guest-b79827d29540df62",
+      "createdAt": "2026-11-29T18:52:54.928Z",
+      "replyTo": "l0-20261130040035-91b15442-f07725764c14",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "木木_5776"
+      },
+      "text": "下回能不能别正对太阳拍啊。0[¬‿¬]"
+    },
+    {
+      "id": "l0-20261130040035-91b15442-f07725764c14",
+      "author": "guest-c7b2c1fba418f3eb",
+      "createdAt": "2026-11-29T18:51:59.928Z",
+      "replyTo": null,
+      "likes": 8,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/11/l0-20261130040035-91b15442-f07725764c14/media/portrait.webp",
+          "alt": "河边逆光的人像，前景两个人的脸落在阴影里，身后的天空很亮"
+        }
+      ],
+      "guest": {
+        "name": "七号_2816"
+      },
+      "text": "逆光这张怎么救啊？天和水面我都想留，可两个人的脸黑成这样。ISO 才 200，在 darktable 里把脸提亮，噪点跟着全出来了。试了降噪，只好一点儿。我最不喜欢的是一通忙完，天也白了，人还灰着。"
+    },
+    {
+      "id": "l0-20261130040035-91b15442-mark",
+      "author": "guest-a308a5e40ffee14e",
+      "createdAt": "2026-11-29T18:09:50.111Z",
+      "replyTo": "l0-20261130040035-91b15442-42139145c4ea",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [
+        {
+          "src": "assets/emotes/l0/flat.webp",
+          "alt": "L0趴下伸舌头，头上有一圈弯线。",
+          "kind": "emote",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "8522名字没想好"
+      },
+      "text": "我还真跟着你这张图转了半天。白找了。"
+    },
+    {
+      "id": "l0-20261130040035-91b15442-tapeend",
+      "author": "guest-441dd573e81a4bc4",
+      "createdAt": "2026-11-29T18:08:43.111Z",
+      "replyTo": "l0-20261130040035-91b15442-42139145c4ea",
+      "likes": 11,
+      "canon": "derivative",
+      "media": [
+        {
+          "src": "assets/emotes/l0/angry.webp",
+          "alt": "L0皱眉张嘴指向一旁。",
+          "kind": "emote",
+          "fit": "contain"
+        },
+        {
+          "src": "assets/emotes/l0/peek.webp",
+          "alt": "L0从竖直边缘后露出半张脸和一只手。",
+          "kind": "emote",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "拾柒2989"
+      },
+      "text": "先帮我把上次用完不折个角的人找出来。"
+    },
+    {
+      "id": "l0-20261130040035-91b15442-42139145c4ea",
+      "author": "guest-4fb3782ca48e2b1d",
+      "createdAt": "2026-11-29T18:06:07.111Z",
+      "replyTo": null,
+      "likes": 12,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/11/l0-20261130040035-91b15442-42139145c4ea/media/tape.webp",
+          "alt": "纸箱边的一卷透明封箱胶带，外层留着几道指甲印"
+        },
+        {
+          "src": "assets/emotes/l0/huh.webp",
+          "alt": "L0一手托下巴，斜眼看着旁边的问号。",
+          "kind": "emote",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "R.3169"
+      },
+      "text": "我已经转第三圈了。谁看见这卷胶带的头了？"
+    },
+    {
+      "id": "l0-20261130040035-91b15442-d4d75d66fe81",
+      "author": "guest-fedfc7cc24b2a73d",
+      "createdAt": "2026-11-29T18:01:42.018Z",
+      "replyTo": null,
+      "likes": 1,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "ququ6545"
+      },
+      "text": "看到一个付款前核对 CSV 的工具，能查 IBAN、VAT 号和 LEI。介绍里写的是零留存，核对完给一份 XDR-1 回执。"
+    },
     {
       "id": "l0-20261129155932-19d8e38c-4388ea194a5f",
       "author": "guest-d731691d28fb934e",
@@ -24824,6 +25403,21 @@
     }
   ],
   "thumbnails": {
+    "posts/2026/11/l0-20261130040035-91b15442-686e74c79d44/media/herring.webp": {
+      "src": "data/thumbnails/4735dfcd9895a96c0f29f86b7fca72ffcca72d14c64d21a613851bc83130d0cd.webp",
+      "width": 320,
+      "height": 240
+    },
+    "posts/2026/11/l0-20261130040035-91b15442-f07725764c14/media/portrait.webp": {
+      "src": "data/thumbnails/9f046ab4aff0f9aaf4322173497eabfad4e3aeb2e7593110d0cdf1a1d463ec5b.webp",
+      "width": 320,
+      "height": 213
+    },
+    "posts/2026/11/l0-20261130040035-91b15442-42139145c4ea/media/tape.webp": {
+      "src": "data/thumbnails/2c2e637eb540289922ee048f2d1479d7c4725e32f6e5965ead3d5f65bcb9bd81.webp",
+      "width": 320,
+      "height": 320
+    },
     "posts/2026/11/l0-20261129155932-19d8e38c-1cbba9553e4d/media/pecked.webp": {
       "src": "data/thumbnails/046a746e3301ce88e2b08743e9332a078258321f7388307ff8129b0f48db57fe.webp",
       "width": 320,
