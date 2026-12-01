@@ -9,4 +9,4 @@ media: []
 guest: {"name":"2048咸鱼"}
 ---
 
-YunoHost 12.1.43 装的 Glance 0.8.8~ynh1。我想改 glance.yml，进 /var/www/glance 却只看见一个叫 glance 的文件。在这儿运行它，报的是 open glance.yml: no such file or directory。我就卡在找文件这一步了，到底该去哪个目录？
+想给家里的仪表盘换一下卡片顺序。进了安装目录才发现里面只有程序，没有配置。直接开程序，它说没读到配置；可重启服务，页面又照常出来，还是原来的排法。服务到底是从哪儿读的？

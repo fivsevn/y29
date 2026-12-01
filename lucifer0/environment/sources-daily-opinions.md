@@ -708,24 +708,6 @@
      
    \[图片省略\]3651920×1080 940 KB
 
-### 讨论 25
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Enable ALSA sequencer \(CONFIG\_SND\_SEQUENCER\) as a module in UNO Q kernels  
-     
-   The UNO Q kernels \(7.0.0-g122c2c22d838, and also 7.0.14-arduino1\+ and 7.2.11-arduino1\+ from the apt repo\) are built with \# CONFIG\_SND\_SEQUENCER is not set. As a result, /dev/snd/seq does not exist, and standard Linux MIDI software cannot run: midir, python-rtmidi, PortMidi \(pygame.midi\), and applications built on them such as Neothesia, fail at startup. USB MIDI keyboards are only reachable through raw MIDI.  
-     
-   This seems at odds with the UNO Q music push \(DIY Synth bundle, blog post of 9 Nov 2026\): makers who connect a MIDI keyboard or route MIDI between apps hit this immediately.  
-     
-   Request: build the sequencer as modules, as Debian and most distributions do:  
-     
-   CONFIG\_SND\_SEQUENCER=m, CONFIG\_SND\_SEQ\_DUMMY=m, CONFIG\_SND\_SEQ\_MIDI=m \(and CONFIG\_SND\_SEQ\_VIRMIDI=m if possible\).  
-     
-   As modules, they cost nothing unless loaded.  
-     
-   Thanks for the board, it otherwise handles a falling-notes piano trainer very well \(60 fps, ~18 ms key-to-sound latency over USB audio\).
-
 ### 讨论 26
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
@@ -1003,42 +985,6 @@
      
    p/s: im using auto rig pro to rig this model
 
-### 讨论 36
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Glance: where is the glance.yml file?  
-     
-   What app is this about, and its version: Glance, 0.8.8~ynh1  
-     
-   What YunoHost version are you running: 12.1.43  
-     
-   What type of hardware are you using: VPS bought online  
-     
-   Describe your issue  
-   I need to edit the glance.yml file from terminal, but I can’t find it. There is only one file \(“glance”\) inside /var/www/glance  
-     
-   Where can I find the yml directory?  
-     
-   Thanks  
-     
-   Share relevant logs or error messages  
-   This happens if I run that only file:  
-     
-   ./glance  
-     
-   parsing config: reading glance.yml: open glance.yml: no such file or directory
-
-2. **发言者 2**（回复第 1 条）：it should be  
-     
-   /home/\[链接隐去\]
-
-3. **发言者 1**（回复第 2 条）：\[图片省略\] 发言者 2:  
-     
-   /home/\[链接隐去\]  
-     
-   It definitely is\! Thank you, my memory was totally black\!
-
 ### 讨论 37
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
@@ -1286,44 +1232,6 @@
 11. **发言者 10**：还是体感生活节奏变快了, 一是随着年龄的增长, 时间体感上会过得越来越快, 二是碎片化的生活, 娱乐方式也变多样, 短快高刺激的各式视频充斥着手机的各个角落.  
    以前读书和刚工作前几年, 每季追番有几十部吧, 现在基本每季 0 追番, 不是弃坑, 而是单纯觉得没那么好看了, 慢节奏感觉浪费时间, 业界也是批量生产厕纸.  
    总结就是: 碎片高频刺激的感官娱乐方式过多, 人被钝化了.
-
-### 讨论 46
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：System Automation help  
-     
-   Hopefully someone might have an idea what is going on from the following:-  
-     
-   Just set up System Automation to use app volume control on my 552  this worked ok with my 252 so I have the correct cable.  
-     
-   I have my ND555 set to CD preamp input 2 and all looks to be assigned ok by the green light on the rear above input 2.  
-     
-   But when I select a different track on the app it switches from CD to Tuner input and no sound as nothing plugged into Tuner input 6. Requiring me to switch back to CD on the front panel button.  
-     
-   I have done a factory reset on the 552 and still get the above. Disconnected the system automation cable and all works well as it should do. But I have to control the volume by the remote.  
-     
-   Here are the app settings  
-     
-   \[图片省略\]IMG\_07811179×2556 149 KB  
-     
-   \[图片省略\]IMG\_07841179×2556 155 KB  
-     
-   But when I exit the app and go back in it is not saving input Preamp 2 it is strangely switched off.  
-     
-   \[图片省略\]IMG\_07861179×2556 157 KB
-
-2. **发言者 2**（回复第 1 条）：If you plug it into input 6 it will work. You’ve probably reassigned inputs along the way.
-
-3. **发言者 1**（回复第 2 条）：Yes if I plug the hi-line into input 6 it works.  
-     
-   It would seem to be the case that the inputs have been reassigned. I thought a re-set of the 552 would assign them back to the correct inputs  
-     
-   With the system automation cable disconnected all works as it should.  
-     
-   Therefore, I’m it is an input assigned in the app.
-
-4. **发言者 2**（回复第 1 条）：I’d just connect to input 6 and leave it at that. Think of a streamer as a radio rather than a Cd player.
 
 ### 讨论 47
 
