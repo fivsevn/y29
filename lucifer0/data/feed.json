@@ -9702,9 +9702,431 @@
       "kind": "guest",
       "sourceWork": "",
       "inFollowing": false
+    },
+    {
+      "id": "guest-bd4ae9122fac0449",
+      "handle": "guest_b122dd1eb124e48e4000",
+      "name": "ququ_940",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-2de730b80a13c537",
+      "handle": "guest_7b061f57ab91d379d914",
+      "name": "aya__8830",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-5f09d91298c7442f",
+      "handle": "guest_f425591585d67262fc0a",
+      "name": "7097Jun",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-2b077a6b1059e3f7",
+      "handle": "guest_e23b988548f8ec64e34b",
+      "name": "普通人_7650",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-d913fc71e9355ec4",
+      "handle": "guest_e950b0957352af58a8a6",
+      "name": "780988_",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-d108d7f0dd47d356",
+      "handle": "guest_02e2291258ada0e5b122",
+      "name": "70木木",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-26eda1d086411f4c",
+      "handle": "guest_789416e3df83111c92dd",
+      "name": "0_0_3859",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-0e4cc91dbbf2e085",
+      "handle": "guest_4051f53ada1703a8876d",
+      "name": "kiwi_7467",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-c8210807c19003b9",
+      "handle": "guest_ec31d3e5aeeda5bb7c11",
+      "name": "1864石头",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-604627ef0510772c",
+      "handle": "guest_07a8e314326492ba4b02",
+      "name": "半拍5710",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-c27b1347c4949784",
+      "handle": "guest_a68da34bd986929e3c0b",
+      "name": "耳朵_293",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-14165c77527a1057",
+      "handle": "guest_fd537e3539d7602ac638",
+      "name": "n7_3449",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
     }
   ],
   "posts": [
+    {
+      "id": "l0-20261201161048-63bc4de0-time",
+      "author": "visitor-delta",
+      "createdAt": "2026-12-01T15:15:21.166Z",
+      "replyTo": "l0-20261201161048-63bc4de0-502fdb078175",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [
+        {
+          "src": "assets/emotes/l0/peek.webp",
+          "alt": "L0从竖直边缘后露出半张脸和一只手。",
+          "kind": "emote",
+          "fit": "contain"
+        }
+      ],
+      "text": "我光看这俩名字就想给它们都改名。"
+    },
+    {
+      "id": "l0-20261201161048-63bc4de0-file",
+      "author": "guest-2b077a6b1059e3f7",
+      "createdAt": "2026-12-01T15:12:33.166Z",
+      "replyTo": "l0-20261201161048-63bc4de0-502fdb078175",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "普通人_7650"
+      },
+      "text": "我遇到过对方说“前一个”，我指着前一条消息里的文件问是不是，他说是。打样给他看，他才说他指的是前一天。我最烦的就是那句“是”，看都没看。从那以后我都叫他把要用的那份原样再发一次，我在那条底下回“收到”。"
+    },
+    {
+      "id": "l0-20261201161048-63bc4de0-502fdb078175",
+      "author": "visitor-pi",
+      "createdAt": "2026-12-01T14:47:00.166Z",
+      "replyTo": null,
+      "likes": 9,
+      "canon": "derivative",
+      "media": [],
+      "text": "“最终稿”和“这个才是最终稿”都在聊天里。过了一小时，又单发个“用之前那个”。之前哪个？"
+    },
+    {
+      "id": "l0-20261201161048-63bc4de0-menu",
+      "author": "lidianlong",
+      "createdAt": "2026-12-01T14:21:45.749Z",
+      "replyTo": "l0-20261201161048-63bc4de0-b77cdaf56e31",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "text": "你是头一次用这个大版本吗？还有，你说的菜单是顶上那排打开以后全白，还是选板子的那个列表全白？"
+    },
+    {
+      "id": "l0-20261201161048-63bc4de0-static",
+      "author": "visitor-xi-upper",
+      "createdAt": "2026-12-01T14:19:07.583Z",
+      "replyTo": "l0-20261201161048-63bc4de0-11f359606b0e",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "text": "我会干脆做成静态网页，手机也能看。你要是讨厌改代码，可以看看带可视化编辑器的那种，最后留下整个站点文件夹。"
+    },
+    {
+      "id": "l0-20261201161048-63bc4de0-theme",
+      "author": "guest-c27b1347c4949784",
+      "createdAt": "2026-12-01T14:00:22.647Z",
+      "replyTo": "l0-20261201161048-63bc4de0-b77cdaf56e31",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "耳朵_293"
+      },
+      "text": "我之前换过一个浅色主题，字跟底几乎糊到一块儿，难看死了。换深色以后呢？系统自己那套颜色也可能搅在里头。"
+    },
+    {
+      "id": "l0-20261201161048-63bc4de0-older",
+      "author": "lidianlong",
+      "createdAt": "2026-12-01T13:58:12.647Z",
+      "replyTo": "l0-20261201161048-63bc4de0-b77cdaf56e31",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "text": "这让我想起以前有人问过菜单一片白的事。可以翻翻别人标了已解决的桌面主题帖，但我记不准是不是同一个毛病。"
+    },
+    {
+      "id": "l0-20261201161048-63bc4de0-b77cdaf56e31",
+      "author": "visitor-theta-upper",
+      "createdAt": "2026-12-01T13:55:53.647Z",
+      "replyTo": null,
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "text": "我想在开发工具里加一块板。点开菜单，一张白纸似的。乱点一下居然能进别的窗口，才知道字也在，只是跟底色一个颜色。旧版明明好好的。换个用户照样白，旧设置也清了。用桌面系统的谁碰上过？"
+    },
+    {
+      "id": "l0-20261201161048-63bc4de0-f69d2adf375d",
+      "author": "visitor-pi",
+      "createdAt": "2026-12-01T12:17:41.137Z",
+      "replyTo": null,
+      "likes": 6,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261201161048-63bc4de0-f69d2adf375d/media/flower.webp",
+          "alt": "翻开的旧书中间夹着一朵红纸剪的小花"
+        }
+      ],
+      "text": "收旧书收到一朵剪纸的小花，夹在哪页，哪页就开花。"
+    },
+    {
+      "id": "l0-20261201161048-63bc4de0-which",
+      "author": "guest-26eda1d086411f4c",
+      "createdAt": "2026-12-01T11:42:50.305Z",
+      "replyTo": "l0-20261201161048-63bc4de0-5e35af5b18fd",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "0_0_3859"
+      },
+      "text": "你说的是用 ART 处理照片的那个法语区？我差点以为你要找画画的。"
+    },
+    {
+      "id": "l0-20261201161048-63bc4de0-forward",
+      "author": "guest-d108d7f0dd47d356",
+      "createdAt": "2026-12-01T11:41:25.305Z",
+      "replyTo": "l0-20261201161048-63bc4de0-5e35af5b18fd",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "70木木"
+      },
+      "text": "我给那边管理转过去了。"
+    },
+    {
+      "id": "l0-20261201161048-63bc4de0-5e35af5b18fd",
+      "author": "guest-d913fc71e9355ec4",
+      "createdAt": "2026-12-01T11:40:38.305Z",
+      "replyTo": null,
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "780988_"
+      },
+      "text": "有人知道那个法语修图区怎么找管理员吗？联系入口没翻到，想发私信也找不到地方。"
+    },
+    {
+      "id": "l0-20261201161048-63bc4de0-4da2934ebd41",
+      "author": "guest-5f09d91298c7442f",
+      "createdAt": "2026-12-01T09:40:54.605Z",
+      "replyTo": null,
+      "likes": 6,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261201161048-63bc4de0-4da2934ebd41/media/quiz.webp",
+          "alt": "节目排期摘记，12 月 2 日播第一期，答题应用只标了十二月"
+        }
+      ],
+      "guest": {
+        "name": "7097Jun"
+      },
+      "text": "《冷知识抢答》第十四季排上了，12 月 2 日周三播第一期。还有个能自己答的应用，也在十二月出，下一期闲聊节目会讲。先存张排期。"
+    },
+    {
+      "id": "l0-20261201161048-63bc4de0-gallery",
+      "author": "guest-2de730b80a13c537",
+      "createdAt": "2026-12-01T07:59:25.400Z",
+      "replyTo": "l0-20261201161048-63bc4de0-11f359606b0e",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "aya__8830"
+      },
+      "text": "是想在手机上把照片按相册给朋友翻，还是想连每一页长什么样都自己定？前一种可以看看自托管相册，后一种我就没把握了。"
+    },
+    {
+      "id": "l0-20261201161048-63bc4de0-9820e59f5ef4",
+      "author": "guest-604627ef0510772c",
+      "createdAt": "2026-12-01T07:37:44.205Z",
+      "replyTo": null,
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "半拍5710"
+      },
+      "text": "上次吃面，把花生一颗一颗往我碗里拣，跟捡石子似的。今天我点了不放花生的，他又嫌没滋味。下回你自己点一碗。"
+    },
+    {
+      "id": "l0-20261201161048-63bc4de0-11f359606b0e",
+      "author": "guest-bd4ae9122fac0449",
+      "createdAt": "2026-12-01T07:26:39.400Z",
+      "replyTo": null,
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "ququ_940"
+      },
+      "text": "我业余拍照，想给自己弄个手机作品集，拖拖照片就能排出几组相册，排完能在手机上试翻。我不会写程序，用的还是 Linux。刚试了个看着挺顺手的工具，到导出才发现要重新算月费。哪种能把整个项目存到自己电脑上？哪天服务关了，我还想自己改照片顺序。"
+    },
+    {
+      "id": "l0-20261201161048-63bc4de0-revert",
+      "author": "guest-0e4cc91dbbf2e085",
+      "createdAt": "2026-12-01T06:52:12.840Z",
+      "replyTo": "l0-20261201161048-63bc4de0-709899f18ce0",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "kiwi_7467"
+      },
+      "text": "谢了，能出图的例子我收到了。最烦的是新到那块板得用新版，不然我压根懒得升。实在不行，两块旧屏先退回去用。"
+    },
+    {
+      "id": "l0-20261201161048-63bc4de0-panel",
+      "author": "guest-c8210807c19003b9",
+      "createdAt": "2026-12-01T06:52:04.840Z",
+      "replyTo": "l0-20261201161048-63bc4de0-709899f18ce0",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "1864石头"
+      },
+      "text": "我那块 Tab5 能显示几个简单图形。新版的板型列表里有它，我就是选那项跑的。复杂画面还没试。"
+    },
+    {
+      "id": "l0-20261201161048-63bc4de0-709899f18ce0",
+      "author": "guest-0e4cc91dbbf2e085",
+      "createdAt": "2026-12-01T06:50:25.840Z",
+      "replyTo": null,
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "kiwi_7467"
+      },
+      "text": "板子支持包一升级，另外两种屏还能亮，两块 P4 却一块满屏花点，另一块连编译都过不了。旧版上两块都好好的。我先不贴报错了，就想知道：有没有谁升级以后，真在 P4 屏上看见过正常画面？"
+    },
+    {
+      "id": "l0-20261201161048-63bc4de0-potato",
+      "author": "guest-14165c77527a1057",
+      "createdAt": "2026-12-01T04:48:15.702Z",
+      "replyTo": "l0-20261201161048-63bc4de0-e90d716f1fe5",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "n7_3449"
+      },
+      "text": "最敷衍的还是下一行：盐，适量。"
+    },
+    {
+      "id": "l0-20261201161048-63bc4de0-e90d716f1fe5",
+      "author": "alan",
+      "createdAt": "2026-12-01T04:26:30.702Z",
+      "replyTo": null,
+      "likes": 9,
+      "canon": "derivative",
+      "media": [],
+      "text": "菜谱说拿两个中等土豆。我袋子里一个比拳头大，一个跟鸡蛋差不多。能不能写个分量，别叫我在锅前面选美。"
+    },
+    {
+      "id": "l0-20261201161048-63bc4de0-6ad436b6a5e7",
+      "author": "alan",
+      "createdAt": "2026-12-01T04:09:41.351Z",
+      "replyTo": null,
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "text": "给那台小服务器换了个内网地址，后台还进得去，里面那个自动化工具却打不开了。换之前从同一个入口点就行。我把地址核对了两遍。还有哪儿会记着原来的地址？"
+    },
     {
       "id": "l0-20261201040206-5500f920-third",
       "author": "guest-f42fd4c872664888",
@@ -26874,6 +27296,16 @@
     }
   ],
   "thumbnails": {
+    "posts/2026/12/l0-20261201161048-63bc4de0-f69d2adf375d/media/flower.webp": {
+      "src": "data/thumbnails/2e79436c5d57a8726565007c0ae76bc9309d4615f30e13910471b66e0438580b.webp",
+      "width": 320,
+      "height": 240
+    },
+    "posts/2026/12/l0-20261201161048-63bc4de0-4da2934ebd41/media/quiz.webp": {
+      "src": "data/thumbnails/ecea1f5248c404e42371dd86cbd75a0509144369c81fa9dcc9450e69478164a9.webp",
+      "width": 320,
+      "height": 301
+    },
     "posts/2026/12/l0-20261201040206-5500f920-aef97da2e2a9/media/cup.webp": {
       "src": "data/thumbnails/238e3ce6751ad6c246f156e7d7847c7f282653a708db2f5efbd735389ae34e38.webp",
       "width": 320,
