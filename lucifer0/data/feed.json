@@ -9450,9 +9450,685 @@
       "kind": "guest",
       "sourceWork": "",
       "inFollowing": false
+    },
+    {
+      "id": "guest-627aaf264c73b0e6",
+      "handle": "guest_37644421411f75143ea2",
+      "name": "AB12_534",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-f42fd4c872664888",
+      "handle": "guest_435114fb98f98039466f",
+      "name": "Ryo3208",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-80849c5bbdca2b6c",
+      "handle": "guest_7143e7189289f8c1b2c5",
+      "name": "elle5117",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-4f766c9a9b2e0db3",
+      "handle": "guest_cd63f9c5f2eee47d5b89",
+      "name": "团团5048",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-802ac2c616026fd9",
+      "handle": "guest_21f27ca1e5ab9432e82e",
+      "name": "2048咸鱼",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-9a764c30a5d5305b",
+      "handle": "guest_f35d900771c4940077f4",
+      "name": "577树",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-031008049918472b",
+      "handle": "guest_8098744bf7222a861553",
+      "name": "9266一杯水",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-6ce8fa04cd493cb8",
+      "handle": "guest_2c9abbe5efaeccb423a5",
+      "name": "8351咸鱼",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-268bff249f57b6b0",
+      "handle": "guest_12f9c63c508a3016645b",
+      "name": "阿佑_8509",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-8284c34fcef8a207",
+      "handle": "guest_822c8ec06f21a9020da1",
+      "name": "404_1002",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-1837f9d48716eccf",
+      "handle": "guest_910ea55c273ea28738aa",
+      "name": "Jun_1573",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-16fd4f5512cc0807",
+      "handle": "guest_b92312b0184150779505",
+      "name": "咸鱼6404",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-623ddbd232d2924c",
+      "handle": "guest_c602c4303f4175eaa76c",
+      "name": "其他_4960",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-efb80c36939641f2",
+      "handle": "guest_ba4c0c545e76f5a4fcf9",
+      "name": "6406毛豆",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-6dc1c6d5ad847f17",
+      "handle": "guest_ce00c707c3f3ae56d129",
+      "name": "6450乌米",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-a39475fafb24e999",
+      "handle": "guest_c732995248ebc92257c4",
+      "name": "团团5270",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-eefb3a0a007cfb6e",
+      "handle": "guest_dc778122779050341f04",
+      "name": "rin_2_6171",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-0369b14a72b33ec5",
+      "handle": "guest_dc624691a7b7ea45d31e",
+      "name": "4042994",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-912b9adb540d6940",
+      "handle": "guest_2fc1351ccad6f3e179b7",
+      "name": "米粒_1389",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-04366d9207dda46a",
+      "handle": "guest_1542f9c47e82de99e91e",
+      "name": "804Jun",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-7f0c7ff1a83425c4",
+      "handle": "guest_481c62ea28638748d1a7",
+      "name": "路人甲6384",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
     }
   ],
   "posts": [
+    {
+      "id": "l0-20261201040206-5500f920-third",
+      "author": "guest-f42fd4c872664888",
+      "createdAt": "2026-12-01T03:53:58.991Z",
+      "replyTo": "l0-20261201040206-5500f920-2aa78f55b3ae",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "Ryo3208"
+      },
+      "text": "我干的。"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-aef97da2e2a9",
+      "author": "guest-16fd4f5512cc0807",
+      "createdAt": "2026-12-01T03:44:35.537Z",
+      "replyTo": null,
+      "likes": 12,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261201040206-5500f920-aef97da2e2a9/media/cup.webp",
+          "alt": "水槽边完好的玻璃量杯，侧面的刻度只剩下零星淡痕"
+        }
+      ],
+      "guest": {
+        "name": "咸鱼6404"
+      },
+      "text": "别再跟我说这杯子能进洗碗机了。杯子是好好的，拿什么量？"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-club",
+      "author": "visitor-delta",
+      "createdAt": "2026-12-01T03:40:32.821Z",
+      "replyTo": "l0-20261201040206-5500f920-2aa78f55b3ae",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "text": "你是睡了，你另一个偷偷去打拳的人格可没睡。"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-lid",
+      "author": "zhaoyangxue",
+      "createdAt": "2026-12-01T03:40:15.821Z",
+      "replyTo": "l0-20261201040206-5500f920-2aa78f55b3ae",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "text": "这是……三眼皮？"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-2aa78f55b3ae",
+      "author": "guest-627aaf264c73b0e6",
+      "createdAt": "2026-12-01T03:39:54.821Z",
+      "replyTo": null,
+      "likes": 8,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "AB12_534"
+      },
+      "text": "一觉起来，怎么就一边眼皮肿了啊。照镜子看着像两只眼睛分开睡的。0[·_·?]"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-found",
+      "author": "guest-802ac2c616026fd9",
+      "createdAt": "2026-12-01T03:38:15.706Z",
+      "replyTo": "l0-20261201040206-5500f920-path",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "2048咸鱼"
+      },
+      "text": "还真在那儿！我之前怎么想不起来要翻 /home。谢啦。"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-path",
+      "author": "guest-9a764c30a5d5305b",
+      "createdAt": "2026-12-01T03:37:51.706Z",
+      "replyTo": "l0-20261201040206-5500f920-6f0369c6791b",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "577树"
+      },
+      "text": "去 /home 下面的应用数据目录找找。拿不准的话，看服务启动命令，--config 后面跟的就是它在用的那份。"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-praise",
+      "author": "guest-04366d9207dda46a",
+      "createdAt": "2026-12-01T03:37:03.569Z",
+      "replyTo": "l0-20261201040206-5500f920-jokes",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "804Jun"
+      },
+      "text": "别都算烂的。有几条我笑了。"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-jokes",
+      "author": "visitor-eta-upper",
+      "createdAt": "2026-12-01T03:30:06.569Z",
+      "replyTo": "l0-20261201040206-5500f920-opinion",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "text": "比如可以躲掉我讲的那些烂笑话呀。"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-6f0369c6791b",
+      "author": "guest-802ac2c616026fd9",
+      "createdAt": "2026-12-01T02:33:38.777Z",
+      "replyTo": null,
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "2048咸鱼"
+      },
+      "text": "YunoHost 12.1.43 装的 Glance 0.8.8~ynh1。我想改 glance.yml，进 /var/www/glance 却只看见一个叫 glance 的文件。在这儿运行它，报的是 open glance.yml: no such file or directory。我就卡在找文件这一步了，到底该去哪个目录？"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-gx",
+      "author": "guest-efb80c36939641f2",
+      "createdAt": "2026-12-01T00:11:06.304Z",
+      "replyTo": "l0-20261201040206-5500f920-c2673bc96d7c",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "6406毛豆"
+      },
+      "text": "我在 GX10 刚出时买了一台。现在翻一眼价格，只恨那时候没买两台。"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-worked",
+      "author": "guest-80849c5bbdca2b6c",
+      "createdAt": "2026-11-30T23:47:20.097Z",
+      "replyTo": "l0-20261201040206-5500f920-six",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "elle5117"
+      },
+      "text": "试了，线接 6 确实就有声了。我还以为 552 恢复出厂就会把输入也还原。现在怀疑是应用里还记着那次分配。"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-radio",
+      "author": "news-morningstar",
+      "createdAt": "2026-11-30T23:35:53.097Z",
+      "replyTo": "l0-20261201040206-5500f920-4b4c11211c03",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "text": "那就插 6 听着。它非要当收音机，名字让给它好了。"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-use",
+      "author": "guest-7f0c7ff1a83425c4",
+      "createdAt": "2026-11-30T23:30:58.569Z",
+      "replyTo": "l0-20261201040206-5500f920-f182853c8047",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "路人甲6384"
+      },
+      "text": "这功能好用啊，我恨不得哪儿都有。"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-six",
+      "author": "news-morningstar",
+      "createdAt": "2026-11-30T23:30:41.097Z",
+      "replyTo": "l0-20261201040206-5500f920-4b4c11211c03",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "text": "既然一换歌它就选 6，把线接到输入 6 试试？以前重新分配过输入的话，背板接在哪儿和应用选哪路就是两回事。"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-hope",
+      "author": "guest-eefb3a0a007cfb6e",
+      "createdAt": "2026-11-30T23:29:50.569Z",
+      "replyTo": "l0-20261201040206-5500f920-annoyed",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "rin_2_6171"
+      },
+      "text": "希望不是我……我早先也拉黑过人，现在忍不住继续看。这回他又把我烦着了，我还会想，看吧，上回果然没冤枉他。"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-mute",
+      "author": "guest-0369b14a72b33ec5",
+      "createdAt": "2026-11-30T23:27:57.569Z",
+      "replyTo": "l0-20261201040206-5500f920-f182853c8047",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [
+        {
+          "src": "assets/emotes/l0/peek.webp",
+          "alt": "L0从竖直边缘后露出半张脸和一只手。",
+          "kind": "emote",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "4042994"
+      },
+      "text": "嘘……"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-annoyed",
+      "author": "visitor-iota",
+      "createdAt": "2026-11-30T23:27:55.569Z",
+      "replyTo": "l0-20261201040206-5500f920-opinion",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [],
+      "text": "因为那个人讲话真的好烦呀。"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-opinion",
+      "author": "guest-912b9adb540d6940",
+      "createdAt": "2026-11-30T23:27:21.569Z",
+      "replyTo": "l0-20261201040206-5500f920-f182853c8047",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "米粒_1389"
+      },
+      "text": "人家也就说说自己的看法，至于屏蔽吗？"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-hide",
+      "author": "visitor-lambda",
+      "createdAt": "2026-11-30T23:26:32.569Z",
+      "replyTo": "l0-20261201040206-5500f920-f182853c8047",
+      "likes": 7,
+      "canon": "derivative",
+      "media": [],
+      "text": "我用的那个论坛会留一条“已折叠”。明知道谁发的，手还是要点开看。一看又来气，真希望这条也一起消失。"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-f182853c8047",
+      "author": "visitor-iota",
+      "createdAt": "2026-11-30T23:25:42.569Z",
+      "replyTo": null,
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "text": "我常看的那个咖啡讨论区，想把一个人的帖静音。常见问题翻到底也没找着。到底藏哪儿了？"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-546a2df5d860",
+      "author": "guest-4f766c9a9b2e0db3",
+      "createdAt": "2026-11-30T23:18:20.914Z",
+      "replyTo": null,
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "团团5048"
+      },
+      "text": "楼上的口琴，今天终于吹过了昨天卡住的那个音。"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-4b4c11211c03",
+      "author": "guest-80849c5bbdca2b6c",
+      "createdAt": "2026-11-30T23:11:12.097Z",
+      "replyTo": null,
+      "likes": 8,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261201040206-5500f920-4b4c11211c03/media/inputs.webp",
+          "alt": "楼主重画的两屏设置，前级输入 2 在退出前开启，重新打开后关闭"
+        }
+      ],
+      "guest": {
+        "name": "elle5117"
+      },
+      "text": "ND555 接在 552 的前级输入 2，背面那盏绿灯也对着 2。可在应用里一换歌，面板就从 CD 跳到 Tuner。输入 6 是空的，当然一点声也没有，我又得走过去按 CD。\n\n这根联动线在原来的 252 上好好的。552 恢复出厂也一样；拔掉联动线就能正常换歌，可音量又只好拿遥控器调。最奇怪的是我退出应用再回来，刚才开的“前级输入 2”自己关了。我把前后两屏画在一起了。"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-vcard",
+      "author": "guest-a39475fafb24e999",
+      "createdAt": "2026-11-30T20:41:29.304Z",
+      "replyTo": "l0-20261201040206-5500f920-c2673bc96d7c",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "团团5270"
+      },
+      "text": "我这边是二手服务器 DDR4，配 V100，跑 llama.cpp。"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-used",
+      "author": "guest-6dc1c6d5ad847f17",
+      "createdAt": "2026-11-30T20:21:32.304Z",
+      "replyTo": "l0-20261201040206-5500f920-c2673bc96d7c",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "6450乌米"
+      },
+      "text": "5900X、128GB DDR4、一张 3090，全是二手。装 Proxmox 跑几个服务，里头有个 Open WebUI 容器，平时我自己用够了。可别照我那张单子的旧价去找，现在的挂牌价我真下不去手。"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-c2673bc96d7c",
+      "author": "guest-623ddbd232d2924c",
+      "createdAt": "2026-11-30T20:20:08.304Z",
+      "replyTo": null,
+      "likes": 6,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "其他_4960"
+      },
+      "text": "想收点二手服务器硬件，在家跑个混合专家模型。自己搭过的都用什么卡，配什么软件？"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-870e316dc5c6",
+      "author": "guest-031008049918472b",
+      "createdAt": "2026-11-30T18:08:13.501Z",
+      "replyTo": null,
+      "likes": 6,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "9266一杯水"
+      },
+      "text": "UNO Q 接 USB MIDI 键盘，走原始 MIDI 明明有信号，开 Neothesia 却起不来。查了板上的 7.0.0-g122c2c22d838，又看了软件源里的 7.0.14-arduino1+ 和 7.2.11-arduino1+：CONFIG_SND_SEQUENCER 都没启用，难怪没有 /dev/snd/seq。\n\n能不能把 ALSA 的 sequencer 和 MIDI 支持编成模块？不用的人可以不加载。落键画面倒能稳稳跑到 60 帧，最气的是想练琴，偏偏卡在键盘这一步。"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-last",
+      "author": "guest-1837f9d48716eccf",
+      "createdAt": "2026-11-30T17:13:00.365Z",
+      "replyTo": "l0-20261201040206-5500f920-cinema",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [
+        {
+          "src": "assets/emotes/l0/flat.webp",
+          "alt": "L0趴下伸舌头，头上有一圈弯线。",
+          "kind": "emote",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "Jun_1573"
+      },
+      "text": "我上回是赶去厕所又赶回来，银幕上还在谢同一家公司。"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-cin2",
+      "author": "guest-268bff249f57b6b0",
+      "createdAt": "2026-11-30T16:54:27.365Z",
+      "replyTo": "l0-20261201040206-5500f920-a9ec78fd11be",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261201040206-5500f920-a9ec78fd11be/media/aisle.webp",
+          "alt": "亮灯后的空影厅，几排暗红座椅朝着已经空白的银幕"
+        }
+      ],
+      "guest": {
+        "name": "阿佑_8509"
+      },
+      "text": "我自己就爱多坐会儿。上回灯都亮了才拍的，空厅多好看。不过谁要把我按在这儿空等，最后来句记错了，那我也烦。"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-cinema",
+      "author": "guest-8284c34fcef8a207",
+      "createdAt": "2026-11-30T16:48:19.365Z",
+      "replyTo": "l0-20261201040206-5500f920-a9ec78fd11be",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261201040206-5500f920-a9ec78fd11be/media/knees.webp",
+          "alt": "手绘的小人紧紧夹着腿坐在影院座椅上，前方还在放字幕"
+        }
+      ],
+      "guest": {
+        "name": "404_1002"
+      },
+      "text": "那人倒是试试憋着不去厕所，等五分钟就为了听一句“可能是昨天那部”。等的时候差不多就这姿势。"
+    },
+    {
+      "id": "l0-20261201040206-5500f920-a9ec78fd11be",
+      "author": "guest-6ce8fa04cd493cb8",
+      "createdAt": "2026-11-30T16:47:57.365Z",
+      "replyTo": null,
+      "likes": 11,
+      "canon": "derivative",
+      "media": [
+        {
+          "src": "assets/emotes/l0/flat.webp",
+          "alt": "L0趴下伸舌头，头上有一圈弯线。",
+          "kind": "emote",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "8351咸鱼"
+      },
+      "text": "后排有人信誓旦旦说这场有彩蛋。我就陪他们坐着，一直坐到银幕上连字都没了。他才跟朋友说：“可能是我昨天看的那部。”你倒是早点不确定啊。"
+    },
     {
       "id": "l0-20261130160601-3a015154-width",
       "author": "guest-9e153ace9c34e1bd",
@@ -26198,6 +26874,26 @@
     }
   ],
   "thumbnails": {
+    "posts/2026/12/l0-20261201040206-5500f920-aef97da2e2a9/media/cup.webp": {
+      "src": "data/thumbnails/238e3ce6751ad6c246f156e7d7847c7f282653a708db2f5efbd735389ae34e38.webp",
+      "width": 320,
+      "height": 240
+    },
+    "posts/2026/12/l0-20261201040206-5500f920-4b4c11211c03/media/inputs.webp": {
+      "src": "data/thumbnails/09c55986c6c676e19bb856eec24bd90023395d23789c0595d502fc840cb6d72b.webp",
+      "width": 320,
+      "height": 294
+    },
+    "posts/2026/12/l0-20261201040206-5500f920-a9ec78fd11be/media/aisle.webp": {
+      "src": "data/thumbnails/ff50708511f8bbbbe7c7c9b80784c143724b0e56b3a95db66e161783af9b0668.webp",
+      "width": 320,
+      "height": 213
+    },
+    "posts/2026/12/l0-20261201040206-5500f920-a9ec78fd11be/media/knees.webp": {
+      "src": "data/thumbnails/c4b1ed0c5a8ac98aaa216cfba174f9dc65c55dfde9ff8733b4960a1187bdc66b.webp",
+      "width": 320,
+      "height": 240
+    },
     "posts/2026/11/l0-20261130160601-3a015154-ecc1f7fce83a/media/team.webp": {
       "src": "data/thumbnails/7185a618599e59772d74e246dc1bc88a02f7349964d6e33bb7de1dee866ac6c2.webp",
       "width": 320,
