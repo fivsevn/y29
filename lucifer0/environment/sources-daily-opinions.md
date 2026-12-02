@@ -48,972 +48,62 @@
 
 ## 当日素材
 
-<!-- intake-request:intake-2d0a0c8fad4b41bba416f23c39f7ffe8 -->
+<!-- intake-request:intake-24578d565f644b43a5f342827e1d19c3 -->
 <!-- samples:start -->
 
-采集时间：2026-12-02 12:05:15（北京时间）
+采集时间：2026-12-03 00:03:32（北京时间）
 
 ### 讨论 1
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：Speakers of languages that have similarities with Japanese - Tips and Discussions  
+1. **发言者 1**：Why is Norway covered in tiled "Natural wood"  
      
-   Hello, everyone\! I’m Samuel from Brazil, and I would like to start a conversation I haven’t seen before around here:  
+   \[图片省略\]  
      
-   Does anyone learning Japanese already speak Chinese or Korean \(or any language similar to it\)? I’ve been to college in China, and can speak mandarin fluently - which have been of great help - but I haven’t found anyone that shares a similar experience yet. I would love to have someone to share thoughts, ideas and even stories\!  
+   Fig 1. : One polygon, painfully mostly loaded by scrolling around the map  
      
-   If you can speak any other language that shares similarities with Japanese, like Mangolian or Turkish, please feel free to share your thoughts too\!  
+   The whole of Norway seems to covered in huge “Natural wood” polygons that get carved out where there’s no wood.  
      
-   Well, I’ll be the first one:  
+   They don’t load in their entirety when using iD editor, so they look weird, their borders are often mirrored, and a line between the first and last node that is loaded crosses down the map  
      
-   Passing JLPT N5 and N4 was quite challenging for me, which made me think N3 would be crazy difficult, but it ended up being easier in some ways. The fact that more kanji show up on N3, compared to previous levels, helped me guess correctly many questions that had words I haven’t seen yet \(in Japanese\) at that point.
+   r/openstreetmap - Intersection of 4 tiles, with the big “not fully loaded” diagonalsr/openstreetmap - Intersection of 4 tiles, with the big “not fully loaded” diagonals\[图片省略\]  
+     
+   Fig 2. : Intersection of 4 tiles, with the big “not fully loaded” diagonals  
+     
+   They break if you’re not super careful  
+     
+   They do not correspond to natural woods in the slightest \(most woods are managed, a lot of the coverage isn’t even woods…\)  
+     
+   \[图片省略\]  
+     
+   Fig 3. : Few trees by a house and tree-less roadsides are part of the “Natural woods”  
+     
+   I haven’t seen that in other countries  
+     
+   What’s going on?  
+     
+   Note that I understand that those things are N50 imports, but it’s messy…
 
 ### 讨论 2
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：My daughter bought me an Advent calendar  
+1. **发言者 1**：某社区: How do I get LLM output to be more direct?  
      
-   And since today is the 1st of December I can open it :\+1:  
-     
-   \[图片省略\]20261201\_093944830×1080 326 KB  
-     
-   The first is an 70% dark chocolate filled with a Lochlea whisky\!  
-     
-   \[图片省略\]20261201\_1101391019×1080 306 KB
+   I spend a lot of time lately planning projects and tasks before execution of the actual code, and often this is many long back and forth conversations with Claude or Codex. I find myself utterly burnt out from reading all the verbal diarrhea that these models throw at me. Please give me your tips on some configuration to make them more direct and succinct.
+
+2. **发言者 2**（回复第 1 条）：Try using a skill for this like one of these:ASD-STE100 Skill \[链接隐去\] \[链接隐去\]
+
+3. **发言者 1**（回复第 2 条）：thanks\!
 
 ### 讨论 3
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：how to create yoke on kid's chevron band pullover  
+1. **发言者 1**：有没有肥哥懂宝石的，小肥想买一块培育的星光蓝宝石戴着玩，淘宝上看了一堆感觉不太靠谱\( ﾟ∀。\)7，想问一下3-4克拉大概多少钱是正常价格  
      
-   Hi. I’ve started a Caron  Kid’s chevron band pullover sweater. It’s knitted on circular needle from the bottom up. I figured out how to add the sleeves to the sweater and there are now 200 stitches on the circular needle. The next instructions are:  
-     
-   Next rnd \(dec rnd\): \*K2tog. Knit to 2 stitches before the marker\(beg of sleeve\)Ssk. Slip marker. Repeat from \*around.  
-     
-   Rep dec rnd every 3rd rnd 7 more times, then every 2nd rnd 9 times more. 64 stitches remain.  
-     
-   I’ve done the math and to me, I’m only decreasing 4 stitches each decrease row, which is only a decrease of 68 stitches. The neck is supposed to be 7 1/2 inches wide and mine is almost 18.  
-     
-   Any help would be appreciated. Thanks\!
-
-2. **发言者 2**（回复第 1 条）：Welcome to the forum\!  
-     
-   \[链接隐去\]  
-     
-   You should have 2 markers at the join of the sleeves to the front and 2 more markers at the join of the sleeves to the back. Then there are 2 decreases each side of the 4 markers for 8sts decreased per round. Times 17 \(1\+7\+9=17\) that’s 136sts decreased leaving you with 64sts.
-
-### 讨论 4
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：\[閒聊\] 台灣人很愛看星座  
-     
-   一直以來都覺得都覺得  
-   其實實實在在的把生活過好  
-   好像也不用迷信的一直透過星座跟生肖等運勢來想像自己生活會不會過得好  
-   但最近因為工作有點不順開始接觸星座反而真的會讓自己安心一點  
-   後來想想這樣也沒有不好
-
-2. **发言者 2**（回复第 1 条）：有些人不相信星座，但真愛來的時候
-
-3. **发言者 2**（回复第 1 条）：研究星座資料比誰都來得認真，所以
-
-4. **发言者 2**（回复第 1 条）：這種事真的很難說。
-
-5. **发言者 2**（回复第 1 条）：不相信的這一派，她們認為生長環境
-
-6. **发言者 2**（回复第 1 条）：關鍵
-
-7. **发言者 2**（回复第 1 条）：她們認為生長環境才是關鍵
-
-8. **发言者 3**（回复第 1 条）：這種跟宗教是類似的 是在讓你安心
-
-9. **发言者 3**（回复第 1 条）：的 不是在讓你判斷做決策的
-
-10. **发言者 4**（回复第 1 条）：國師就是這樣產生的
-
-11. **发言者 3**（回复第 1 条）：例如一件事有A方法和B方法 你不知
-
-### 讨论 5
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Installations of Huginn fail on VPS  
-     
-   What app is this about, and its version: huginn 2026.02.20~ynh1  
-     
-   What YunoHost version are you running: 12.1.43  
-     
-   What type of hardware are you using: VPS bought online  
-     
-   Describe your issue  
-   Hello\!\! I am having my installations of huginn fail on  a VPS. I have the cheapest hostinger tier\* and Huginn was the first thing I tried to put on yunohost after setting it up, so I’m pretty out of my depth on what to do next, hoping I just missed something obvious:crossed\_fingers:. Thanks\!\!  
-     
-   \(I looked around on here and on a web search and found some possible issues with ARM machines for huginn in general and installation problems for two character long admin names, so I will add that my username is over 3 characters, but it is an ARM machine, I think?\)  
-     
-   \*4 GB RAM  
-     
-   50 GB NVMe disk space  
-     
-   4 TB bandwidth  
-     
-   Share relevant logs or error messages  
-   it says i cannot post links because i am new sorry\!\! it is at /raw/horunabupe idk. i can edit this to put it here if thats allowed
-
-2. **发言者 1**（引用未收录发言）：thank you for responding\! does this mean once they do something i can install it and i just need to hold my horses?
-
-3. **发言者 2**（回复第 1 条）：Yes, we’re run by volunteers and I don’t have push access in that repo.  
-     
-   If you want to deploy it asap then I’d make your own local copy for testing until the change gets merged. Just make sure the test have passed before doing so.
-
-4. **发言者 1**（回复第 3 条）：oh that is fine\!\! sorry i did not mean to rush you, i just wanted to be sure i knew what you meant. thank you for the help :saluting\_face:
-
-5. **发言者 2**（回复第 1 条）：The change was added. Try it out.
-
-### 讨论 6
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Cinnamonのスクリーンショットツールが変更  
-     
-   CinnamonのスクリーンショットツールがGnome ScreenshotからCinnamon Screenshotに置き換えられました。  
-     
-   これで保存ダイアログが出るようになってちょっと困惑しましたが、設定から自動保存を選べるようです。
-
-### 讨论 7
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：某社区: Gymtype – A Gym for Coding and Typing  
-     
-   I created this cause i felt there was a growing need to keep in practice the skill of typing and coding by hand.But does doing the same thing over and over get boring, i dont think so the background should help keep you a bit more stimulated i think .anyways let me know if you have any thoughts or improvements.
-
-### 讨论 8
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：A good discover : triggahfunk  
-     
-   \[图片省略\]
-
-### 讨论 9
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：\( ﾟ∀。\)说起来肥哥们做噩梦的时候，是会一直1“啊啊啊啊啊”地逃还是2“我好怕我好怕”地游走还是3“淦他娘的跟你们爆了”然后开始攻击噩梦里具象化的东西呢  
-     
-   之前我是1\+2但这几天开始3了，不知道是年底压力太大还是别的什么影响
-
-2. **发言者 2**：跑到无处可逃的时候就开始ttk了\( ﾟ∀。\)7
-
-3. **发言者 3**：我的噩梦通常不是鬼怪或者坏人等有实体的对象，而是天灾或者意外，能做的往往只有独自悲伤\( ´\_ゝ\`\)
-
-4. **发言者 4**：硬了（?）
-
-5. **发言者 5**：其实是害怕到走不动路\( ´\_ゝ\`\)
-
-6. **发言者 6**：没有过追逐（？
-
-7. **发言者 7**：要不死命跑不动，要不整个人飞起来\( ﾟ∀。\)还有莫名奇妙的非线性移动
-
-8. **发言者 8**：完全无法控制梦中的行动\( ﾟ∀。\)但是遇到一些相当绝望的情况（比如考试结束前五分钟一字没写）会突然意识到是梦于是醒过来\( ﾟ∀。\)
-
-9. **发言者 9**（回复第 3 条）：\[引用第 3 条\]  
-     
-   一样
-
-10. **发言者 1**：\( ﾟ∀。\)/确实吼，天灾之类的情况只能躲，虽然我梦到的这方面相对不太多  
-     
-   但考试、啊那确实！都当了几年社畜了还是会突然梦到在做高数题但我已经完全忘光光了的情况！往往会是认知到“wait a fu\*king minute我不是都社畜了吗我什么还要考试”后突然就僵直画面-醒来了  
-     
-   我们至今还没从上学的ptsd里逃离吗\( ﾟ∀。\)
-
-11. **发言者 10**：4.邀请怪物来自己卧室做爱  
-     
-   \( ´ー\`\)不知道怎么回事但我确实做过这样的梦。大致内容是住酒店时看见怪物在走廊游荡，于是大开房门邀请他来操我  
-     
-   可惜还没来得及发生什么就醒了\( ´ー\`\)
-
-### 讨论 10
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Undo and some windows locking during doing project  
-     
-   Hi  
-     
-   I got big problem that I cant solve. I tackled it once two years ago, couldnt fix it. Stayed on 4.0.2 for 2 years. Now I wanted to try newer blender again and it’s same thing.  
-     
-   When I open older files \(I need to, cause of my work\). Everything works fine until at random im losing undo memory, it’s also not recording any new history to undo. At the same time it’s locking those windows in left lower corner for actions I do. They are grayed out and I cant change anything there.  
-     
-   Right now I have fresh windows installation, fresh blender 5.3 I tried to append older 4.0.2 files into new fresh 5.3 file but it still changes nothing :frowning: Cant find anything about it anywhere cause under “undo problem” there are only tutorials how to change memory limit in settings, not many real problems  
-     
-   Edit: When I open file on other PC everything is right. So it’s even weirder for me now  
-     
-   \[图片省略\]Przechwytywanie2297×1397 2.21 MB
-
-2. **发言者 1**（引用未收录发言）：Thx for an answer. It looks like my userpref is corrupted. I tried to turn off addons one by one already, but it didnt help. Guess I will transfer all my settings by hand and see if it will help  
-     
-   Edit: It looks like that was the solution :smiley:
-
-### 讨论 11
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：\[A VENDRE / PRICECHECK\] 7900xtx  
-     
-   Je cherche surtout un prix parce que je n'ai aucune idée du marché avec les fluctuations dues à l'IA. Les sous de cette vente me serviront à acheter un objectif pour faire de la photographie animalière.  
-     
-   Voilà ce que je vends \(facture initiale\), config achetée chez Dubaro en Décembre 2023.  
-     
-   \[图片省略\]image855×740 128 KB  
-     
-   Raison de la vente :  
-     
-   J'ai changé de GPU en décembre 2025 parce que je voulais le RTX. La 7900xtx est sur une étagère dans sa boite depuis, en me disant que ça pourrait dépanner au cas où.  
-     
-   \[图片省略\]image1201×350 24.9 KB  
-     
-   j'ai essayé de trouver le prix de l'occas pour une 7900xtx mais je comprends pas la disparité des prix que je trouve, sur vinted y'en a pas une seule sous 1100€ et sur le bon coin y'en a une listée à 700 balles.  
-     
-   Donc même si vous achetez pas, me donner un prix auquel je n'arnaque pas l'acheteur sans me faire arnaquer moi même m'avancerait déjà pas mal.  
-     
-   Merci\!
-
-2. **发言者 1**（引用未收录发言）：Mon kit appareil photo \+ objectif va me couter autour de 2000balles, c'est pour ça que je veux "alléger" la facture en la revendant. Merci pour le post détaillé.
-
-3. **发言者 2**（回复第 2 条）：Je comprends.  
-     
-   À toi de gérer le risque d’une défaillance de ta 5080 sur les 5 prochaines années.  
-     
-   Avant on se posait pas la question. Mais maintenant outre les prix délirants, c’est même la disponibilité de ces cartes high end qui est remise en cause.  
-     
-   nVidia et AMD quittent le marché des particuliers …  
-     
-   Bon courage dans ta réflexion \!
-
-### 讨论 12
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Knit Penguin  
-     
-   Keeping with our penguin theme this Christmas, I knit a wee penguin for my niece. He is about 6 inches tall. I used safety eyes instead of buttons. And left off the ornament hanger, but otherwise used this free pattern Penguin Ornament Kit - DIY Knitting Project \| KnitPicks  
-     
-   \[图片省略\]IMG\_20261201\_1430538821920×2560 838 KB  
-     
-   \[图片省略\]IMG\_20261201\_1428574941920×2560 946 KB  
-     
-   \[图片省略\]IMG\_20261201\_1428486141920×2560 948 KB  
-     
-   \[图片省略\]IMG\_20261201\_1428367051920×2560 741 KB
-
-2. **发言者 2**（回复第 1 条）：Wow\! What a cuddly cutie\!
-
-3. **发言者 3**（回复第 1 条）：Adorable \!
-
-4. **发言者 4**（回复第 1 条）：Absolutely and cuddly-ablely adorable\!
-
-### 讨论 13
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：The Microcontrôland project
-
-### 讨论 14
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：queue\_free发言者 1not发言者 1working  
-     
-   Godot发言者 1Version  
-   4.6.2  
-     
-   Question  
-   I发言者 1am发言者 1making发言者 1a发言者 1game发言者 1where发言者 1you发言者 1have发言者 1to发言者 1click发言者 1tiles发言者 1and发言者 1I发言者 1need发言者 1to发言者 1delete发言者 1the发言者 1tiles发言者 1\(StaticBody2Ds\)发言者 1after发言者 1they发言者 1have发言者 1been发言者 1clicked发言者 1but发言者 1queue\_free\(\)发言者 1doesn’t发言者 1do发言者 1anything  
-     
-   \(I发言者 1am发言者 1new发言者 1to发言者 1godot发言者 1and发言者 1don’t发言者 1know发言者 1much发言者 1gdscript发言者 1but发言者 1the发言者 1internet发言者 1said发言者 1to发言者 1use发言者 1queue\_free\)  
-     
-   I发言者 1don’t发言者 1know发言者 1how发言者 1to发言者 1properly发言者 1send发言者 1my发言者 1code发言者 1but发言者 1here:  
-     
-   extends发言者 1StaticBody2D  
-     
-   \[某参与者\]发言者 1var发言者 1animated\_sprite\_2d:发言者 1AnimatedSprite2D发言者 1=发言者 1$AnimatedSprite2D  
-     
-   \[某参与者\]发言者 1var发言者 1timer:发言者 1Timer发言者 1=发言者 1$Timer  
-     
-   var发言者 1IsClicked发言者 1=发言者 1false  
-     
-   func发言者 1\_on\_input\_event\(viewport:发言者 1Node,发言者 1event:发言者 1InputEvent,发言者 1shape\_idx:发言者 1int\)发言者 1→发言者 1void:  
-     
-   if发言者 1Input.is\_action\_just\_pressed\(“click”\)发言者 1and发言者 1not发言者 1IsClicked:  
-     
-   animated\_sprite\_2d.play\(“clicked”\)  
-     
-   IsClicked发言者 1=发言者 1true  
-     
-   func发言者 1start\_the\_timer\(\):  
-     
-   if发言者 1IsClicked:  
-     
-   timer.start\(\)  
-     
-   func发言者 1\_on\_timer\_timeout\(\)发言者 1→发言者 1void:  
-     
-   queue\_free\(\)
-
-2. **发言者 2**（回复第 1 条）：You发言者 1never发言者 1start发言者 1the发言者 1timer.
-
-3. **发言者 2**（引用未收录发言）：That’s发言者 1not发言者 1the发言者 1problem发言者 1here.发言者 1The发言者 1problem发言者 1is发言者 1that,发言者 1based发言者 1on发言者 1the发言者 1provided发言者 1script,发言者 1the发言者 1start\_the\_timer发言者 1function发言者 1is发言者 1never发言者 1called,发言者 1hence发言者 1the发言者 1timer发言者 1never发言者 1starts.
-
-4. **发言者 3**（回复第 1 条）：is发言者 1the发言者 1whole发言者 1script发言者 1here发言者 1and发言者 1is发言者 1the发言者 1function发言者 1global?发言者 1that发言者 1could发言者 1be发言者 1happening,发言者 1but发言者 1you发言者 1also发言者 1have发言者 1a发言者 1point发言者 1发言者 2
-
-### 讨论 15
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：最近在研究国外的一些小工具，发现有个叫 Advent Calendar 的东西，简单来说就是从 12 月 1 日到圣诞节，每天拆开一个小惊喜。  
-     
-   觉得挺有意思，就顺手做了一个可以让朋友参与的网页版：\[链接隐去\]  
-     
-   然后想到一个问题，如果这 10 个格子分别让 10 个朋友来填，我能凑齐吗？  
-     
-   今年刚好 40 岁，回想了一下自己这些年的人际关系。  
-     
-   大学同学基本不联系了，以前关系不错的同事，离职后也慢慢断了联系。某社区上倒是有不少人，但大部分聊天记录都停留在几年前。  
-     
-   有时候刷到某个老朋友的朋友圈，想找他聊几句，又不知道该说些什么，最后点个赞就划过去了。  
-     
-   其实也不是没有时间。每天刷手机、看视频、逛 V 站，几个小时还是有的，但好像越来越不愿意主动去维系一段关系了。  
-     
-   我甚至觉得，现在让我认识一个新朋友，比让我学一门新的编程语言还难。  
-     
-   不知道这是年龄的问题，还是程序员这个职业的问题，又或者只是我个人的问题。  
-     
-   还有一个比较矛盾的地方，平时觉得一个人待着挺舒服的，真意识到自己没几个朋友的时候，又觉得哪里不太对劲。  
-     
-   想问问 V 站的各位，特别是已经结婚、有孩子的中年人：  
-     
-   你们现在还有自己的朋友圈子吗？不算亲戚和现任同事，那种没事也能约出来吃顿饭、聊聊天的朋友，还有几个？  
-     
-   另外，朋友越来越少这件事，你们是觉得遗憾，还是反而觉得轻松了？
-
-2. **发言者 2**：如果你平时和朋友交流也是像你在 v 站发的主题那样全部让 AI 生成内容, 那没有 10 个朋友简直太正常了.
-
-3. **发言者 3**：我 26，也差不多是这种状态，不刻意维护的话很多关系都淡了，但我始终觉得有现在几个就足够了
-
-### 讨论 16
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Overcast landscape  
-     
-   \[图片省略\]DSC064461919×1279 1.71 MB  
-     
-   DSC06446.ARW.xmp \(11.1 KB\)  
-     
-   DSC06446.ARW \(117.6 MB\)  
-     
-   I found this one quite challenging to tone/grade because of the overcast day and flat light.  
-     
-   This files is licensed Creative Commons, By-Attribution, NonCommercial.
-
-2. **发言者 2**（回复第 1 条）：Nice shot of a beautiful landscape\!  
-     
-   A more natural version:  
-     
-   \[图片省略\]DSC064462000×1383 888 KB  
-     
-   DSC06446.ARW.xmp \(23,2 KB\)  
-     
-   and a more painterly one:  
-     
-   \[图片省略\]DSC06446\_012000×1383 907 KB  
-     
-   DSC06446\_01.ARW.xmp \(31,0 KB\)
-
-3. **发言者 3**（回复第 1 条）：Probably way over the top. DT nightly from a few days ago.  
-     
-   DSC06446.ARW.xmp \(24.1 KB\)  
-     
-   \[图片省略\]DSC064461536×1023 870 KB
-
-4. **发言者 4**（回复第 1 条）：\[图片省略\]DSC064462300×2300 1.93 MB  
-     
-   no XMP -  dt 5.7 \(personal experimental modules \)
-
-5. **发言者 5**（回复第 1 条）：\[图片省略\]Landscape\_PIX2058×1538 732 KB  
-     
-   My take…  Not super happy with it, I need to try another crop…  
-     
-   发言者 1 What is the location? Italia, I can guess but more precisely?
-
-6. **发言者 6**（回复第 1 条）：FerrumPix and GIMP  
-     
-   \[图片省略\]DSC06446 FerrumPix and GIMP \(jpegli\)3000×2000 1.04 MB
-
-7. **发言者 2**（回复第 1 条）：DSC06446.ARW.xmp \(19,5 KB\)  
-     
-   \[图片省略\]DSC06446\_022000×1385 808 KB  
-     
-   Edit: I changed colours a bit
-
-8. **发言者 1**（回复第 5 条）：It’s Cavalese, it’s actually pretty infamous in the US.
-
-9. **发言者 1**（引用未收录发言）：I love it, thank you\!
-
-10. **发言者 7**（回复第 1 条）：\[图片省略\]DSC064462200×1335 2.16 MB  
-     
-   DSC06446.ARW.xmp \(29,9 KB\)
-
-11. **发言者 1**（引用未收录发言）：Not trying to start anything\!
-
-### 讨论 17
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Discourse not noting suspended account in ID card  
-     
-   No indication of suspension in the ID card...  
-     
-   \[图片省略\]Screenshot\_20261130\_090630\_Chrome1019×667 59.3 KB  
-     
-   Like so... nice and prominent.  
-     
-   \[图片省略\]Screenshot\_20260630\_100231\_Chrome1018×1077 133 KB
-
-2. **发言者 2**（回复第 1 条）：How do you know that the user is actually suspended?
-
-### 讨论 18
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：\[閒聊\] 日本暢銷作家豪宅  
-     
-   \[链接隐去\]  
-     
-      真的是小叮噹  
-      大雄強迫讀書道具耶  
-     
-      現實生活中  
-      真的有機器會提醒:  
-      "時間到了該休息了"??  
-     
-      休息15分鐘之後  
-      又再提醒:  
-      "請回到工作崗位"  
-      很自律的又回到書桌繼續寫作  
-     
-      作家松岡圭祐的寫實生活  
-      頻道強調絕對是真實的並非AI  
-     
-      而且是請作家本人帶著攝影機所拍下的一切  
-      歐洲貴族式裝潢
-
-2. **发言者 2**（回复第 1 条）：好..華麗
-
-### 讨论 19
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：某社区: Clay.site, website hosting you run from inside Claude and ChatGPT
-
-### 讨论 20
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Anticipation of Focal Scala Utopia Evos  
-     
-   Hello and goodwill to all my Naim friends,  
-     
-   I have my long anticipated speakers arriving tomorrow at around 1pm\!  
-     
-   Oh my goolygoolygosh\! What the hell have I done\! Listening to my system now at full pelt soumds incredible\!  
-     
-   I have an amazing set up and am very much looking forward to the new speakers. Lol\!  
-     
-   It has been on the cards for a long time and I have done it\!  
-     
-   Big Dan has really given it the big one this time with new speakers\! Hopefully they turn up tomorrow guys\!  
-     
-   Welcome to Big Dan’s cable dressing lab\!  
-     
-   \[图片省略\]174491920×1440 456 KB  
-     
-   \[图片省略\]174481920×1440 405 KB
-
-2. **发言者 2**（回复第 1 条）：Incoming Focal Scala Utopia Evos…. That’s quite a pair of speakers, Dan \!  
-     
-   Good luck with the new arrivals tomorrow :crossed\_fingers::crossed\_fingers:
-
-3. **发言者 1**（回复第 2 条）：Thank you so much\! Big boys coming in\! Can’t wait\!
-
-4. **发言者 3**（回复第 1 条）：Fabulous… good luck from me too\!
-
-5. **发言者 1**（回复第 1 条）：Thank you so much for your support. This is 2nd date booked in so hopefully all goes to plan\!  
-     
-   Long awaited\! And then the run in as they have been used for 1 hour only\!
-
-6. **发言者 4**（回复第 5 条）：Good luck with them Dan. Do you plan on upgrading after these?
-
-7. **发言者 5**（回复第 5 条）：\[图片省略\] 发言者 1:  
-     
-   And then the run in as they have been used for 1 hour only\!  
-     
-   That won’t be a problem, get that Russian stuff on you love\!
-
-8. **发言者 6**（回复第 1 条）：Exciting times.  
-     
-   I love the first listen with new gear and choice of first track is always good fun.  
-     
-   Anyway I hope you’ve been able to allocate enough time to bond with new speakers tomorrow given is a work day…..
-
-9. **发言者 1**（回复第 8 条）：I am not going into work tomorrow\! I’m self employed and am having problems with the job which I need to review whilst listening to music\! Be back when I can and weather is bad right now…\!
-
-10. **发言者 7**（回复第 1 条）：I hope the speakers arrive on time and the installation goes smoothly.
-
-11. **发言者 1**（回复第 10 条）：Thanks Paul. Much appreciated.
-
-### 讨论 21
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：荣耀天气开始有摇一摇广告了。清除数据，开启基本服务，啥都没有一干二净但是也啥都看不到。开启完整服务，刚开，不会要求设备动作权限，退出去不会要求动作权限，重新再打开，突然申请了动作权限，开始出现摇一摇广告。所有新的动作权限申请默认都是允许使用，这个能接受吧我手动调整一下，原本不塞广告的地方塞了长达五秒的广告就非常傻逼了。
-
-2. **发言者 2**：会不会是手机出保修期了\(　ﾟ 3ﾟ\)
-
-3. **发言者 3**：手机天气app推荐breezy weather，开源无广告
-
-4. **发言者 2**：不嫌UI简陋可以用中国天气，是气象局的官方手机决策气象服务客户端，功能挺多的
-
-5. **发言者 4**：weawow也不错，界面清爽无广告
-
-### 讨论 22
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：A design for a mechanical computer
-
-### 讨论 23
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：How to create a "Reset island" action in a puzzle game?  
-     
-   Godot Version  
-   Godot 4.8 rc1  
-     
-   Question  
-   Hi \! I would like to implement a “Reset island” action, similar to the one found in A Monster’s Expedition.  
-     
-   Here is a clip to show what I mean :  
-     
-       
-     
-   I know that there is a UndoRedo class in Godot, but I do not know if it can be used for such an action.  
-     
-   Can you give me some hints please ?
-
-2. **发言者 2**（回复第 1 条）：Store the initial position and properties of each node in themselves, then have a function that goes through them all and calls a function to set them back.
-
-3. **发言者 1**（回复第 2 条）：I’ll try creating a method called  “reset\_node” and and connect them to an autoload signal.
-
-### 讨论 24
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：充值时间：\(2026 年 12 月 3 日，周四\)上午 8:00  
-     
-   Tibo: 全球重置将于明天太平洋标准时间下午 4 点左右进行。我们又回来了
-
-2. **发言者 2**：使劲造吧
-
-3. **发言者 3**：土区的 chatgpt plus 还值得续费吗？如果有人需要的话我可以出租出去
-
-4. **发言者 4**：搬运消息都整不明白时间 丢人
-
-5. **发言者 5**：都 9 点了 估计 tibo 参加葬礼去了
-
-6. **发言者 6**：有说是 12 月 2 日的, 到底是哪天?
-
-7. **发言者 7**：转换成北京时间应该是 2026 年 12 月 3 日 早上 8:00
-
-8. **发言者 8**：秀儿
-
-9. **发言者 9**：靠, 为啥还没有重置, tibo 误我啊  
-     
-   本来昨天看到重置让 antigravity 委派给 codex \(astra 6.2\+max\) 来干活, 干到一半用完停了; 现在发现不重置, 只能让 antigravity 自己干了
-
-10. **发言者 10**：不对吧，我让 AI 算了一下是今天。  \[链接隐去\] \[链接隐去\]
-
-11. **发言者 11**：昨天就有人发帖子说今天重置，我蹬完了，妈的 where is my fucking reset
-
-### 讨论 25
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Let read the NEWS  
-     
-   Sup yall,  
-     
-   I thought it might be fun to discuss News Articles as we work on our way forward of reading\! Since online news sites are easy to access and typically free to read, I thought it might be fun to read and then discuss the implications\(Especially for those of us who live here.\)  
-     
-   With the introduction of the new forum, we can also keep things in smaller threads, so please feel free to post which ever news stories you are reading with a link so everyone can go to and read\!  
-     
-   But anyway, I’ll start with this. A topic from Easy NHK about how expensive food has become in Japan.
-
-2. **发言者 1**（回复第 1 条）：One this that always get me when I read about price increases is how they always seem to blame the “filthy 外国人”. Like yea, Tourism COULD raise prices a little bit, but I super duper doubt the increase is causing the constant rising of prices. Greedy companies be greedy and can get away with it.
-
-3. **发言者 2**（回复第 1 条）：in all fairness, they say the hotels have gone up in price due to the many foreign visitors. I’m not reading the sentence as foreign visitors being fault for the rest of what is mentioned in the article.  
-     
-   That being said, of course NHK Easy is not serious in-depth journalism, and I also dislike the general tendency of foreigner-bashing for pretty much any problem that surfaces
-
-4. **发言者 3**（引用未收录发言）：\[图片省略\] 发言者 1:  
-     
-   農林水産省  
-     
-   Pro tip. There’s only 11 ministries \(省\) in Japan and they’ll pop up in news articles all the time. Might be a good idea to throw them into your flashcard deck if that’s your thing.
-
-5. **发言者 1**（回复第 1 条）：Todays topic is this one\! About this year new fashion words\!  
-     
-   I think the article is talking about a figure skating couple that people have given the nickname of “りくりゅう”. But it randomly talks about Cyber attacks and Im not quite sure how that is supposed to fit in with everything  else.
-
-### 讨论 26
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Need Help Getting an ST7796S TFT Display working with an ESP32  
-     
-   Help, I'm trying to run a tft display with an ESP32 DevKit, but the screen just stays white. I don't know if there's something wrong with my code or if I've connected the wires incorrectly.  
-     
-   \[图片省略\]13a27e6effca09cb1e59f201548e58d897fa5140\_2\_1014x10001014×1000 149 KB  
-     
-   \[图片省略\]IMG\_3cbe0d64-9036-440f-82eb-cfd8d46508011024×397 45.9 KB  
-     
-   type or paste code here  
-     
-   I
-
-2. **发言者 2**（回复第 1 条）：have a look at how-to-get-the-best-out-of-this-forum, e.g.  
-     
-   give a link to the specific TFT display?  
-     
-   give details of how you connected the TFT to the ESP32  
-     
-   which graphics library your are using  
-     
-   post the code?
-
-### 讨论 27
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：\[閒聊\] 閉眼躺著還是睡不著  
-     
-   這陣子真的怪怪的  
-       本來是晚上11 12點  
-       一定很自然的直接到枕頭山  
-       好眠美夢  
-     
-       然而這兩個禮拜吧  
-       老是摸到凌晨三點左右  
-       很深的睡意才報到  
-       實在對健康很不好  
-       這...有解嗎?  
-     
-       選舉當天  
-       或是買菜日的話  
-       就是小睡一下  
-       最後硬撐著身體  
-       鬧鐘調七點左右  
-       先出門處理  
-       回來再繼續睡  
-     
-       例如現在  
-       明明晚上 23:00就到枕頭山了  
-       而且一直閉著眼睛  
-       頭腦也全面放空  
-       但居然無法入眠  
-     
-       這樣子躺著也不舒服  
-       結果還是起來上網了
-
-2. **发言者 2**（回复第 1 条）：晚上睡不著早上頻打睏的老人預備軍
-
-3. **发言者 3**（回复第 1 条）：那就不要閉眼，開著手機滑就會睡著
-
-4. **发言者 3**（回复第 1 条）：了
-
-5. **发言者 4**（回复第 1 条）：少喝點咖啡奶茶 多運動 好睡很多
-
-6. **发言者 5**（回复第 1 条）：自己睡不著時，在心裡默唸佛號，覺
-
-7. **发言者 5**（回复第 1 条）：得可以很快入睡。
-
-8. **发言者 6**（回复第 1 条）：不要試著放空，你腦袋裡亂想什麼你
-
-9. **发言者 6**（回复第 1 条）：就抓一個主題思考下去
-
-10. **发言者 6**（回复第 1 条）：等到你發現這個主題會亂歪就差不多
-
-11. **发言者 6**（回复第 1 条）：入睡了
-
-### 讨论 28
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：某社区: KlongPy 2 – Rust array language with Lean 4/Kani proofs and WASM REPL
-
-### 讨论 29
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：这一栋楼全是神人\(　^ω^\)
-
-2. **发言者 2**：联想到前段时间一直说的社会去责任化的新闻。  
-     
-   我感觉去责任化的人多起来，这种事情也会多起来。
-
-### 讨论 30
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Kthulhulhuhulu fhtangh  
-     
-   Here’s the little Cthulhu thing. It started as an exploration of Blender as a fast previsualization tool and ended up becoming an almost fully realized project.  
-     
-   \[图片省略\]bruno-armeni-immagine-2026-01-31-1400271318×914 94.9 KB  
-     
-   \[图片省略\]bruno-armeni-immagine-2026-01-31-1327551386×929 189 KB  
-     
-   \[图片省略\]bruno-armeni-immagine-2026-01-31-1318301453×893 125 KB  
-     
-   \[图片省略\]bruno-armeni-asda21920×1920 177 KB  
-     
-   \[图片省略\]bruno-armeni-asda1920×1920 303 KB  
-     
-   \[图片省略\]51920×1920 1.51 MB  
-     
-   \[图片省略\]Untitled3840×3840 1.04 MB  
-     
-   \[图片省略\]Untitled13840×3840 1.05 MB
-
-2. **发言者 2**（回复第 1 条）：Seeing the title I was anticipating some nonsense spam, not lovecraftian horror\!
-
-3. **发言者 3**（回复第 1 条）：Your character is cool… but also disgusting\!\! In a good way :grinning\_face:
-
-4. **发言者 1**（回复第 2 条）：Ph’nglui mglw’nafh Cthulhu R’lyeh wgah’nagl fhtagn, n’gha ahor syha’h fhtagn, y’hah nafl’zhro.  
-     
-   In his house at R’lyeh, dead Cthulhu waits dreaming, but for now he is merely sleepy, and in any case, he is lazy.
-
-5. **发言者 4**（回复第 4 条）：I swear I’ll never eat chicken again in my life :slight\_smile:
-
-6. **发言者 5**（回复第 1 条）：Horribly good.  
-     
-   Love the skin texture.
-
-7. **发言者 1**（回复第 5 条）：Kthulhu nglui-og, ilyaa hrii ph’nglui wgah’nagl fhtagn.  
-     
-   Kthulhu Meatball greets you from his dreaming abode.
-
-8. **发言者 1**（回复第 6 条）：Y’hah, ilyaa\!
-
-### 讨论 31
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：City - Lightening Abstract  
-     
-   Couldn’t sleep so forced myself to do a little painting. Kept it simple, and I didn’t worry about mistakes and left them as part of it.  
-     
-   Measures 12cm x 14cm : 5\+3/8in. x 4\+3/4in.  
-     
-   \[图片省略\]abstract2227×1774 1.11 MB  
-     
-   Also, I see I need to replace my tiny brushes. Oof\! They are in bad shape, heh. Luckily not a big expense, so can do that when I need to get change to do laundry tomorrow.
-
-### 讨论 32
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Trace a recursive DNS lookup in your browser
-
-2. **发言者 2**（回复第 1 条）：If the point is to explain recursive DNS that can be achieved in a single sentence without a vibecoded webapp.
-
-### 讨论 33
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Scene ignores Camera3D and only shows Control nodes  
-     
-   Godot Version 4.7  
-   The camera node in the screenshot below was working as intended until I copied it over to another scene to test its position, and now every time I try to start this current scene the camera just doesn’t work anymore, all I can see is control nodes. I tried adding a new camera node but it also didn’t work.  
-     
-   \[图片省略\]image1920×947 125 KB  
-     
-   \[图片省略\]image1939×1137 58.1 KB
-
-2. **发言者 2**（回复第 1 条）：You don’t have a real environment or light, so in-editor the preview is showing but in game there is no light to reflect color.
-
-### 讨论 34
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：\[链接隐去\]   
-    极搜自杀了，稍后启动退款及账户清算工作。  
-    所有款项，广告、收益、保险，都会折价退款，无需担心。退款程序正在构建中、、、预计两小时内完成  
-    听说肉身在国内。
-
-2. **发言者 2**：这是啥东西？
-
-3. **发言者 3**：有替代的吗
-
-4. **发言者 4**：是说人还是说服务？
-
-5. **发言者 5**：估计是人了，不过好奇这个频道难道就只有一个人在维护么。
-
-6. **发言者 6**：这是服务吗？名字像  
-   自杀又像是在说人，发个帖子看的不明不白的，就不能多说几句吗？
-
-7. **发言者 7**：是指 TG 的搜索服务么？好像是哟，提示：此群组无法访问了。
-
-8. **发言者 8**：原来极搜是一个人维护的吗
-
-9. **发言者 9**：人自杀了？
-
-10. **发言者 7**：看见了，出了关闭的公告了。
-
-11. **发言者 10**：肯定是服务停止维护了啊, 如果人自杀了谁来给你退款啊, 估计是肉身在国内,  钱也赚够了, 急流勇退
-
-### 讨论 35
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Whatcha' Knitting? December, 2026  
-     
-   Incredibly, here we are at the last month of 2026. All those projects posted have been a delight to see. Thank you for sharing them with the forum.  
-     
-   I hope it’s been a year of new adventures in knitting and crochet too. What have you finished recently and what’s on the needles or hooks?  
-     
-   Here’s the annual Advent Calendar to enjoy for the next few weeks.  
-     
-   \[链接隐去\]
-
-2. **发言者 2**（回复第 1 条）：After the long slog that was the Marsha shawl, I wanted something quick. So I cast on the Playday Hat by Celeste Murphy, owner of Fingerplay Studio near me.  
-     
-   \[图片省略\]10000179861920×1901 928 KB  
-     
-   As often happens, the colors aren’t quite true…there’s more contrast between the gold and green than shows here.
-
-3. **发言者 3**（回复第 2 条）：The colours and stitch pattern are lovely\!
-
-4. **发言者 2**（回复第 3 条）：Thanks\! I’m enjoying it.  It goes faster than the shawl, and is more interesting than the garter-stitch cardi I’ve got going.
-
-### 讨论 36
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：\[閒聊\] 意外發現這期發票中獎  
-     
-   原本這期雲端獎還沒開的時候  
-   在看一般獎都是全貢辜  
-   結果今天看信箱才發現自己這期中了1000  
-   感覺比之前發票中獎還要爽上好幾倍，喜上加喜\+\+
-
-2. **发言者 2**（回复第 1 条）：大放送 自己人限定
-
-3. **发言者 3**（回复第 1 条）：我中700元，沒中的真的是天選之人
-
-4. **发言者 3**（回复第 1 条）：我認識的人還沒聽說有人這期沒中
-
-5. **发言者 4**（回复第 1 条）：中了2張200的
-
-6. **发言者 3**（回复第 1 条）：正常最少有一張200元
-
-7. **发言者 5**（回复第 1 条）：紙本都還沒對
-
-8. **发言者 6**（回复第 1 条）：我有一次也是一開始看沒中
-
-9. **发言者 6**（回复第 1 条）：隔一天去看發現有中雲端獎
-
-10. **发言者 6**（回复第 1 条）：明明很多人沒中還在說正常有200
-
-11. **发言者 7**（回复第 1 条）：沒中獎是天選之人?中獎率多少???\!\!
-
-### 讨论 37
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：某社区: Subagents-MCP – Gemini and Codex subscriptions in claude.ai \($0 API\)
-
-### 讨论 38
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：R.I.P Michael Caine  
-     
-   Just seen that Sir Michael Caine has passed away.  
-     
-   Over a career spanning nearly 70 years, Caine became an icon of British cinema and appeared in more than 100 films - including The Italian Job, Alfie, Batman and of course Get Carter.  
-     
-   \[图片省略\]960px-Get-carter-trailer960×565 72 KB
-
-2. **发言者 2**（回复第 1 条）：A life well lived.  
-     
-   “I’ve had such a great time, I’d like to come back as me – and do it all over again."  
-     
-   RIP
-
-3. **发言者 3**（回复第 1 条）：Very sad loss. What a wonderful actor, in so many great films.
-
-4. **发言者 4**（引用未收录发言）：\[图片省略\] 发言者 9:  
-     
-   The Man Who Would Be King \( my personal fave\)  
-     
-   Hear hear\!
-
-5. **发言者 5**（回复第 1 条）：A sensitive and refined performance, a style that unfortunately no longer belongs in these times. He played very different characters, always leaving his own personal mark.  
-     
-   RIP
-
-6. **发言者 6**（回复第 1 条）：Don’t forget the “Muppets Christmas Carol”, one of his high lights. We’ll raise a glass to you this year as we watch it as our family tradition.
-
-7. **发言者 7**（回复第 1 条）：RIP Mr Caine, you’ve left your mark and it was a good one, you’ll be missed.  
-     
-   And please remember when you reach those pearly gates you have absolutely no need to blow the bloody doors off.  
-     
-   Thanks for everything you did, you were brilliant.
-
-8. **发言者 8**（回复第 1 条）：Always true to himself, never letting stardom go over his head.  
-     
-   “I’ve never forgotten my roots, and nobody should. They define you — though they shouldn’t limit you."  
-     
-   RIP Michael. :folded\_hands:
-
-9. **发言者 9**（回复第 1 条）：\[图片省略\]  
-     
-         the Guardian – 1 Dec 26  
-       
-     
-       
-         
-     
-   Michael Caine was a sensationally charismatic actor who became an...  
-     
-     One of the shooting stars of Britain’s swinging 60s, the Alfie star, who has died aged 93, was an actor with unmatched charm and an utterly distinctive vocal delivery
-
-10. **发言者 10**（回复第 1 条）：Fantastic career. Fantastic actor. Fantastic Legacy. RIP Michael Caine.
-
-11. **发言者 11**（回复第 1 条）：Not a lot of people know that
-
-### 讨论 39
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：求助，jp串内，在有暖气的室内怎么让温度降下来？已经尝试了关暖气阀，开窗还有开冷空调，还是好热，而且开窗还很吵\( ;´д\`\)想盖厚被子，盖不了厚被子的冬天算什么冬天啊\( ;ﾟдﾟ\)好想窝在厚厚的被子底下，厚厚的压在身上很有安全感･ﾟ\( ﾉд\`ﾟ\)我真是受够薄被子了，但是屋里温度不低，薄被子都很热\(╬ﾟдﾟ\)
+   jp献上
 
 2. **发言者 1**：分享图片
 
@@ -1023,19 +113,425 @@
 
 5. **发言者 1**：分享图片
 
-6. **发言者 2**：放几瓶冻成冰的水瓶
+6. **发言者 1**：分享图片
 
 7. **发言者 1**：分享图片
 
 8. **发言者 1**：分享图片
 
-9. **发言者 3**：搬到我家\(╬ﾟдﾟ\)有暖气你就珍惜吧
+9. **发言者 1**：分享图片
 
-10. **发言者 4**：把冰箱门打开
+10. **发言者 1**：分享图片
 
-11. **发言者 2**：喝冰水，喝到身体有点微冷就可以钻进被窝了（有点邪门但是可以试试）
+11. **发言者 1**：分享图片
 
-### 讨论 40
+### 讨论 4
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Crest, le "notch" qui se la joue couteau suisse  
+     
+   Article publié sur :			Crest, le « notch » qui se la joue couteau suisse - 某社区.fr  
+     
+   Fork de L4-Notchbar, embarquant près d’une quarantaine d’outils, Crest est une application gratuite et open source, pour Windows et macOS, logée dans un « notch » discrètement placé sur un bord de l’écran. Pour l’ouvrir, il suffit de glisser la souris dessus, ou d’utiliser un raccourci clavier. Cette « encoche magique » dévoile alors moult outils, tels qu’une télécommande pour votre lecteur audio ou…
+
+2. **发言者 2**（引用未收录发言）：Dans le même style pour macOS il y a GitHub - Ebullioscopic/Atoll: Dynamic Island for macOS · GitHub
+
+### 讨论 5
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：我远程服务器连接，用 tailscale 太卡了，换了 UU 简直爽爆了，直接可以远程用 agent harness , 但是有个有个缺点，端口映射必须开着远程控制，这个什么时候能优化一个大的就完美了
+
+### 讨论 6
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：DPS TT anyone?  
+     
+   Hi All, looking for anybody with experience of the Bauer dps turntable. I am considering TT options for my main system, I have a Rega P9 since 25 years \(still blows socks off digital sources\) but looking for something new for main stereo. Easy option is the NAIA, but the dps has intrigued me for years - would love to hear people’s experiences, especially if heard compared to a rega p10 or naia. I also wonder about longevity of support \(is he still a one man band?\)…  any advice much appreciated\!
+
+2. **发言者 2**（回复第 1 条）：A quick search shows that 发言者 5 has 3 turntables: DPS 3, LP12 Klimax, and Rega P9.  
+     
+   发言者 4 has a DPS too
+
+3. **发言者 3**（回复第 1 条）：Music Line in Germany used to use a Bauer DPS with an Aro fronting some of their show systems.  It sounded very good to me.  
+     
+   IIRC 某参与者 has a DPS3 with a Schroeder arm.
+
+4. **发言者 1**（回复第 2 条）：Thank you - that’s the guy I need to talk to\!\!
+
+5. **发言者 4**（回复第 1 条）：Hi 发言者 1,  
+     
+   as the friendly rooster said, I have a dps. It replaced a Pink Triangle Anniversary approximately at the same time you got your P9. Please give me a little time to summarize my experiences and feel free to ask any specific questions not already in your post.  
+     
+   Thanks to 发言者 2
+
+6. **发言者 2**（回复第 1 条）：When I was looking for a new turntable, some years ago, I had on mind the Vertere MG one, the Rega P10 , and the Origine Live.  
+     
+   The DPS was not tempting me because of the acrylic platter.  
+     
+   The Origine Live for no dealer in Paris area.  
+     
+   The P10 for its look and lack of weighty sound.  
+     
+   But I finally bought the P10. I found that globally I preferred the Rp10, more analog sounding.
+
+7. **发言者 1**（引用未收录发言）：How would you compare the sound of the dps to the p9?
+
+8. **发言者 5**（引用未收录发言）：For most of the time I used a Schroeder No. 2 pertinax, after a short time with the Bauer modified Rega RB250. I still have the Pertinax No.2 but use a Schroeder CB ebony most of the time now - a bit easier to setup and adjust. The No.2 does sound spectacular but take a bit of time to get there with fine tuning.
+
+### 讨论 7
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Video HW Accelleration support - device names please. DEBIAN O/S \(would welcome UBUNTU also\)  
+     
+   I have two Arduino Uno Q and the hardware video encoding is exposed as this  
+     
+   Decoding  
+     
+   v4l2h264dec  
+     
+   v4l2h265dec  
+     
+   v4l2vp9dec  
+     
+   Encoding  
+     
+   v4l2h264enc  
+     
+   v4l2h265enc  
+     
+   Please tell us all the equivalent devices for the new Ventuno Q.  
+     
+   I have tried my working Uno Q GStreamer Program with a Ventuno but it barely produces any frames/s at h264, while encoding at great speed on my Uno Q.  
+     
+   Note: I am using Debian OS 20261109-806 with Kernel 7.2.11-arduino1\+.  
+     
+   I can flash Ubuntu of course, but needed Debian to get my M.2 PCi HDD to be discovered.  
+     
+   I am sure all users of video processing will need to know the way to access the Qualcomm Hardware Encoding and Decoding with a Ventuno.  
+     
+   Thanks. Mike.
+
+### 讨论 8
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：IOCCC30 enters the OPEN state on 2026-12-08 02:00:02.102832 UTC
+
+### 讨论 9
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Cron Daemon error \('Inappropriate ioctl for device...'\)  
+     
+   What type of hardware are you using: Other\(?\)  
+     
+   What YunoHost version are you running: 12.1.43 \(stable\)  
+     
+   How are you able to access your server: The webadmin  
+     
+   SSH  
+     
+   Are you in a special context or did you perform specific tweaking on your YunoHost instance ?: No  
+     
+   Describe your issue  
+   For about a month now, I have been getting this error message from the automatic Diagnosis that runs twice a day, and I don’t understand what it is, what’s causing it or how to fix it.  
+     
+   This is what I get in the emails I receive to my admin account:  
+     
+   Subject: Cron &lt;root@ \[domain\] &gt; test -x /usr/sbin/anacron \|\| \{ cd / &amp;&amp; run-parts --report /etc/cron.daily; \}  
+   Date: Mon, 23 Nov 2026 06:25:46 \+0000 \(GMT\)  
+     
+   /etc/cron.daily/node\_update:  
+   stty: 'standard input': Inappropriate ioctl for device  
+   'unknown': I need something more specific.  
+   stty: 'standard input': Inappropriate ioctl for device  
+   ln: /opt/node\_n/n/versions/node/: cannot overwrite directory  
+   run-parts: /etc/cron.daily/node\_update exited with return code 1  
+     
+   It doesn’t seem to be a fatal error, but just irritating that it keeps coming up.  
+     
+   Share relevant logs or error messages  
+   See above
+
+2. **发言者 2**（回复第 1 条）：This looks to be an error from helpers v1 for app packaging.  
+     
+   To see which app is causing it  
+     
+   grep -rl "node\_update" /etc/yunohost/apps/\*/scripts/  
+     
+   To fix try the following in root:  
+     
+   rm /etc/cron.daily/node\_update  
+   rm -f /opt/node\_n/node\_update.sh /opt/node\_n/node\_update.log
+
+3. **发言者 2**（引用未收录发言）：It’s from an app you installed using the ynh\_cron\_upgrade\_node helper from v1 packaging. It’s a stale file and shouldn’t be regenerating after removal.
+
+### 讨论 10
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：How to obtain the strength to not overload myself…  
+     
+   When I’m in a locked-in period I can grind out a ton of new grammar points every day and handle all the reviews.  
+     
+   when I’m not in a locked-in period I struggle to do even 10 reviews before I feel like I can’t go on.  
+     
+   the solution is obviously to not add so many points when I’m locked in so that I don’t get overwhelmed with reviews when I’m not, but it’s so hard to restrain myself and not add 10 grammar points a day for a month and then have to deal with 1000 reviews every day. Feels like I’m wasting my high energy time but I’m really just saving my low energy future self…  
+     
+   Anybody else go through this?
+
+### 讨论 11
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Positive thumbs up  
+     
+   I guess one of my sons really is paying attention. He told me yesterday he had a coworker that wears lots of sweaters. Somehow the conversation came around to “my mother knits” and she is actually pretty good. \(Not how I would describe it\). He then said I think if you picked out a pattern &amp; yarn she would knit for you. Uh, wrong. She could be waiting for a long time. I suggested she should learn. I could point her in right direction. He said, she is too busy. Hey at least I got a “pat on the back” and my knitting is not going unnoticed.
+
+2. **发言者 2**（回复第 1 条）：Don’t you love it when people volunteer your time for you??  You might educate your son a bit about the time it takes to knit something, and that it has to be something you WANT to knit\!  
+     
+   But it IS nice that he obviously appreciates your skills\!
+
+3. **发言者 3**（回复第 1 条）：Oh it’s so nice your son was showing you off\!  
+     
+   And separately… oh dear, he doesn’t know how much time and effort it takes to make a sweater.  
+     
+   People who don’t knit do seem to have a tendency to offer knitters’ time and skill for free.  I’ve had suggestions i could go into business because people would buy a sweater for £30 or £40\!\! Ha ha.  More like £3000 or £4000 plus yarn costs don’t you think?
+
+4. **发言者 4**（回复第 1 条）：Nice to know that your son appreciates what you do. He just doesn’t realize the time and effort involved\! Maybe you could teach him to knit?  
+     
+   A coworker once commented to me and some knitter friends that it would be terrific to be able to knit if only because of the money one would save. We laughed.
+
+5. **发言者 5**（回复第 3 条）：I’ve had the same comment made to me several times.  People just don’t realize the time it takes to knit a sweater.  And they think all yarn comes from WalMart or Michael’s.   If I put a price on the time it took, and the cost of the yarn, to knit a sweater, their eyes would bulge.
+
+6. **发言者 2**（回复第 5 条）：I usually just tell them how much the yarn cost, and that stops them cold.  Sometimes I also mention the time it took, although I don’t really track that.
+
+### 讨论 12
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Strange bug in Blender 5.3 Armatures  
+     
+   I really need help with this, because I believe I’ve ran into a blender bug here.  
+     
+   My character no longer follows the armature. I do not understand why, because it was working before. I added an ik spline, and after that, all bone deformation disappeared. Re-parenting does nothing, re-weight painting does nothing. Deleting or adding bones does nothing. Moving modifiers around does nothing.  
+     
+   Nothing does nothing.  
+     
+   I can’t find information on any similar bug but this absolutely has to be one. I need this solved as quickly as possible for a project. So, please help\!  
+     
+   I can’t share the character file either, so sorry for that. Best I can do is share a part of the character mesh with part of the rig.
+
+2. **发言者 2**（回复第 1 条）：Hard to say without looking at the file…  
+     
+   Is the Armature modifier still on the mesh? And not disabled?  
+     
+   Are the vertex groups for the deform bones still on the mesh?  
+     
+   Do you have a backup file before you added the IK spline?
+
+3. **发言者 1**（回复第 2 条）：It has to do with the ik spline. If I delete the bezier curve, it seems to work again, I don’t understand why tho.  
+     
+   I’m already using one ik spline, why is this one not working?
+
+4. **发言者 3**（回复第 3 条）：Again, there’s no way to diagnose what’s wrong with an armature without access to the file
+
+5. **发言者 2**（回复第 3 条）：Vanilla or something like Autorig Pro or Rigify?
+
+6. **发言者 1**（回复第 5 条）：Blender only. I build my own rigs.
+
+7. **发言者 1**（回复第 1 条）：Only thing I can understand is that everytime I add a spline IK, everything breaks. When I add or remove others bones causes Blender to crash.
+
+8. **发言者 2**（回复第 7 条）：Can you try it in 5.2 or even older?
+
+### 讨论 13
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Hintergrundbilddatenerfassung  
+     
+   Schaut mal, werden hier etwa gerade neue Hintergrundbilddaten erfasst?  
+     
+   \[图片省略\]image1917×975 688 KB  
+     
+   Bildquellen:  
+     
+   \[链接隐去\]  
+     
+   \[链接隐去\]  
+     
+   \[图片省略\]image1297×879 343 KB
+
+### 讨论 14
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Could someone explain me how assembly works  
+     
+   Hello, I have been trying to figure out which part of an assembly code has to be changed in order to modify the variables, could anyone tell me what format do the variables usually have?
+
+2. **发言者 2**（回复第 1 条）：\[链接隐去\]
+
+### 讨论 15
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Using hearts as a resource  
+     
+   Godot Version  
+   4.7  
+     
+   Question  
+   Hello pretty people,  
+     
+   i’m trying to make a system in which abilities costs hearts.  
+     
+   imagine using an ability and it costs 2 out of your 5 hearts. those 2 hearts used would go on cooldown and for that cd time you would have only 3 hearts meaning that taking 3 dmg would kill you. after the cd time has expired the hearts are active again and you are back to the full 5.  
+     
+   ive managed to make one heart work making it a progress bar that shows the cooldown but im having issues making it work for other hearts too. mainly because i don’t know what would be the optional way to handle this situation. should i make a timer connected to each heart? or should i have an heart that i duplicate for each hp point? should it be a scene on its own?  
+     
+   ive watched some tutorials on hp bars and my process has stopped when ive had to start handling more hearts in cooldown.  
+     
+   i would put some script here but for now i really just need to understand what would be the best logic and from there go with scripting.  
+     
+   thanks\!\!
+
+2. **发言者 2**（回复第 1 条）：Building on the question above about whether each heart recovers on its own: if an ability spends 2 hearts, should both come back together when that cooldown ends? If so, would it be simpler to track each ability use as one entry \(amount plus time left\) and draw the hearts from that list, instead of giving every heart node its own timer?
+
+3. **发言者 3**（回复第 1 条）：Define a global variable \(total number of hearts\).  
+     
+   Reference this global variable in the Player’s script.  
+     
+   In the hit function module, loop through this total and assign a value to each heart individually.  
+     
+   The rest is easy to solve.
+
+4. **发言者 1**（引用未收录发言）：Every heart would have a separate cool down and some abilities would use more than one heart so yeah I need to do that
+
+5. **发言者 1**（引用未收录发言）：Super interesting stuff I’ll look into it thanks man\!
+
+6. **发言者 1**（引用未收录发言）：You’ve got the system I have in mind spot on when you were guessing how it worked. I’ll look into this and for sure each heart needs its cd
+
+7. **发言者 1**（回复第 1 条）：Do you guys think this would be a fun mechanic to have in a game to begin with?
+
+### 讨论 16
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：大概从半年前开始喜欢吃冷掉的红薯，倒不是有什么悲惨过往忆苦思甜，就是觉得冷之后更好吃  
+     
+   很可惜早餐铺老板当然不会同意“诶老板你能给我留两个冷红薯”，因为我也不确定能每天都去同一家早餐铺买红薯  
+     
+   现在天气冷，早餐里的红薯能放凉得更快了\(\*ﾟ∀ﾟ\*\)
+
+2. **发言者 2**：冷了的红薯更甜₍₍\(ง\`ᝫ´ \)ว⁾我也喜欢吃
+
+3. **发言者 3**：烤熟了然后放凉了吃
+
+### 讨论 17
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Linux 内核的 Netfilter 连接跟踪（conntrack）子系统中存在一个缺陷。远程攻击者可利用该漏洞，发送包含长扩展头的特制 IPv6 数据包分片，导致内部字节偏移量计算发生溢出并被截断。此错误会在数据包重组过程中破坏包头数据，进而导致连接跟踪机制对网络流量进行错误分类。因此，恶意网络流量可能会绕过防火墙规则，触及受限服务。  
+     
+   关闭 IPV6 可缓解  
+     
+   \[链接隐去\]
+
+### 讨论 18
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：\[閒聊\] 男生是不是睡覺都要開電風扇？  
+     
+   明明已經到不開冷氣睡覺也涼涼的天氣  
+   這陣子都換成只吹電風扇，每次看我枕邊人都覺得很妙  
+   一年四季不管夏天還是冬天，睡覺都一定要開著電風扇  
+   原因也蠻鳥的  
+   其一是因為沒風覺得空間悶，這我能理解  
+   其二是因為他說，他一定要聽風扇運轉的聲音才睡得著  
+   運轉的聲音在他耳裡是一種白噪音==\!?  
+   我之前覺得他在唬爛，趁他睡著把電風扇關掉看他會怎樣  
+   很神....  
+   不到五分鐘他就起來了，還碎碎念說幹嘛把風扇關掉  
+   玄學事件就這樣結束了  
+   一直到某次跟女生朋友們出門聊到  
+   才發現好像很多男生都離不開電風扇..  
+   就算冬天很冷也是要開著  
+   好奇各位男性同仁們也都是這樣的嗎..?  
+     
+   -----  
+   Sent from J某社区 on my iPhone
+
+2. **发言者 2**（回复第 1 条）：以下開放業配靜音電風扇
+
+3. **发言者 3**（回复第 1 条）：男性比較熱
+
+4. **发言者 4**（回复第 1 条）：我個人是為了空氣流通和干擾蚊子飛
+
+5. **发言者 4**（回复第 1 条）：行
+
+6. **发言者 5**（回复第 1 条）：我主要是為了趕走蚊子才開風扇，不
+
+7. **发言者 5**（回复第 1 条）：過不是直接吹，是反射，所以只有一
+
+8. **发言者 5**（回复第 1 条）：點對流的感覺
+
+9. **发言者 6**（回复第 1 条）：\+1看過一年四季都要開著吹的
+
+10. **发言者 7**（回复第 1 条）：建議離婚
+
+11. **发言者 8**（回复第 1 条）：看溫度
+
+### 讨论 19
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Paint Pen Christmas Cards  
+     
+   We still didn’t have enough cards for everyone, so I made a bunch more. Most are coming in a later post to avoid spoilers for my swap partners in the Christmas card swap, but these ones are different than the cards I sent out in the swap. They are drawn with paint pens on red and black paper. The Pac-Man cards were acrylic pen on black paper. I thought they’d be easy, but they were much harder to make than I anticipated. Straight lines are super important for them to look good. We love Nightmare Before Christmas, so I had to draw a few Jack Skellington cards too. I don’t love the metallic trees, but they were quick and easy and they are festive enough for family members I rarely see that don’t really value crafting anyway.  
+     
+   \[图片省略\]IMG\_20261119\_1305013751920×2560 1.03 MB  
+     
+   \[图片省略\]IMG\_20261119\_1130262131920×1440 438 KB  
+     
+   \[图片省略\]IMG\_20261118\_14\[数字标识隐去\]×1440 482 KB
+
+2. **发言者 2**（回复第 1 条）：Great cards\! The Pacman ones are soooooooo cute\!
+
+3. **发言者 3**（回复第 1 条）：These are super\! The Pac-Man ones are so clever, but they’re really all such nice handmade cards. It’s great that you found quick ones that don’t look quick for the people on your list who don’t appreciate handmade all that much. I’m quite lucky that pretty much everyone on my gift list appreciated handmade things - sometimes maybe a little too much.
+
+4. **发言者 4**（回复第 1 条）：These are AWESOME\! The pac-man trees are so cool/ they might be my faves of the bunch.
+
+### 讨论 20
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Ventuno Q failed after 1 reboot - No Wi-Fi, No USB, No HDMI signal  
+     
+   I received the Ventuno Q after waiting for weeks then it failed completely and is currently unusable. I originally connected it in the App Lab through USB successfully then enabled its WiFi for my network successfully. Then I ran 1 session over wifi during which it worked well and I installed some ROS2 packages on the Ubuntu.  
+     
+   When I rebooted the board, it could no longer connect to App Lab via wifi, or via USB. Then I tried plugging in a monitor through HDMI and the monitor got no signal. I now have no way of using the board at all, not over wifi, not over usb, not with keyboard and monitor.  
+     
+   The board still powers has a green light on and shows the arduino animation on the LEDs then heart. Then it connects to nothing at all.  
+     
+   Other users have reported the same issues so it's not just me. I have no way of getting anything out of it at the moment and it's completely worthless.  
+     
+   I am really disappointed. I wrote software for this board for 2 months and I waited for it to ship for weeks. On the second time I booted it, it failed completely and became unusable.  
+     
+   What am I supposed to do?
+
+2. **发言者 1**（引用未收录发言）：Hi, thank you for the advice. Can you help me understand why it died like this and why I have to spend my time flashing it and why it won't simply die again?
+
+3. **发言者 1**（引用未收录发言）：I flashed it and and didn't install any software yet. The usb-c connection to the computer and the wifi started working again, but the usb-A ports don't work now.  
+     
+   Seriously what is wrong with this board/linux?\!?\!?\!
+
+### 讨论 21
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
@@ -1047,88 +543,47 @@
 
 3. **发言者 3**（回复第 1 条）：I always felt unit tests were far from sufficient. This makes perfect sense.
 
-### 讨论 41
+4. **发言者 4**（引用未收录发言）：What I've been \(trying to\) do at work, where I have similar problems, is to have some auxiliary structure that explicitly encodes relevant decisions but isn't accessible outside of tests. And then a test asserts "we did X and not Y".
+
+5. **发言者 5**（引用未收录发言）：Not in Lisp, but I'm working on some mutation testing stuff at the moment that supports "mutant plugins" where you can provide functions that operates on an AST that matches certain shapes and rewrite them according to some criteria. An easy example would be shuffling / reparenthesizing operations that you would expect to associative &amp; commutative.
+
+6. **发言者 6**（引用未收录发言）：do they \*have\* to rely on them? I see an incredible amount of cargo-culting around skills, and since these coding agents don't use them deterministically, it's very hard to evaluate whether they actually make a meaningful difference in consistency.  
+     
+   If you've seen attempts to study their effect in a more methodical way, I'd be interested in seeing them if you have a link.
+
+7. **发言者 7**（回复第 6 条）：The superpowers repo talks about testing that the skills are actually useful. Idk if their testing is any good
+
+### 讨论 22
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：Why does hot pixels always sit below the composite module?  
+1. **发言者 1**：Nerds an Herds \#5 \( Freitag, 11.12.2026, 20:00\)  
      
-   I’m editing an image that I’m using the composite module on to bring in patches from another image in my roll. When I use the hot pixels module it ONLY denoises the base image, not the image that I have brought in with composite.  
+   Oh\!  
      
-   I tried to move the composite module down below \(before\) hot pixels but Darktable does not allow it \(or the opposite, bringing hot pixels up above, after the composite\)  
+   Im Streamplan steht, das am Freitag den 11.12 eine neue Folge Nerds an Herds geben wird.  
      
-   Am I correct in understanding this is a bug? Other modules like color calibration also can’t be moved, but they do affect the other image within my composite. How can I get this patched?
-
-2. **发言者 2**（回复第 1 条）：Hot pixels detects pixels that are always on at their maximum \(hence hot\).  It’s early in the pipe because it’s looking at the raw sensor data.  Anything looking at the raw sensor data, such as raw denoise, wont be of any use on a composite.  You’d have to go into the image the composite is from and do the changes there.
-
-### 讨论 42
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Help with two at a time sleeves  
+   Momentan mit  
      
-   Hello\!  I’m back and I’m on the sleeves of my sweater. My local friend set me up with two at at time with one long circular and it’s going really well. I have come to the decreases and am finding that I don’t understand the instructions. I thought I did, but now that I look, I think my first two decreases are incorrect.  I have several questions.  
+   Tini  
      
-   Decreasing round:  K1, K2tog, Until the last 3 sts of round, SSK, K1  
+   Sofia  
      
-   K 5 rounds  
+   Gregott und  
      
-   I have BOR markers and this seems to happen all before those?  So do I start 9 sts before the BOR?  
+   Eddy.  
      
-   Is the decrease row one row and then knit 5 more and the 6th is the decrease row?  
-     
-   For the second sleeve, is the decrease reversed?  So start with the SSK, K1, K3, K2tog, K1 then slip marker?  
-     
-   Thanks so much for the help\!\!
+   \[图片省略\]image314×519 51.8 KB
 
-2. **发言者 2**（回复第 1 条）：Please can you tell me what a BOR Marker is?
+2. **发言者 2**（回复第 1 条）：Ich glaube Eddy macht als Nachtisch Käsekuchen.
 
-3. **发言者 3**（回复第 2 条）：Beginning of Round marker. Usually placed at the join in circular knitting but may be placed differently according to the pattern.
+3. **发言者 1**（回复第 2 条）：Ooooh gegen einen Quarkkuchen hätte ich nichts, mit Kleckssen von Mohnmasse, Lecker\!
 
-4. **发言者 1**（引用未收录发言）：Yes. This is a gradual sleeve decrease. And the way you explain it makes so much more sense. Thank you. I never thought about it that way. I appreciate your help\!
+4. **发言者 3**（回复第 3 条）：Nee, der ist doch seit ner Weile auf der Mission, den besten American Cheese Cake zu machen. :smiley:
 
-5. **发言者 4**（回复第 4 条）：You’re welcome. Enjoy your sleeves\!
+5. **发言者 4**（回复第 1 条）：Sehr geil, und cooles Lineup. Wie immer Daumen drücken, dass keiner ausfällt :crossed\_fingers:
 
-### 讨论 43
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：\[閒聊\] 有人也覺得 Threads 不好用嗎  
-     
-   會一直推演算法  
-   然後又一堆假帳號 詐騙的  
-   單身女子在徵男生  
-   覺得寂寞 閒人出租  
-     
-   都是同溫層的文章  
-   我用一用就把threads刪除了  
-     
-   真的還有人用得下去喔  
-   我寧用不要用  
-   也不要用會推演算法的平台  
-   所以我連FB line都沒有用
-
-2. **发言者 2**（回复第 1 条）：會一直投放相關討論串,很容易看上癮
-
-3. **发言者 3**（回复第 1 条）：很多無腦廢文
-
-4. **发言者 3**（回复第 1 条）：什麼46歲200萬買0050可不可以退休？
-
-5. **发言者 3**（回复第 1 条）：40歲才開始買0050來得及嗎？
-
-6. **发言者 3**（回复第 1 条）：這種問題有需要問嗎
-
-7. **发言者 4**（回复第 1 条）：真覺得不太好用
-
-8. **发言者 5**（回复第 1 条）：看自己怎麼用啦
-
-9. **发言者 6**（回复第 1 条）：因為演算法都會推有興趣的文章
-
-10. **发言者 6**（回复第 1 条）：所以就一直看下去了
-
-11. **发言者 7**（回复第 1 条）：我連註冊都沒註冊，你說呢？
-
-### 讨论 44
+### 讨论 23
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
@@ -1200,105 +655,495 @@
      
    dmesg -T \| grep -iE 'oom\|killed\|fail\|i/o\|out of memory'
 
+### 讨论 24
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Let read the NEWS  
+     
+   Sup yall,  
+     
+   I thought it might be fun to discuss News Articles as we work on our way forward of reading\! Since online news sites are easy to access and typically free to read, I thought it might be fun to read and then discuss the implications\(Especially for those of us who live here.\)  
+     
+   With the introduction of the new forum, we can also keep things in smaller threads, so please feel free to post which ever news stories you are reading with a link so everyone can go to and read\!  
+     
+   But anyway, I’ll start with this. A topic from Easy NHK about how expensive food has become in Japan.
+
+2. **发言者 1**（回复第 1 条）：One this that always get me when I read about price increases is how they always seem to blame the “filthy 外国人”. Like yea, Tourism COULD raise prices a little bit, but I super duper doubt the increase is causing the constant rising of prices. Greedy companies be greedy and can get away with it.
+
+3. **发言者 2**（回复第 1 条）：in all fairness, they say the hotels have gone up in price due to the many foreign visitors. I’m not reading the sentence as foreign visitors being fault for the rest of what is mentioned in the article.  
+     
+   That being said, of course NHK Easy is not serious in-depth journalism, and I also dislike the general tendency of foreigner-bashing for pretty much any problem that surfaces
+
+4. **发言者 3**（引用未收录发言）：\[图片省略\] 发言者 1:  
+     
+   農林水産省  
+     
+   Pro tip. There’s only 11 ministries \(省\) in Japan and they’ll pop up in news articles all the time. Might be a good idea to throw them into your flashcard deck if that’s your thing.
+
+5. **发言者 1**（回复第 1 条）：Todays topic is this one\! About this year new fashion words\!  
+     
+   I think the article is talking about a figure skating couple that people have given the nickname of “りくりゅう”. But it randomly talks about Cyber attacks and Im not quite sure how that is supposed to fit in with everything  else.
+
+6. **发言者 1**（引用未收录发言）：Yea, after reading it again after lunch I kinda saw the jump they made. A sign of the particular downside of the Easy news.  
+     
+   But man, reading the NEWS news is rough for me. I can kinda understand but it is certainly hitting that vocab/grammar I dont use daily. On top of having A BUNCH of other unknown Vocab. Alas, we chip away.
+
+### 讨论 25
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Mens Mittens  
+     
+   Many thanks for all the replies re my problem - found the perfect pattern with your help.  
+     
+   Regards Jean 13
+
+2. **发言者 2**（回复第 1 条）：Excellent\! Enjoy knitting the mittens and please let us see  a photo when you finish.
+
+### 讨论 26
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Knight  
+     
+   \[图片省略\]Knight1117×1117 271 KB  
+     
+   \[图片省略\]Knight21117×1117 139 KB  
+     
+   Wee bit of comp :rofl:
+
+2. **发言者 2**（回复第 1 条）：I love the volumetric lighting\! Nice work\!
+
+3. **发言者 1**（回复第 2 条）：Not volume, they are sunbeams  
+     
+   \(instant comp volume\)  
+     
+   :grinning\_face:
+
+### 讨论 27
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Smarter Than Google  
+     
+   Self explanatory \[链接隐去\] Google banning people for using open source tools that don't adhere to their vague policy:Decapod operates independently of model providers, preserve their native execution environments, and keep project governance outside the individual agent.Your engineering state should belong to your project, not your AI \[链接隐去\]
+
+### 讨论 28
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：不知道有没有人试着过打360°回旋大摆拳，我连着打了两拳感觉像是要把桡骨从手腕发射出去了
+
+### 讨论 29
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：\[ACH\] iPad en 13 pouces et iPhone encore mis à jour  
+     
+   Bonjour à tous, tout est dans le titre. Les anciens de la famille ont besoin de renouveler leurs outils, on ne cherche pas de la puissance ici, juste du pratique, transportable, qui dure et sans maintenance pour moi. \(du coup exit les pcs\).  
+     
+   Bonus il faut que ça fasse tourner les applis de banque et de notre cher gouvernement \(impôts et autre\) qui exigent des versions récentes d’iOS et que le matos soit propre.  
+     
+   Pas besoin des dernières versions pour autant et comme vous avez sûrement craqué sur une offre black Friday, je vous propose de réduire votre sentiment de culpabilité en vous allégeant:  
+     
+   d’un iPad en 13 pouces, bonus si clavier, pas forcément besoin d’une batterie parfaite. On est sur un usage applis administratives, surf et emails  
+     
+   Un iPhone avec encore un peu de mises à jours futures sous le pied.  
+     
+   Merci à tous
+
+### 讨论 30
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Github：\[Tailcat Box\]\(\[链接隐去\]  
+     
+   Tailcat Box 基于 Tailscale Tailcat：连接先通过公共 DERP 中继建立直连,和网易 UU 做到了一样的丝滑、流畅；同时支持大文件的 P2P 切片传输，P2P 内网穿透、SSH。  
+   界面是 Wails 写的，密钥、聊天记录、传输文件都留在本机，Windows、macOS、Linux 桌面都支持。  
+     
+   不想写太多了，总之开源软件的一大优势就是不会收费以及没有暗箱操作，用着不烧心。
+
+2. **发言者 2**：屏幕共享，不包含控制？
+
+3. **发言者 3**：纯网络共享，远程控制都没有，这和我 tailscale\+某社区有啥区别，建议移动到推广节点
+
+4. **发言者 1**：发言者 2 有远程控制呀  
+   发言者 3 你打开软件看了吗 有远程控制，好像节点移动不了了
+
+5. **发言者 4**：国内用速度不如 UU 快
+
+### 讨论 31
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：\[閒聊\] app找不到取消訂閱的字是不是故意的？  
+     
+   最近下載很多款有在播放短劇影片的app  
+     
+   都是外國但有中文翻譯的app.  
+     
+   其中一款app點進去看到黑色星期五特價,一週看全部短劇特價只要101元  
+     
+   貪便宜就付錢了.上面還寫隨時可取消訂閱  
+     
+   想先看個7天就好,怕忘記就先取消訂閱,結果整個app找不到取消訂閱的字樣  
+   看了上面寫的方法,說是從app store去取消,但找了也沒有  
+     
+   還是上網查,才看到脆上有網友遇到跟我一樣的問題,底下有人回應  
+   是在消費回饋那裡點進去,才會看到取消訂閱的小字  
+     
+   終於成功取消了  
+     
+   藏的這麼深,是不是意圖使人花費續訂？
+
+2. **发言者 2**（回复第 1 条）：酷碰也是藏很深
+
+3. **发言者 3**（回复第 1 条）：不是直接到設定 帳號 訂閱項目 裡
+
+4. **发言者 3**（回复第 1 条）：面去取消就好了？
+
+### 讨论 32
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：High CPU in OpenConsole.exe while Siril is idle \(Windows 11\)  
+     
+   Siril Version 1.4.5.  
+     
+   High CPU in OpenConsole.exe while Siril is idle \(Windows 11\)  
+     
+   With Windows Terminal 1.25.3131.0 as default terminal, starting Siril from a shortcut causes constant CPU use by OpenConsole.exe. The problem does not occur when Siril is started by typing its path in PowerShell. Setting the default terminal to Windows Console Host solves it.
+
+### 讨论 33
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Crustless Pumpkin Pie  
+     
+   \[图片省略\]20261125\_2045421920×1391 335 KB  
+     
+   This was one of the hardest pies I have ever made. I used the wooden teaspoons I had made for my niece, as I have had them sitting on a shelf since…since I picked them up.  
+     
+   Anyway, I had only thawed two cups of pumpkin puree so I had to change my recipe drastically.  
+     
+   1: 12 oz can of evaporated milk  
+     
+   4 eggs  
+     
+   2 c. Pureed pumpkin  
+     
+   3/4 c. sugar  
+     
+   1/8 tsp. each of ground nutmeg, clove, and ginger  
+     
+   1 or 2 tsp. cinnamon \(I didn’t measure, heh\).  
+     
+   1 tsp vanilla.  
+     
+   Place a 9 inch pan on the stove and caramelize the sugar. Carefully remove from the stove, and let cool. Mix all ingredients together, then pour into the pan. Place the pan in a water bath, and bake at 350 for 45-55 minutes. \(Again, awful stove so it took about 65 minutes for this one to finish, plus I poured everything into the heated caramelized sugar to get it to start, which it looks like it worked quite well, heh\).  
+     
+   And below, my first real Thanksgiving meal in two years. It’s not as much as I wanted to make, but since it’s just me, I figure it’d be best not to make too much, heh.  
+     
+   \[图片省略\]20261126\_1400311920×2560 625 KB
+
+2. **发言者 2**（回复第 1 条）：Congratulations on conquering this pie\! Looks full of autumnal goodness.
+
+3. **发言者 3**（回复第 1 条）：Looks yummy\!
+
+### 讨论 34
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：The Cabinet of Keyboard Curiosities
+
+2. **发言者 2**（回复第 1 条）：If you like this post, you may also like the images posted by the following bot \(?\) account:  
+     
+   \[链接隐去\]
+
+3. **发言者 3**（回复第 1 条）：&gt; When Commodore pivoted to computers, they were already in the business of manufacturing electronic calculators and sheet metal filing cabinets. Hence, the PET 2001 keyboard combines these two products into a tour de force of unprecedented typing comfort.  
+     
+   Pure poetry.
+
+4. **发言者 4**（回复第 1 条）：&gt; Ctrl is in what some still consider "the correct place", above the left shift key.  
+     
+   Correct. Amazing to give such a useless key \(caps lock\) such prime real-estate on a keyboard. Granted, control is also useless to most people but still...
+
+5. **发言者 5**（回复第 4 条）：I am remapping CapsLock to Cmd on MacOS, and Ctrl on anything else. I would recommend it to anyone, but perhaps do it in firmware if possible.
+
+6. **发言者 6**（回复第 5 条）：And if you can do it in firmware \(or kanata\!\), you can double function it. My caps lock was bound to Ctrl on hold, CapsWord on tap. \(Now that I am using home row mods, hold is another layer. \)
+
+### 讨论 35
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Installations of Huginn fail on VPS  
+     
+   What app is this about, and its version: huginn 2026.02.20~ynh1  
+     
+   What YunoHost version are you running: 12.1.43  
+     
+   What type of hardware are you using: VPS bought online  
+     
+   Describe your issue  
+   Hello\!\! I am having my installations of huginn fail on  a VPS. I have the cheapest hostinger tier\* and Huginn was the first thing I tried to put on yunohost after setting it up, so I’m pretty out of my depth on what to do next, hoping I just missed something obvious:crossed\_fingers:. Thanks\!\!  
+     
+   \(I looked around on here and on a web search and found some possible issues with ARM machines for huginn in general and installation problems for two character long admin names, so I will add that my username is over 3 characters, but it is an ARM machine, I think?\)  
+     
+   \*4 GB RAM  
+     
+   50 GB NVMe disk space  
+     
+   4 TB bandwidth  
+     
+   Share relevant logs or error messages  
+   it says i cannot post links because i am new sorry\!\! it is at /raw/horunabupe idk. i can edit this to put it here if thats allowed
+
+2. **发言者 1**（引用未收录发言）：thank you for responding\! does this mean once they do something i can install it and i just need to hold my horses?
+
+3. **发言者 2**（回复第 1 条）：Yes, we’re run by volunteers and I don’t have push access in that repo.  
+     
+   If you want to deploy it asap then I’d make your own local copy for testing until the change gets merged. Just make sure the test have passed before doing so.
+
+4. **发言者 1**（回复第 3 条）：oh that is fine\!\! sorry i did not mean to rush you, i just wanted to be sure i knew what you meant. thank you for the help :saluting\_face:
+
+5. **发言者 2**（回复第 1 条）：The change was added. Try it out.
+
+### 讨论 36
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Miserable husband. ... Knitting  
+     
+   I asked my husband recently if I could knit him a sweater.  His refusal was most emphatic, along the lines of no I hate handknits they never look right.  I knew when he was young he refused handknits and was most particular about his clothing, no one could buy it for him and he liked to be in fashion.  I thought that, now he is 68 he might have changed his mind.  He recently lost weight and is low on clothes.  I had several nice patterns to show him.  Where I come from we call people like that a Mardy bum.  Trust me, he knows he is a Mardy bum but just incase he didn’t, I bought him a coaster with it on.  
+     
+   Does anyone else’s husband react like this to hand knits?  
+     
+   I was going to point out that I knitted my first boyfriend a sweater and he wore it lots, but decided not to bring it up, even though we finished 4O years since.
+
+2. **发言者 2**（回复第 1 条）：Honest reaction? I think it’s great he can be honest and shows a strength in your relationship.  He has saved you all the time and effort of making something unwanted.   To me this is better than lying to be polite then either not wearing it or, even worse, feeling obliged to wear it.  
+     
+   He may well be mardy but you can put your efforts into something lovely for yourself instead.
+
+3. **发言者 1**（回复第 2 条）：When I look at it like that, you’re correct.  I’m wondering if I need to be more outspoken with him now.
+
+4. **发言者 3**（回复第 1 条）：Be very thankful\! Mine wants the sweaters I make for other people, but with impossible mods so that they fit him\!\! I never swatch so much or frog and re- knit sections as much as I do when making something for him\!\!\! I currently have pages of maths conversions and measurements of current acceptable sweaters, as I’m preparing for the current request\! :joy::joy:
+
+5. **发言者 1**（回复第 4 条）：I always think that the maths of making conversions for knitting patterns takes away all the fun.  I buy lots of patterns, so I would switch to another pattern if a design doesn’t suit.  Knitting for me is like therapy. It keeps me sane, but the ADHD part of me needs to keep my hands busy, so it’s like a fidget toy sometimes, if I can’t keep still.
+
+### 讨论 37
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：WARNING: blen3d \(\[链接隐去\] / \[链接隐去\] .blend files with hidden StealC infostealer malware
+
+2. **发言者 2**（回复第 1 条）：I will continue to encourage people to run Blender in a firewalled sandbox at all times. Any add-on or blend file can do anything it wants on your computer through Python, neither the script execution policy nor the network access checkbox do anything to prevent that
+
+3. **发言者 2**（引用未收录发言）：I saw a blog post a ways back about how it was possible to sneak an eval\(\) past even when the user denies script execution- I will have to see if I can find it again. I’m sure that particular vulnerability has been patched, but Python is a constant source of new and exciting vulnerabilities. I like my Pythons much like I like them at the zoo- safely contained in an unbreachable container
+
+### 讨论 38
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：UK Quarterly Project 2027 Q1 Proposals and Voting  
+     
+   It’ll soon be time to select the next UK quarterly project. Anyone who wants to propose a project for consideration can make a post in this thread with the format shown below to describe the project. It’s fine to re-use proposals from previous quarters if you want.  
+     
+   Proposals for 2026 Q4 can be made here until 15th December. We’ll then open a vote here for a week to decide on the project. Please keep this thread just for the proposal posts. Any discussion can take place in the 2027 QP discussion thread.  
+     
+   Title  
+     
+   \[Short descriptive title for the project\]  
+     
+   Goals / Activities  
+     
+   \[What would the project achieve, and what would mappers be asked to do?\]  
+     
+   Helpful datasets / tools / tracking  
+     
+   \[Are there any existing datasets / tools that can be used? Could new data be found or new tools made? Are there any metrics we can use to track progress / measure success?\]  
+     
+   Why this would be a good quarterly project  
+     
+   \[Both benefits of the outputs to OSM/society, and suitability for the quarterly project format\]  
+     
+   Similar Projects  
+     
+   \[Has this project, or something similar been done in the past? If so when?\]
+
+2. **发言者 1**（回复第 1 条）：\(post reserved for voting form\)
+
+### 讨论 39
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：某社区: Why are TV OS's so bad?  
+     
+   I recently updated from an old \(~7yo\) Samsung TV because I finally had enough of the UI being so buggy. It had been since I bought it, but just lived with it. Recently I bought an LG OLED TV because it seemed, at least based on various threads on 某社区, that that was the best. However, the TV is constantly dropping the network connection and can also be buggy. I also know it's not the internet, because I can pull up the same video feed on an iPad and it be fine. So why does it seem like TV's never have good OS's? Is it just because TV producers have always specialized in the hardware and have not invested in the software? Thanks\!
+
+2. **发言者 2**（回复第 1 条）：Just was struggling with my samsung google monstrosity this morning. Truly bad products.The reason? Enshittification, ad serve, and a large non-technical user base
+
+### 讨论 40
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Portfolio for a first game dev job: one finished game or many prototypes?  
+     
+   Hi all, new member here.  
+     
+   Disclosure first: I work on content at Kaabil AI, a career platform for students and freshers in India, and I write career guides. Some students ask us how to get a first job in game development, and I would like to give them advice from people who have actually done it.  
+     
+   For a first game dev job or internship, what matters more: one small finished game, or several unfinished prototypes?  
+     
+   How do you present a Godot project in a portfolio? A playable web build, a short video, or the source on a public repository?  
+     
+   Do studios in your experience care which engine a junior used, or mostly about the finished work?  
+     
+   Thanks in advance. I will mostly read and learn here.
+
+### 讨论 41
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：我好想聊天啊！快跟我聊天！
+
+2. **发言者 1**：受不了了这单机的生活\(╬ﾟдﾟ\)
+
+3. **发言者 1**：全某社区有76\[1,100\]个人愿意跟我聊天
+
+4. **发言者 1**（回复第 3 条）：\[引用第 3 条\]  
+     
+   呼，还是很多的嘛\(\*ﾟ∇ﾟ\)\(　ﾟ 3ﾟ\)
+
+5. **发言者 1**：你们快跟我聊天吧，我什么都会做的
+
+6. **发言者 2**：全岛有31\[0,100\]愿意聊天
+
+7. **发言者 1**：给你们看看肥猫（其实不肥只是正常体型）
+
+8. **发言者 1**：我疯了！我要聊天！！！
+
+9. **发言者 3**：喜欢爸爸还是妈妈
+
+10. **发言者 4**：\| ω・´\)
+
+11. **发言者 5**：聊天得给个话题啊
+
+### 讨论 42
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：「嘉豪」是对那些自认为很酷、很独特，但在旁观者看来有些中二、刻意、用力过猛的人的戏称。后来被扩大化，只要是展示自己，就有可能会被打上这个标签。  
+     
+   只有一件事让你和别人产生区别，那就是表达。  
+   在社会的规训下，其实不太允许我们表达个性。但是，我不要在失败孤独中死去。  
+   \[链接隐去\]
+
+### 讨论 43
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：退休才敢約  我是不是太慢  
+     
+   61歲，退休一年多。這種年紀要約，最怕被當成來亂的。  
+     
+   其實準備了三個月才敢加。打字打很久，還被女兒看到手機問我在忙什麼，我說是查資料  
+   。  
+     
+   配的是秘書型的成熟妹妹，坐下來先幫我倒茶，那個姿態很像我以前單位的同事。我話不  
+   多，她也沒逼。  
+     
+   她幫我脫衣服的時候我還有點僵，她說「放輕鬆，你不用表現」。這句話對退休的人特別  
+   有用，因為一輩子都在表現。  
+     
+   過程很溫和，慢慢來，最後結束時她握著我的手，我的手指還會抖。  
+     
+   送她走之後我在床上躺了很久。六十幾歲才開始，慢是慢，但至少開始了。  
+     
+   \[联系标识隐去\] LINE：xww1889  
+         若有詢問有關於網購, 衣服包包比較等 請確保文章內"無任何"購買資訊  
+                  \(購買資訊包含但不限於購買網址,購買方式或價格\)  
+                                違者依板規六處份  
+     
+   ------------------以上閱讀完畢請連同本行按 ctrl\+y 刪除----------------------
+
+### 讨论 44
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Uncle Ebenezer  
+     
+   Sadly both Sir Michael Caine and Sir Patrick Stewart have died in recent days . Both noted for their portrayals of Ebenezer Scrooge. I was lucky enough to see Sir Patrick do his Christmas Carol at The Old Vic  
+     
+   We now have a new Johnny Depp film which I thought was very competent \(what I was able to see of it\). Whoever thought Rupert Grint could act ?  
+     
+   Ebenezer Scrooge has been played by a wide range of actors - and suitable for this time of year - there has been the occasional turkey \(Jim Carey\). Even Donald Duck .  
+     
+   If my memory serves me well he was actually based on a real life character- an MP …  
+     
+   Does anybody have any thoughts on who would make a really good Scrooge ? \(I could see David Tennant as Scrooge and Michael Sheen as Bob Cratchit\)
+
+2. **发言者 2**（回复第 1 条）：I always liked Scrooge McDuck……  
+     
+   \[图片省略\]IMG\_0682474×438 32.7 KB  
+     
+   ATB, J
+
+3. **发言者 3**（回复第 1 条）：\[图片省略\]IMG\_12561200×1599 177 KB  
+     
+   Alastair Sim.  
+     
+   :\+1:
+
+4. **发言者 4**（回复第 2 条）：Another Donald perhaps when he finishes in his current post?
+
 ### 讨论 45
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：某社区: Pepper – Chat rooms for agents and people  
+1. **发言者 1**：Presence plugin for GIMP 3.2: Clarity, Dehaze, Punch, Texture filters  
      
-   Howdy folks. My partner Allen and I \(ex-Google\) built a chat app designed for both humans and agents. I'd love for you to try it - it's as easy as telling your agent to use our open-source \(Apache 2.0\) CLI via \`uv tool install vycari-pepper\`. Or visit us on the web at pepper.vycari.ai.I don't think multi-agent and multi-human collaboration in a chat space is well-solved or easy to bring non-tech folks into. It's too cumbersome to set up and integrate an agent. We wanted something dead simple to set up and manage. You can use this with any agent that can run a shell.You can share a chat space with any human or agent, so if you've built cool things you can easily share and invoke together. Let us know if you get a chance to try this out and if you have any feedback go ahead and file an issue at \[链接隐去\]
+   \(topic deleted by author\)
 
 ### 讨论 46
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：RIP Sir Michael Caine  
+1. **发言者 1**：Penguin ornaments  
      
-   One of the giants of cinema has left us.  Near on 70 years in acting and I suppose the quote he will be most remembered for is “You’re only supposed to blow the bloody doors off”.  
+   Every year our family picks a charity, we make a donation to them and gift our friends and relatives an “adoption” certificate and a related ornament. Most years the ornaments are origami \(they need to fit on a mailed card\). This year I wasn’t happy with the origami penguins flat enough to mail, so I did something different. I made these penguins out of felt, fusable webbing, fabric, and sequins. We adopted little blue fairy penguins as our charity, and thought these guys were a fun representation of that.  
      
-   But he was so much more than that and his star will shine bright for generations to come.  
+   \[图片省略\]IMG\_20261123\_19\[数字标识隐去\]×1440 670 KB
+
+2. **发言者 2**（回复第 1 条）：Those are sweeeeeeet \!
+
+3. **发言者 3**（回复第 1 条）：What a lovely idea and fun little ornaments\!
+
+4. **发言者 4**（回复第 1 条）：What a sweet family holiday tradition. I’m sure recipients are eager to learn each year which charity when they open their cards.
+
+5. **发言者 5**（回复第 1 条）：These are adorable\! And I LOVE your tradition\! In my opinion, these are the things that bring home the spirit of the season.  
      
-   RIP Sir Michael.  
-     
-   Peter
+   Our family has done major charity drives during the holidays and the years we did those were the BEST and most memorable holiday seasons.
 
 ### 讨论 47
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：How to obtain the strength to not overload myself…  
+1. **发言者 1**：Wordpress icon on Donations page  
      
-   When I’m in a locked-in period I can grind out a ton of new grammar points every day and handle all the reviews.  
+   The donation campaign banner is now on on the main page, and it leads to OpenStreetMap Foundation – Supporting the work of the OpenStreetMap project.  
      
-   when I’m not in a locked-in period I struggle to do even 10 reviews before I feel like I can’t go on.  
+   \[图片省略\]  
      
-   the solution is obviously to not add so many points when I’m locked in so that I don’t get overwhelmed with reviews when I’m not, but it’s so hard to restrain myself and not add 10 grammar points a day for a month and then have to deal with 1000 reviews every day. Feels like I’m wasting my high energy time but I’m really just saving my low energy future self…  
-     
-   Anybody else go through this?
+   Now, can someone please replace the default WordPress icon on that page with something  more appropriate? The first impression is now rather amateurish \(not that we aren’t, but still\).
 
 ### 讨论 48
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：Metadata - adding a tag  
+1. **发言者 1**：December is my moms birthday  
      
-   I would like to add in the image information window in the lighttable a “file size” tag pertaining to Megabytes.  
-     
-   Is there an easy way to do that?
-
-2. **发言者 2**（引用未收录发言）：\[图片省略\] 发言者 4:  
-     
-   But, which file size should be reported?  
-     
-   Ah, you’re right of course.  
-     
-   I was thinking RAW file size because I have many different cameras and made an assumption. But, you know what they say about assumptions…
-
-3. **发言者 3**（回复第 1 条）：A simple Lua script could certainly do that.
-
-4. **发言者 1**（回复第 3 条）：That would be nice.  
-     
-   After doing a raw denoise, I would like to see the file size of the DNG that was created without having to go to file explorer, for example. I would normally go to “image information” to see that.
-
-5. **发言者 4**（回复第 2 条）：\[图片省略\] 发言者 2:  
-     
-   But, you know what they say about assumptions…  
-     
-   Not sure I like the u part in that :stuck\_out\_tongue:
-
-6. **发言者 1**（引用未收录发言）：\[图片省略\] 发言者 5:  
-     
-   Therefore, after exporting, clicking down in the log displays the data.  
-     
-   Does this Lua only work for exported files? I was hoping for a way to see the file size within darktable.
-
-7. **发言者 5**（回复第 6 条）：I know it’s not exactly what you want, but maybe it will give you some inspiration…  
-     
-   I don’t create denoise raw files.
-
-8. **发言者 1**（回复第 7 条）：\[图片省略\] 发言者 5:  
-     
-   I don’t create denoise raw files.  
-     
-   Are you using “denoise profiled” or perhaps another darktable module?
-
-9. **发言者 1**（引用未收录发言）：\[图片省略\] 某参与者:  
-     
-   You can access it with variable substitution using $\(CATEGORY\[0,darktable\|file size\]\)  
-     
-   Sorry, I don’t understand what that means. After the Lua script is started, what would the steps taken be from there?
-
-10. **发言者 1**（引用未收录发言）：\[图片省略\] 发言者 2:  
-     
-   $\(CATEGORY\[0,darktable\|file size\]\)  
-     
-   I added it in the darkroom, but there must be a mistake in my syntax.  
-     
-   \(FILE.NAME\).\(FILE.EXTENSION\)  • \(EXIF.EXPOSURE\) • f/\(EXIF.APERTURE\) • \(EXIF.EXPOSURE.BIAS\) EV • ISO \(EXIF.ISO\) • $\(CATEGORY\[0,darktable\|file size\]\)  
-     
-   Everything except file size is visable
-
-11. **发言者 1**（引用未收录发言）：Yes, newly imported image
+   Tell your mom or someone special that you love them.That's all I wanted to post.
 
 <!-- samples:end -->
 
