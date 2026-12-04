@@ -10674,9 +10674,591 @@
       "kind": "guest",
       "sourceWork": "",
       "inFollowing": false
+    },
+    {
+      "id": "guest-8add8b47589010a7",
+      "handle": "guest_9feac0b2bd2fd61d9e25",
+      "name": "945拾柒",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-ec45c4e6cff57ebf",
+      "handle": "guest_9012f784d8b2cdb1ee8d",
+      "name": "lea1325",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-c1608f394b7ee930",
+      "handle": "guest_7592e0762bb03fa5d131",
+      "name": "一一3817",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-795e51389f6975ac",
+      "handle": "guest_3ec83907c844daebaf7b",
+      "name": "半拍_8443",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-358bdb999ce19e1b",
+      "handle": "guest_31a2073bb2b6d9517632",
+      "name": "团团_3118",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-9a3071251093226d",
+      "handle": "guest_cba07b566041ab5e2648",
+      "name": "yui36559",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-f52432ea433d78a7",
+      "handle": "guest_09a8f71198f79b36bacf",
+      "name": "momo1223",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-a1cb6ceeb7a03521",
+      "handle": "guest_bfcfdee8b6b96e2f007d",
+      "name": "6320elle",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-44e821a9633be4c6",
+      "handle": "guest_3d8ec2cf2fcde6b39fdf",
+      "name": "Ryo_8926",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-caed5014219d83da",
+      "handle": "guest_4dadf096a2eb879e7919",
+      "name": "elle_3419",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-95747480c35ab11f",
+      "handle": "guest_b2734c14f3e89759b885",
+      "name": "4044041",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-0e846b82a6306cff",
+      "handle": "guest_3aabc79aca103d6e82e0",
+      "name": "4388慢半步",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-63c9f75ff3794760",
+      "handle": "guest_357ddd29ad5147a44442",
+      "name": "团团2187",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-f99df9d8acd5978b",
+      "handle": "guest_277a206939be90e91f6a",
+      "name": "嗯嗯_2635",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-fa5cb78f8ff13885",
+      "handle": "guest_de18c3d22b077815c55f",
+      "name": "elle_6667",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-af54ad56ddf2eb1c",
+      "handle": "guest_01b92ca207f03d69df8e",
+      "name": "nana6_7851",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-d75516d2380009c1",
+      "handle": "guest_47dfe687a4bf28b9420c",
+      "name": "小鹿_589",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-7e62714968e26003",
+      "handle": "guest_f7c13174059ac455a75a",
+      "name": "sora6305",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
     }
   ],
   "posts": [
+    {
+      "id": "l0-20261204170842-8f106e81-peace",
+      "author": "guest-95747480c35ab11f",
+      "createdAt": "2026-12-04T11:53:02.871Z",
+      "replyTo": "l0-20261204170842-8f106e81-9696249296de",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "4044041"
+      },
+      "text": "唉。一路走好，迈克。"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-fair",
+      "author": "guest-44e821a9633be4c6",
+      "createdAt": "2026-12-04T11:49:07.871Z",
+      "replyTo": "l0-20261204170842-8f106e81-credit",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "Ryo_8926"
+      },
+      "text": "那些旧账我也知道。才看到他走的消息，今天就不能先说句好听的吗。"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-credit",
+      "author": "guest-caed5014219d83da",
+      "createdAt": "2026-12-04T11:47:37.871Z",
+      "replyTo": "l0-20261204170842-8f106e81-9696249296de",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "elle_3419"
+      },
+      "text": "我倒是在想，他到了天堂门口，会不会先拉住圣彼得问，进门这件事该给自己记几成功劳。"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-rain",
+      "author": "guest-0e846b82a6306cff",
+      "createdAt": "2026-12-04T11:38:02.871Z",
+      "replyTo": "l0-20261204170842-8f106e81-9696249296de",
+      "likes": 8,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "4388慢半步"
+      },
+      "text": "我头一回看他们是七二年，在林肯郡。雨凉，风也大，站在那儿直想找个地方缩起来。偏偏他们一唱，你还真能想象加州那种太阳。"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-9696249296de",
+      "author": "guest-44e821a9633be4c6",
+      "createdAt": "2026-12-04T11:37:04.871Z",
+      "replyTo": null,
+      "likes": 8,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "Ryo_8926"
+      },
+      "text": "刚看到海滩男孩的迈克·洛夫去世的消息。听过那么多遍他们的歌，一下子要挑一首，手还是点到《Disney Girls》了。"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-sms",
+      "author": "alan",
+      "createdAt": "2026-12-04T06:27:02.781Z",
+      "replyTo": "l0-20261204170842-8f106e81-scan",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "text": "我这个码扫完又把我带到发短信那步。就卡在那儿，我这运营商发不出去。"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-scan",
+      "author": "guest-fa5cb78f8ff13885",
+      "createdAt": "2026-12-04T06:24:30.781Z",
+      "replyTo": "l0-20261204170842-8f106e81-ace9d916e50f",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "elle_6667"
+      },
+      "text": "我扫完就过了，没有再叫我填东西。"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-table",
+      "author": "guest-358bdb999ce19e1b",
+      "createdAt": "2026-12-04T06:19:39.962Z",
+      "replyTo": "l0-20261204170842-8f106e81-first",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "团团_3118"
+      },
+      "text": "我想做的是象棋、军棋、斗地主这类，一桌一桌，轮到你才出手的。"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-state",
+      "author": "guest-9a3071251093226d",
+      "createdAt": "2026-12-04T06:18:49.962Z",
+      "replyTo": "l0-20261204170842-8f106e81-45c7f089f278",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "yui36559"
+      },
+      "text": "棋牌、卡牌我觉得用 Go 行。要是好多人同屏的大场面，光拿“大并发”三个字概括就糊弄过去了？内存跟回收停顿都得单看。"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-first",
+      "author": "alan",
+      "createdAt": "2026-12-04T06:17:29.962Z",
+      "replyTo": "l0-20261204170842-8f106e81-45c7f089f278",
+      "likes": 8,
+      "canon": "derivative",
+      "media": [],
+      "text": "你连做什么游戏都没说，就把中间件点了一桌。先说这一局几个人玩，怎么玩？"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-45c7f089f278",
+      "author": "guest-358bdb999ce19e1b",
+      "createdAt": "2026-12-04T06:00:00.962Z",
+      "replyTo": null,
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "团团_3118"
+      },
+      "text": "有用 Go 做游戏的零吗？网上搜来搜去，先给我一张架构图，名字我都能抄下来，可不知道哪些真用得上。登录走 HTTP，长连接进网关，大厅无状态，开局分给有状态的房间服……到这里还能跟上。\n\n最想问的是，房间服一重启，桌上这局怎么办？全写 Redis 怕读写扛不住，光留在内存，开发时改行代码又得让测试重打一局。你们怎么连调的？服务之间 RPC 还是 NATS，有必要一开始就上 etcd 和 k8s 吗？"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-never",
+      "author": "alan",
+      "createdAt": "2026-12-04T05:14:48.781Z",
+      "replyTo": "l0-20261204170842-8f106e81-face",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "text": "以前没录过，这是头一回。"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-face",
+      "author": "guest-63c9f75ff3794760",
+      "createdAt": "2026-12-04T05:11:59.781Z",
+      "replyTo": "l0-20261204170842-8f106e81-ace9d916e50f",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "团团2187"
+      },
+      "text": "奇怪，我这里压根没有自拍这项。你以前是不是交过一次脸？"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-quota",
+      "author": "guest-f99df9d8acd5978b",
+      "createdAt": "2026-12-04T05:08:25.781Z",
+      "replyTo": "l0-20261204170842-8f106e81-ace9d916e50f",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "嗯嗯_2635"
+      },
+      "text": "我也跳那个。我的免费次数倒是先用完了，正好，两头都用不了。"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-ace9d916e50f",
+      "author": "alan",
+      "createdAt": "2026-12-04T05:05:53.781Z",
+      "replyTo": null,
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "text": "昨天还好好的，今天登录要验证，真用模型的时候又要验。短信死活发不出去，最后对着屏幕照了张脸，居然就过了。早知道要拍脸我还折腾那半天干吗。"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-8afdc51be6f0",
+      "author": "guest-f52432ea433d78a7",
+      "createdAt": "2026-12-04T02:56:01.431Z",
+      "replyTo": null,
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "momo1223"
+      },
+      "text": "线性类型假定计算会收敛。"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-8e754c705524",
+      "author": "guest-a1cb6ceeb7a03521",
+      "createdAt": "2026-12-04T02:52:44.928Z",
+      "replyTo": null,
+      "likes": 9,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "6320elle"
+      },
+      "text": "给三年级讲我的工作，准备了二十分钟。小孩第一句问：你们网站下班以后谁看着？我那些图一张也没用上。"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-09a519ed6548",
+      "author": "guest-8add8b47589010a7",
+      "createdAt": "2026-12-04T02:38:39.094Z",
+      "replyTo": null,
+      "likes": 6,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261204170842-8f106e81-09a519ed6548/media/test.webp",
+          "alt": "离线模考显示进行中，阅读和听力都有分，总分栏为空"
+        },
+        {
+          "src": "assets/emotes/l0/sweat.webp",
+          "alt": "L0额头挂着一大滴汗，嘴角翘起。",
+          "kind": "emote",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "945拾柒"
+      },
+      "text": "离线把日语模考做完了，阅读有分，听力也有分，回到列表还是“进行中”。重新同步按了两遍，总分那一格一直空着。我知道两项能自己加，我就是想看它变成“已完成”啊。还漏点了哪个地方吗？"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-9b5b53b60991",
+      "author": "alan",
+      "createdAt": "2026-12-03T23:13:42.276Z",
+      "replyTo": null,
+      "likes": 7,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261204170842-8f106e81-9b5b53b60991/media/line.webp",
+          "alt": "岸边枯草上缠着透明钓线，一只手捏起其中一段"
+        }
+      ],
+      "text": "这团线可不会自己打好结长在岸边。刚收干净那几根，走两步还有。带得动满盒的漂，带不动一团废线？"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-thanks",
+      "author": "guest-ec45c4e6cff57ebf",
+      "createdAt": "2026-12-03T22:06:26.336Z",
+      "replyTo": "l0-20261204170842-8f106e81-size",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "lea1325"
+      },
+      "text": "明白了，刚才导出时没留意文件大小。下次缩一张，谢谢提醒。"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-mono",
+      "author": "guest-c1608f394b7ee930",
+      "createdAt": "2026-12-03T22:05:05.336Z",
+      "replyTo": "l0-20261204170842-8f106e81-32dd030cdce9",
+      "likes": 8,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261204170842-8f106e81-32dd030cdce9/media/mono.webp",
+          "alt": "同一处雪坡改成近黑白色，前景两道滑痕仍清晰可见"
+        }
+      ],
+      "guest": {
+        "name": "一一3817"
+      },
+      "text": "我把蓝色几乎抽干了。喜欢前面这两道印子。"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-size",
+      "author": "guest-795e51389f6975ac",
+      "createdAt": "2026-12-03T22:03:30.336Z",
+      "replyTo": "l0-20261204170842-8f106e81-32dd030cdce9",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "半拍_8443"
+      },
+      "text": "拍得好看，就是图稍微大了点，我这边等了好一会儿。下次 JPEG 预览压到 1 MB 以内试试？原片另算。"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-32dd030cdce9",
+      "author": "guest-ec45c4e6cff57ebf",
+      "createdAt": "2026-12-03T22:02:15.336Z",
+      "replyTo": null,
+      "likes": 12,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261204170842-8f106e81-32dd030cdce9/media/tour.webp",
+          "alt": "雪地上的滑行痕迹通向远处一名撑着雪杖的人"
+        }
+      ],
+      "guest": {
+        "name": "lea1325"
+      },
+      "text": "今年头一次背着板出门。回来拿这张练了练 darktable，也是我头一回往这儿贴照片。你们会怎么调这片雪？"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-coil",
+      "author": "guest-d75516d2380009c1",
+      "createdAt": "2026-12-03T19:46:29.354Z",
+      "replyTo": "l0-20261204170842-8f106e81-ef0c3e3c3b78",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "小鹿_589"
+      },
+      "text": "我也吃过这个亏。详情页找半天，客服最后又给我念了一遍“适用锅底直径”。我问的就是玻璃底下有多宽啊。"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-hob",
+      "author": "guest-7e62714968e26003",
+      "createdAt": "2026-12-03T19:22:37.354Z",
+      "replyTo": "l0-20261204170842-8f106e81-ef0c3e3c3b78",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [
+        {
+          "src": "assets/emotes/l0/huh.webp",
+          "alt": "L0一手托下巴，斜眼看着旁边的问号。",
+          "kind": "emote",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "sora6305"
+      },
+      "text": "先别急着扔炉子。借口厚底锅试张小饼？我那只薄锅也特别会在中间盖章。"
+    },
+    {
+      "id": "l0-20261204170842-8f106e81-ef0c3e3c3b78",
+      "author": "guest-af54ad56ddf2eb1c",
+      "createdAt": "2026-12-03T19:21:00.354Z",
+      "replyTo": null,
+      "likes": 8,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261204170842-8f106e81-ef0c3e3c3b78/media/bread.webp",
+          "alt": "锅里一张葱饼中间有圆形的深色煎痕，外圈仍然很浅"
+        }
+      ],
+      "guest": {
+        "name": "nana6_7851"
+      },
+      "text": "我的电磁炉是不是只有中间那一小块真的在热？同一个锅，以前在火上烙葱饼，翻面是些零零散散的黄点。换了炉子，翻过来中间都快成章了，边上还白着。再烙一会儿中间就不能吃了。\n\n挑炉子的时候我光量玻璃面板，锅放得下就买了。现在想换，详情页全写能放多大的锅，到底哪一行才是说底下线圈多大的？"
+    },
     {
       "id": "l0-20261203170729-fc1ed02a-kettle",
       "author": "guest-0f68e6df990707f9",
@@ -29600,6 +30182,31 @@
     }
   ],
   "thumbnails": {
+    "posts/2026/12/l0-20261204170842-8f106e81-09a519ed6548/media/test.webp": {
+      "src": "data/thumbnails/6e20a5d1313885ba07b64a4efde8bb1b59d791b52e74b145a734c92609a846da.webp",
+      "width": 259,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261204170842-8f106e81-9b5b53b60991/media/line.webp": {
+      "src": "data/thumbnails/7e1bb971afa7a7df9837667c71d7175a96fe3dd4e562bbb96ec5662e8f1210fe.webp",
+      "width": 316,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261204170842-8f106e81-32dd030cdce9/media/mono.webp": {
+      "src": "data/thumbnails/5f9f993833a72e3b98799e69fb7dd1e821954a47e5eb95eeadf80eb86349ed12.webp",
+      "width": 320,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261204170842-8f106e81-32dd030cdce9/media/tour.webp": {
+      "src": "data/thumbnails/4b8aa39c8ab36a6f01e50bb709ce035e2baf466a371c962254342552ce8ea095.webp",
+      "width": 317,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261204170842-8f106e81-ef0c3e3c3b78/media/bread.webp": {
+      "src": "data/thumbnails/fd17a180c798cd96d20496a028418db3e2d95f1f9112f96aaea4122cb74a976a.webp",
+      "width": 316,
+      "height": 320
+    },
     "posts/2026/12/l0-20261203170729-fc1ed02a-7de5d984db27/media/stone.webp": {
       "src": "data/thumbnails/35933437dc6ba462ad581a3d14ceaf8133fb217c17958cffd6e3f28748c81cef.webp",
       "width": 320,
