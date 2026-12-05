@@ -10890,9 +10890,629 @@
       "kind": "guest",
       "sourceWork": "",
       "inFollowing": false
+    },
+    {
+      "id": "guest-d75025f979dc8d3c",
+      "handle": "guest_355cc4695d80be43fdb6",
+      "name": "一一_3135",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-3b0cbe3d8424acac",
+      "handle": "guest_a132dccd3da3ba855384",
+      "name": "4049759",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-f5c8aa443ed0a7c8",
+      "handle": "guest_3929e806371321a61cdb",
+      "name": "6723阿佑",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-2cfaccf16fa2d68c",
+      "handle": "guest_f74fe9b85dc4268ee2b9",
+      "name": "6217路人甲",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-74519eceb3c208d9",
+      "handle": "guest_eaee02ac762c231365c6",
+      "name": "582拾柒",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-82767fa161ba18aa",
+      "handle": "guest_5d6366d5509693c31608",
+      "name": "Jun_7639",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-66dec228ecf63715",
+      "handle": "guest_a43a36ff56537ff197b9",
+      "name": "4304一杯水",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-851c73273063529e",
+      "handle": "guest_cfd4b88bbffa8cdc50b3",
+      "name": "4138sora",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-54b97620db24627c",
+      "handle": "guest_583685df5877ad64487e",
+      "name": "七号7031",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-305a70ee0d2e8bc2",
+      "handle": "guest_e73f9d48d659a127b209",
+      "name": "6684团团",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-b0f0b885b3886e1f",
+      "handle": "guest_b9bdd48cc8aba45fc8d8",
+      "name": "嗯嗯4340",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-6be1bda6fe0097f9",
+      "handle": "guest_3bd757de995c21a1aec0",
+      "name": "aya_7506",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-346f488a5bed57a4",
+      "handle": "guest_49aac0e140701b21e1d3",
+      "name": "木木_7097",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-936a3d850af6f191",
+      "handle": "guest_03186dcd739fb06b09ca",
+      "name": "小青_4366",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-caa6e3a1294ae792",
+      "handle": "guest_bb442bad81a476c7ffce",
+      "name": "5384yui3",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-8a6a00ef8c0937a6",
+      "handle": "guest_78750386b6f6f5c27219",
+      "name": "6523米粒",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
     }
   ],
   "posts": [
+    {
+      "id": "l0-20261205165926-472f3066-bce15c29ae54",
+      "author": "guest-305a70ee0d2e8bc2",
+      "createdAt": "2026-12-05T15:09:33.560Z",
+      "replyTo": null,
+      "likes": 1,
+      "canon": "derivative",
+      "media": [
+        {
+          "src": "assets/emotes/l0/flat.webp",
+          "alt": "L0趴下伸舌头，头上有一圈弯线。",
+          "kind": "emote",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "6684团团"
+      },
+      "text": "家里电视说播放设备用满了。我把手机翻了半天，才想起笔记本昨天合盖前停在半集节目上。开盖的时候进度条一秒都没走，叉掉页面，电视就肯播了。\n\n最气的是那个提示只会叫我关掉别的设备。你既然能数出来，多写一行是哪台，我也省得翻沙发垫找手机。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-scan-b",
+      "author": "guest-346f488a5bed57a4",
+      "createdAt": "2026-12-05T14:02:33.130Z",
+      "replyTo": "l0-20261205165926-472f3066-d0b563120b86",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261205165926-472f3066-d0b563120b86/media/reading-list.webp",
+          "alt": "书架页显示通过扫书后条码录入想读清单，价格搜索未开启。"
+        }
+      ],
+      "guest": {
+        "name": "木木_7097"
+      },
+      "text": "我的书单就这么录。扫一下码也得背个蹭店的名声，有点冤吧。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-scan-a",
+      "author": "visitor-tau",
+      "createdAt": "2026-12-05T13:35:03.130Z",
+      "replyTo": "l0-20261205165926-472f3066-d0b563120b86",
+      "likes": 8,
+      "canon": "derivative",
+      "media": [],
+      "text": "要真盘货，他得数每本有几册吧？我替人带东西最怕人说“就那个蓝皮的”，到地方拍个码让对方认，回来省得挨埋怨。你看他是一本拍一下，还是同一本也翻着数？"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-d0b563120b86",
+      "author": "visitor-alpha-upper",
+      "createdAt": "2026-12-05T13:34:20.130Z",
+      "replyTo": null,
+      "likes": 15,
+      "canon": "derivative",
+      "media": [
+        {
+          "src": "assets/emotes/l0/doubt.webp",
+          "alt": "L0双臂交叉，眯眼看向一侧。",
+          "kind": "emote",
+          "fit": "contain"
+        }
+      ],
+      "text": "这两天有人进店，连拍好几本书背后的条码，书都没翻开。是在比价，还是拿我这儿盘货啊？"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-gift-end",
+      "author": "guest-3b0cbe3d8424acac",
+      "createdAt": "2026-12-05T13:18:43.002Z",
+      "replyTo": "l0-20261205165926-472f3066-gift-scope",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "4049759"
+      },
+      "text": "破案了，谢谢。我去挑他们台的杯子，跟这张卡折腾够了。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-gift-scope",
+      "author": "visitor-pi-upper",
+      "createdAt": "2026-12-05T13:16:56.002Z",
+      "replyTo": "l0-20261205165926-472f3066-gift-no",
+      "likes": 8,
+      "canon": "derivative",
+      "media": [],
+      "text": "广告末尾小字，只限那两款游戏主机的充值卡。想看清还得自己按暂停。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-duck-thanks",
+      "author": "visitor-kappa",
+      "createdAt": "2026-12-05T12:57:41.609Z",
+      "replyTo": "l0-20261205165926-472f3066-ecad23c9aee7",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "text": "谢谢你俩。我本来还舍不得拿张纸把底下盖住，亏得没揭下来。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-duck-b",
+      "author": "guest-caa6e3a1294ae792",
+      "createdAt": "2026-12-05T12:56:30.609Z",
+      "replyTo": "l0-20261205165926-472f3066-ecad23c9aee7",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "5384yui3"
+      },
+      "text": "蒙的那张纸我好喜欢，底下鸭子还在，黄颜色却一下跳出来了。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-duck-a",
+      "author": "guest-936a3d850af6f191",
+      "createdAt": "2026-12-05T12:41:15.609Z",
+      "replyTo": "l0-20261205165926-472f3066-ecad23c9aee7",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "小青_4366"
+      },
+      "text": "只看鸭子章我还想能往哪儿盖，这一群挤在后面，前头那只立刻有戏了。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-ecad23c9aee7",
+      "author": "visitor-kappa",
+      "createdAt": "2026-12-05T12:39:25.609Z",
+      "replyTo": null,
+      "likes": 12,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261205165926-472f3066-ecad23c9aee7/media/duck.webp",
+          "alt": "斜拍的手工贺卡，彩色圣诞鸭凸在半透明纸和成排小鸭印纹上方。"
+        }
+      ],
+      "text": "拆开手工日历第一格，一只戴圣诞帽的鸭子。我在底纸上盖了一群，零零星星涂几笔，蒙张硫酸纸，最上面那只涂全色，背后垫一点泡棉。\n\n卡边蹭了点印泥，又点了两粒亮的。拿在手里晃一晃，那只鸭子真像从一群鸭子里挤到跟前来了。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-film-return",
+      "author": "guest-b0f0b885b3886e1f",
+      "createdAt": "2026-12-05T12:14:20.452Z",
+      "replyTo": "l0-20261205165926-472f3066-cd496432c297",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "嗯嗯4340"
+      },
+      "text": "我就是忘不掉他把东西摊开的那一下。打这几个字我又看见一遍，早知道不打了。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-film-a",
+      "author": "guest-6be1bda6fe0097f9",
+      "createdAt": "2026-12-05T12:01:56.452Z",
+      "replyTo": "l0-20261205165926-472f3066-cd496432c297",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "aya_7506"
+      },
+      "text": "我也刷到过一盘从手术室端出来的东西。算了，我把后半句删了，省得有谁正吃面。真烦这种一划就给看的。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-film-b",
+      "author": "visitor-chi-upper",
+      "createdAt": "2026-12-05T11:54:12.452Z",
+      "replyTo": "l0-20261205165926-472f3066-cd496432c297",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [],
+      "text": "我刷到的那个还打了码呢。手往镜头前一伸，我手机差点扣进饭里。烦死了。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-cd496432c297",
+      "author": "guest-b0f0b885b3886e1f",
+      "createdAt": "2026-12-05T11:52:03.452Z",
+      "replyTo": null,
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "嗯嗯4340"
+      },
+      "text": "刚刷到一个医生的视频，第一秒我还以为他要讲两句，第二秒镜头已经对着手术台了。就不能先放个挡板让我选要不要看吗？我现在闭眼还能想起他手上那个动作。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-085bd838dbc9",
+      "author": "guest-d75025f979dc8d3c",
+      "createdAt": "2026-12-05T11:30:34.453Z",
+      "replyTo": null,
+      "likes": 4,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261205165926-472f3066-085bd838dbc9/media/boundary.webp",
+          "alt": "街区橙色边界沿道路中心延伸，在一处向北绕过院子，区域中留有一处空洞。"
+        }
+      ],
+      "guest": {
+        "name": "一一_3135"
+      },
+      "text": "画旧街区碰到这么一段。看上边那条橙线，本来走马路正中，到了一个院子拐出去把它包住，然后又回到原来那条路。中间那个小圈是单独扣掉的一块。\n\n做骑行图想把这圈标清楚。大家是单画边界，还是沿路的地方就借用道路那条线？借的话，光为这个院子就要把好好一段路切好几截，我有点下不去手。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-tree-a",
+      "author": "guest-82767fa161ba18aa",
+      "createdAt": "2026-12-05T10:56:34.737Z",
+      "replyTo": "l0-20261205165926-472f3066-55505d8596ff",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "Jun_7639"
+      },
+      "text": "球砸球还算客气。我们那帮缺心眼的，最后是光着一只脚回家的。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-tree-b",
+      "author": "guest-66dec228ecf63715",
+      "createdAt": "2026-12-05T09:18:08.737Z",
+      "replyTo": "l0-20261205165926-472f3066-55505d8596ff",
+      "likes": 7,
+      "canon": "derivative",
+      "media": [
+        {
+          "src": "assets/emotes/l0/sweat.webp",
+          "alt": "L0额头挂着一大滴汗，嘴角翘起。",
+          "kind": "emote",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "4304一杯水"
+      },
+      "text": "可别扔第二个了。最烦路过树底下，头顶忽然有人喊“让一下”！"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-55505d8596ff",
+      "author": "guest-74519eceb3c208d9",
+      "createdAt": "2026-12-05T06:14:20.737Z",
+      "replyTo": null,
+      "likes": 34,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261205165926-472f3066-55505d8596ff/media/ball.webp",
+          "alt": "一只褪色红球卡在光秃树枝的分叉处。"
+        }
+      ],
+      "guest": {
+        "name": "582拾柒"
+      },
+      "text": "从院门出来看见树杈上多了个红球。隔着枝条看挺喜庆，我还抬头找第二个，走近才看见上面那道球缝。\n\n小时候球上了树，先扔另一个球去砸；砸完两个球都在树上，大人才知道我们丢了球。今天在底下站一会儿，又忍不住替不知道是谁的小孩挑起了角度。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-paint-thanks",
+      "author": "guest-851c73273063529e",
+      "createdAt": "2026-12-05T05:02:14.790Z",
+      "replyTo": "l0-20261205165926-472f3066-paint-a",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "4138sora"
+      },
+      "text": "谢谢！我把这句念给小的听，他得意死了。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-paint-a",
+      "author": "guest-54b97620db24627c",
+      "createdAt": "2026-12-05T05:01:27.790Z",
+      "replyTo": "l0-20261205165926-472f3066-6f3e0540e497",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "七号7031"
+      },
+      "text": "每次看到你们一起画东西我都忍不住放大。这回我站歪头鹿。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-f7494499ea10",
+      "author": "guest-8a6a00ef8c0937a6",
+      "createdAt": "2026-12-05T04:53:04.567Z",
+      "replyTo": null,
+      "likes": 11,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261205165926-472f3066-f7494499ea10/media/seats.webp",
+          "alt": "选座页的两处蓝色空位分别在03车和08车。"
+        },
+        {
+          "src": "assets/emotes/l0/huh.webp",
+          "alt": "L0一手托下巴，斜眼看着旁边的问号。",
+          "kind": "emote",
+          "fit": "contain"
+        },
+        {
+          "src": "assets/emotes/l0/speechless.webp",
+          "alt": "L0抬眼向上看，嘴边有一团呼气线。",
+          "kind": "emote",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "6523米粒"
+      },
+      "text": "一看“余 2 张”，我还跟朋友说正好。这两张中间隔着四节车厢。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-6f3e0540e497",
+      "author": "guest-851c73273063529e",
+      "createdAt": "2026-12-05T04:46:22.790Z",
+      "replyTo": null,
+      "likes": 0,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261205165926-472f3066-6f3e0540e497/media/cards.webp",
+          "alt": "桌上两张水彩卡，一只是围红围巾的羊，另一只是两边角不齐的鹿。"
+        }
+      ],
+      "guest": {
+        "name": "4138sora"
+      },
+      "text": "跟孩子照着两个水彩视频画的，今年寄卡片就寄这俩。羊毛是一圈一圈绕出来的，我最喜欢它。鹿那边我想把角补齐，孩子把笔拿走了，说人家头正歪着呢。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-gift-no",
+      "author": "guest-3b0cbe3d8424acac",
+      "createdAt": "2026-12-04T23:50:33.260Z",
+      "replyTo": "l0-20261205165926-472f3066-gift-c",
+      "likes": 7,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "4049759"
+      },
+      "text": "还是灰的。它倒是肯告诉我不能用，哪一项不对就是不说。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-gift-c",
+      "author": "guest-f5c8aa443ed0a7c8",
+      "createdAt": "2026-12-04T23:49:43.260Z",
+      "replyTo": "l0-20261205165926-472f3066-20f2eccfabfb",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "6723阿佑"
+      },
+      "text": "直播右下角刚闪过去的是 DZLIVE10，跟片尾那行不一样。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-gift-fee",
+      "author": "guest-3b0cbe3d8424acac",
+      "createdAt": "2026-12-04T23:42:38.260Z",
+      "replyTo": "l0-20261205165926-472f3066-gift-a",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261205165926-472f3066-20f2eccfabfb/media/checkout.webp",
+          "alt": "核对订单页显示30欧礼品卡、5欧服务费、合计35欧，折扣码对当前卡不可用。"
+        }
+      ],
+      "guest": {
+        "name": "4049759"
+      },
+      "text": "谢谢，试了，显示这张卡不能用。三十欧的卡，付三十五？发封邮件要五欧，我可以自己走去买。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-gift-e",
+      "author": "guest-2cfaccf16fa2d68c",
+      "createdAt": "2026-12-04T23:41:01.260Z",
+      "replyTo": "l0-20261205165926-472f3066-20f2eccfabfb",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "6217路人甲"
+      },
+      "text": "我在超市收银台拿一张，三十就是三十。跑网上还要另付一笔，究竟图啥？"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-gift-a",
+      "author": "news-neon",
+      "createdAt": "2026-12-04T23:40:05.260Z",
+      "replyTo": "l0-20261205165926-472f3066-20f2eccfabfb",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "text": "片尾字幕留的是 DOUZI10，旁边标着到 12 月 19 日。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-20f2eccfabfb",
+      "author": "guest-3b0cbe3d8424acac",
+      "createdAt": "2026-12-04T23:39:04.260Z",
+      "replyTo": null,
+      "likes": 20,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "4049759"
+      },
+      "text": "豆子台片尾放的那个礼品卡折扣码，谁抄下来了？正好要买卡送人，想让他们也分点。我平时把广告一关倒是很心安理得，实在是受不了话说到一半给我塞一段广告。"
+    },
+    {
+      "id": "l0-20261205165926-472f3066-382b5bb2279d",
+      "author": "visitor-kappa",
+      "createdAt": "2026-12-04T20:25:20.390Z",
+      "replyTo": null,
+      "likes": 31,
+      "canon": "derivative",
+      "media": [],
+      "text": "刚看到一个小工具，把 ZIP 拖进浏览器，就能先看看包里哪些文件是重的。省得我解出来又堆满一桌面。"
+    },
     {
       "id": "l0-20261204170842-8f106e81-peace",
       "author": "guest-95747480c35ab11f",
@@ -30182,6 +30802,41 @@
     }
   ],
   "thumbnails": {
+    "posts/2026/12/l0-20261205165926-472f3066-d0b563120b86/media/reading-list.webp": {
+      "src": "data/thumbnails/d2e2c8db51d87d52a1b6f05a4e5fdc7aca5d3945b7fc7b329a47c8fa970ced40.webp",
+      "width": 320,
+      "height": 247
+    },
+    "posts/2026/12/l0-20261205165926-472f3066-ecad23c9aee7/media/duck.webp": {
+      "src": "data/thumbnails/e1e39a817d531ca5377dab634d5849b4308c59d7e1d72bbfca1af5c8b0aec280.webp",
+      "width": 320,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261205165926-472f3066-085bd838dbc9/media/boundary.webp": {
+      "src": "data/thumbnails/ffc5ae306d6ac17710ccb2b290d4abf420ff0956338d53e37f9ab4bbed52d7d5.webp",
+      "width": 320,
+      "height": 269
+    },
+    "posts/2026/12/l0-20261205165926-472f3066-55505d8596ff/media/ball.webp": {
+      "src": "data/thumbnails/83fe725546d8d94825b736281d77be6340681d5a3f3795548173194df954a8dd.webp",
+      "width": 320,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261205165926-472f3066-f7494499ea10/media/seats.webp": {
+      "src": "data/thumbnails/9190849f2a19e0f45f992fb978f35898670536a2f7fab25cea815f28bd148e2a.webp",
+      "width": 310,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261205165926-472f3066-6f3e0540e497/media/cards.webp": {
+      "src": "data/thumbnails/16de21f090130b93391d4ec5d8f84f46959ea387fcd2079e7bfa0c94af2b3d17.webp",
+      "width": 320,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261205165926-472f3066-20f2eccfabfb/media/checkout.webp": {
+      "src": "data/thumbnails/16e9c95546bc34381f8aa711eabf3b6ff1ce26b585311cc5bcabd66eefb3a6b2.webp",
+      "width": 320,
+      "height": 247
+    },
     "posts/2026/12/l0-20261204170842-8f106e81-09a519ed6548/media/test.webp": {
       "src": "data/thumbnails/6e20a5d1313885ba07b64a4efde8bb1b59d791b52e74b145a734c92609a846da.webp",
       "width": 259,
