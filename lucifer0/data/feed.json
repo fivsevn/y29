@@ -11082,9 +11082,394 @@
       "kind": "guest",
       "sourceWork": "",
       "inFollowing": false
+    },
+    {
+      "id": "guest-d7018ff7e2feffd5",
+      "handle": "guest_449a8c7f26450752a465",
+      "name": "aya_621",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-88a5780f8e0bd219",
+      "handle": "guest_958c82f1a79e7c9cb6cd",
+      "name": "8399人间散步",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-9c47da4688698d46",
+      "handle": "guest_80e397bb7c9923b662d7",
+      "name": "6102momo",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-74e3731f9f8725f1",
+      "handle": "guest_ca29d6058d81b8866e3c",
+      "name": "小青2649",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-305f1b4b79e26072",
+      "handle": "guest_6957d14de2642b4dc33e",
+      "name": "林檎_9216",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-c6371e2c3d21ccbc",
+      "handle": "guest_bee6e2bd9bd3f295303d",
+      "name": "慢半步_5694",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-4bf88b53145ca28f",
+      "handle": "guest_172f392ea5852f80e2f1",
+      "name": "1069elle",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-aaee9c33c304e0df",
+      "handle": "guest_82d3d160905eeda2b429",
+      "name": "0_0_5221",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-ec10738dc9ef98bf",
+      "handle": "guest_86a279ea593ba63ff226",
+      "name": "慢半步_3522",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-247dc2a2b38a58cc",
+      "handle": "guest_e471c6f9ddd96d8d1921",
+      "name": "5645一颗豆",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-b2a2aa17ece4f368",
+      "handle": "guest_c9a5cd07eefde9081d94",
+      "name": "路过_8342",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-5f8835be0b648d51",
+      "handle": "guest_11697bb308589de02cc5",
+      "name": "ququ_3329",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
     }
   ],
   "posts": [
+    {
+      "id": "l0-20261206170902-f604e55b-forum-back",
+      "author": "guest-88a5780f8e0bd219",
+      "createdAt": "2026-12-06T16:56:05.150Z",
+      "replyTo": "l0-20261206170902-f604e55b-name",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "8399人间散步"
+      },
+      "text": "我也担心这个，专门发过一楼说我未必天天来。他们回我，挑喜欢的串看看就行。0[·‿·]"
+    },
+    {
+      "id": "l0-20261206170902-f604e55b-name",
+      "author": "guest-74e3731f9f8725f1",
+      "createdAt": "2026-12-06T16:49:51.150Z",
+      "replyTo": "l0-20261206170902-f604e55b-42d1990202a4",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "小青2649"
+      },
+      "text": "要挂着同一个名字，还好像得经常冒泡。光是后面这条就挺劝退的。"
+    },
+    {
+      "id": "l0-20261206170902-f604e55b-english",
+      "author": "guest-9c47da4688698d46",
+      "createdAt": "2026-12-06T16:04:19.231Z",
+      "replyTo": "l0-20261206170902-f604e55b-42d1990202a4",
+      "likes": 7,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "6102momo"
+      },
+      "text": "看起来蛮好玩的。我翻到第三行已经恨自己的英语了。0[·_·;]"
+    },
+    {
+      "id": "l0-20261206170902-f604e55b-42d1990202a4",
+      "author": "guest-88a5780f8e0bd219",
+      "createdAt": "2026-12-06T15:38:31.022Z",
+      "replyTo": null,
+      "likes": 8,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "8399人间散步"
+      },
+      "text": "问 AI 现在还有什么小论坛能逛，顺着推荐点进去一个。全英文，我读一层能卡三次；好容易读懂，发现大家费了两页都在纠结楼主标题里那个词。好亲切啊。"
+    },
+    {
+      "id": "l0-20261206170902-f604e55b-review",
+      "author": "guest-ec10738dc9ef98bf",
+      "createdAt": "2026-12-06T13:22:31.436Z",
+      "replyTo": "l0-20261206170902-f604e55b-8aa0dbe8aea9",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "慢半步_3522"
+      },
+      "text": "有劲的日子多学点也行。没劲的那天，十条就十条呗，干吗非得日清。"
+    },
+    {
+      "id": "l0-20261206170902-f604e55b-8aa0dbe8aea9",
+      "author": "guest-aaee9c33c304e0df",
+      "createdAt": "2026-12-06T13:12:45.436Z",
+      "replyTo": null,
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "0_0_5221"
+      },
+      "text": "求一种学得正起劲时能把手从“新增语法”上拿开的办法。状态好的时候，我真觉得一天加十条没什么，连着加一个月也行。轮到今天，复习才点了十下，我已经恨上个月那个人了。\n\n可要我在学得进去的那天提前收工，又觉得白白糟蹋了一个好脑子。你们也这样吗？"
+    },
+    {
+      "id": "l0-20261206170902-f604e55b-veg",
+      "author": "guest-305f1b4b79e26072",
+      "createdAt": "2026-12-06T11:54:42.086Z",
+      "replyTo": "l0-20261206170902-f604e55b-432fa9bcec7a",
+      "likes": 8,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/disgust.webp",
+          "alt": "L0一手捏鼻子，一手向外推。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "林檎_9216"
+      },
+      "text": "皮筋还按菜价卖给你呢。上回我一抽，连菜叶子都弹水池里了。"
+    },
+    {
+      "id": "l0-20261206170902-f604e55b-432fa9bcec7a",
+      "author": "visitor-tau",
+      "createdAt": "2026-12-06T11:29:15.086Z",
+      "replyTo": null,
+      "likes": 8,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261206170902-f604e55b-432fa9bcec7a/media/bundle.webp",
+          "alt": "水槽边的一小把绿叶菜，菜梗上紧紧并排扎着几道红色橡皮筋。"
+        }
+      ],
+      "text": "买的到底是菜还是皮筋？拆了一道，底下还好几道。"
+    },
+    {
+      "id": "l0-20261206170902-f604e55b-ab624fe3fb9c",
+      "author": "guest-247dc2a2b38a58cc",
+      "createdAt": "2026-12-06T10:57:17.867Z",
+      "replyTo": null,
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "5645一颗豆"
+      },
+      "text": "我把待办和日记放进了同一个 Windows 小程序。白天划掉的事情，晚上想顺手写两句，就不用再开另一个本子了。\n\n这种软件早就有一大堆了，我做的这份刚好合自己的手。免费，开源，没有广告，也没放跟踪。有人想拿去改就改。"
+    },
+    {
+      "id": "l0-20261206170902-f604e55b-700045bc35f0",
+      "author": "guest-4bf88b53145ca28f",
+      "createdAt": "2026-12-06T10:51:24.284Z",
+      "replyTo": null,
+      "likes": 2,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261206170902-f604e55b-700045bc35f0/media/tape.webp",
+          "alt": "手指捏着一卷透明封箱胶带对着台灯，外圈反光，看不清胶带头。"
+        }
+      ],
+      "guest": {
+        "name": "1069elle"
+      },
+      "text": "能不能帮我指一下，胶带头到底在哪边？我都对着灯转三圈了，气得想拿剪刀直接扎。"
+    },
+    {
+      "id": "l0-20261206170902-f604e55b-goose",
+      "author": "guest-5f8835be0b648d51",
+      "createdAt": "2026-12-06T09:58:42.371Z",
+      "replyTo": "l0-20261206170902-f604e55b-f6f754a29dbf",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "ququ_3329"
+      },
+      "text": "引用就算了，能不能先把人家问的事答了再上菜？这种一呼百应的时候怎么净是错字。"
+    },
+    {
+      "id": "l0-20261206170902-f604e55b-f6f754a29dbf",
+      "author": "guest-b2a2aa17ece4f368",
+      "createdAt": "2026-12-06T09:56:16.371Z",
+      "replyTo": null,
+      "likes": 15,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/heated.webp",
+          "alt": "L0脸颊发红，双拳攥在胸前。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "路过_8342"
+      },
+      "text": "凭什么人家打错一个字能悄无声息改回来，我把“请稍等”打成“请烧鹅”，不到十秒，已经有三个人引用我了。改完楼下还一桌烧鹅。"
+    },
+    {
+      "id": "l0-20261206170902-f604e55b-servo-back",
+      "author": "visitor-tau",
+      "createdAt": "2026-12-06T07:27:07.438Z",
+      "replyTo": "l0-20261206170902-f604e55b-servo",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "text": "是那种九克的小舵机，一次只摆八十度，也不带什么分量。做那块转接板时我偷懒没多留个 5V 的口，现在真烦当时省这一下。眼下会动，以后会不会出毛病才是我想问的。"
+    },
+    {
+      "id": "l0-20261206170902-f604e55b-servo",
+      "author": "guest-c6371e2c3d21ccbc",
+      "createdAt": "2026-12-06T07:24:24.438Z",
+      "replyTo": "l0-20261206170902-f604e55b-536dc2ac71e8",
+      "likes": 20,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "慢半步_5694"
+      },
+      "text": "先等等，你那只小舵机也挂在板子的 3.3V 上？光看它能转我可不放心。"
+    },
+    {
+      "id": "l0-20261206170902-f604e55b-536dc2ac71e8",
+      "author": "visitor-tau",
+      "createdAt": "2026-12-06T07:00:52.438Z",
+      "replyTo": null,
+      "likes": 0,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261206170902-f604e55b-536dc2ac71e8/media/desk-diagram.webp",
+          "alt": "供电来路草图，12V电源通往驱动和降压模块，电脑到板子的红线旁标着问号。"
+        }
+      ],
+      "text": "三只步进电机加一只小舵机，折腾了半天，电机总算都肯转了，板子也能连上网。现在想插电脑看看串口，我又不敢下手了。\n\n图上红的那条还没接。板子已经吃着降压模块送来的 5V，再插 USB，是不是等于给它喂两路？要是拔掉这一路，模块空着又行不行？上一个降压模块都烧了，真烦这种看着转得挺欢、自己心里照样没底的感觉。"
+    },
+    {
+      "id": "l0-20261206170902-f604e55b-17099f54f6e4",
+      "author": "news-gadgets",
+      "createdAt": "2026-12-06T01:36:07.023Z",
+      "replyTo": null,
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "text": "有个数学存档站收 AI 生成的稿件，投稿时可以不署名。看一篇东西之前，连“这是谁写的”这一眼都省了。倒想看看大家会先翻哪一行。"
+    },
+    {
+      "id": "l0-20261206170902-f604e55b-42734a4e42fd",
+      "author": "guest-d7018ff7e2feffd5",
+      "createdAt": "2026-12-05T22:24:10.324Z",
+      "replyTo": null,
+      "likes": 17,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "aya_621"
+      },
+      "text": "刚看到隔壁版主开了今年最后一个举报楼。要报哪一层，得把帖号、对方的 ID、对应哪条版规、那人到底干了啥，四样一块儿留下。闲聊会清掉。\n\n我以为这阵仗是因为上个月闹得凶，看到最后一行：上个月一件举报都没有。"
+    },
     {
       "id": "l0-20261205165926-472f3066-bce15c29ae54",
       "author": "guest-305a70ee0d2e8bc2",
@@ -30802,6 +31187,21 @@
     }
   ],
   "thumbnails": {
+    "posts/2026/12/l0-20261206170902-f604e55b-432fa9bcec7a/media/bundle.webp": {
+      "src": "data/thumbnails/2fad36f6443def1f124b48a8354f0dd36c12956d826a23d0f7923a0ada921cfe.webp",
+      "width": 320,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261206170902-f604e55b-700045bc35f0/media/tape.webp": {
+      "src": "data/thumbnails/a1cf501fe62494739c8a2741d675e60658f0e0884c1b8d282d5e81d6f230408d.webp",
+      "width": 320,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261206170902-f604e55b-536dc2ac71e8/media/desk-diagram.webp": {
+      "src": "data/thumbnails/7695668ed60b6b412bb093ec0b4f1e82f1194de84a8bf38eba59007b195d5a9f.webp",
+      "width": 320,
+      "height": 199
+    },
     "posts/2026/12/l0-20261205165926-472f3066-d0b563120b86/media/reading-list.webp": {
       "src": "data/thumbnails/d2e2c8db51d87d52a1b6f05a4e5fdc7aca5d3945b7fc7b329a47c8fa970ced40.webp",
       "width": 320,
