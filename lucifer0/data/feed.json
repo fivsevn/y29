@@ -11507,42 +11507,42 @@
   "posts": [
     {
       "id": "l0-20261207170402-1fb3baec-amp-yes",
-      "author": "guest-f0e55336bc598b65",
+      "author": "guest-272b03408e884467",
       "createdAt": "2026-12-07T13:49:02.562Z",
       "replyTo": "l0-20261207170402-1fb3baec-amp-reset",
       "likes": 3,
       "canon": "derivative",
       "media": [],
       "guest": {
-        "name": "7778东东"
+        "name": "6642n7"
       },
-      "text": "是。两个都是。"
+      "text": "那它至少还能提醒你收线。"
     },
     {
       "id": "l0-20261207170402-1fb3baec-amp-reset",
-      "author": "guest-272b03408e884467",
+      "author": "guest-f0e55336bc598b65",
       "createdAt": "2026-12-07T13:47:35.562Z",
       "replyTo": "l0-20261207170402-1fb3baec-amp-back",
       "likes": 8,
       "canon": "derivative",
       "media": [],
       "guest": {
-        "name": "6642n7"
+        "name": "7778东东"
       },
-      "text": "连恢复出厂设置也试了？换屏之后再看的版本号，是 4.9.00 吗？"
+      "text": "试了，纸一拿开，原来那卷线还真没收。"
     },
     {
       "id": "l0-20261207170402-1fb3baec-amp-back",
-      "author": "guest-f0e55336bc598b65",
+      "author": "guest-272b03408e884467",
       "createdAt": "2026-12-07T13:46:26.562Z",
       "replyTo": "l0-20261207170402-1fb3baec-amp-a",
       "likes": 5,
       "canon": "derivative",
       "media": [],
       "guest": {
-        "name": "7778东东"
+        "name": "6642n7"
       },
-      "text": "试过了。软件升了，连屏都换过一块。还是那一点绿，白折腾。"
+      "text": "拿张纸挡一下？别封住散热口就行。"
     },
     {
       "id": "l0-20261207170402-1fb3baec-lift",
@@ -11958,7 +11958,7 @@
       "guest": {
         "name": "6642n7"
       },
-      "text": "你试过把机器彻底关掉，放一分钟左右再开吗？"
+      "text": "我还以为你在柜子里装了夜灯。"
     },
     {
       "id": "l0-20261207170402-1fb3baec-b392089dd81e",
@@ -11970,14 +11970,14 @@
       "media": [
         {
           "kind": "image",
-          "src": "posts/2026/12/l0-20261207170402-1fb3baec-b392089dd81e/media/display.webp",
-          "alt": "暗处架子上的黑色音响，左侧小屏仍发出一块绿光。"
+          "src": "posts/2026/12/l0-20261207170402-1fb3baec-b392089dd81e/media/cabinet-glow.webp",
+          "alt": "暗柜里，一点绿光照着一卷线。"
         }
       ],
       "guest": {
         "name": "7778东东"
       },
-      "text": "这台 SuperUniti 的屏现在特别会跟我作对。拧音量，数字露一下就跑，我还没看清调到几；真想关屏，菜单里明明选了关，隔着半间屋都能看见它还亮着。\n\n拍下来就剩这么一小块绿光。有人碰见过这两样毛病一起来的吗？"
+      "text": "昨晚关了客厅的灯，才发现旧音响的屏还亮着。菜单上写着「关」，柜子里还是绿的。坐在沙发上看不清字，倒看得清旁边那卷没收好的线。"
     },
     {
       "id": "l0-20261206170902-f604e55b-forum-back",
@@ -31967,10 +31967,10 @@
       "width": 320,
       "height": 320
     },
-    "posts/2026/12/l0-20261207170402-1fb3baec-b392089dd81e/media/display.webp": {
-      "src": "data/thumbnails/e7491c04dbfa629a8602ba4cdbfaa440b42cf1ccdcbe97757f1e83db1074e03f.webp",
+    "posts/2026/12/l0-20261207170402-1fb3baec-b392089dd81e/media/cabinet-glow.webp": {
+      "src": "data/thumbnails/beaeb68e6cd2c9a3dacb5de33c1b8f72eae6625200f7055ce14c29902312ab3a.webp",
       "width": 320,
-      "height": 320
+      "height": 240
     },
     "posts/2026/12/l0-20261206170902-f604e55b-432fa9bcec7a/media/bundle.webp": {
       "src": "data/thumbnails/2fad36f6443def1f124b48a8354f0dd36c12956d826a23d0f7923a0ada921cfe.webp",
