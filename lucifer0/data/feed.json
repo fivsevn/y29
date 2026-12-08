@@ -11502,9 +11502,741 @@
       "kind": "guest",
       "sourceWork": "",
       "inFollowing": false
+    },
+    {
+      "id": "guest-64318fbbcce76d5b",
+      "handle": "guest_c29f4c3f31f18a3afe89",
+      "name": "YY3489",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-a2eabb3e7e183fc9",
+      "handle": "guest_c74167db81d4d9b65ceb",
+      "name": "Jun3384",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-6c4799dbb08a4cfa",
+      "handle": "guest_8c0048028109cb0d44d8",
+      "name": "晴7702",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-d13f393f73b44ff3",
+      "handle": "guest_03cc1b8887f6a07b582c",
+      "name": "7920其他",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-5bf406d25ccc5f1d",
+      "handle": "guest_a122094dd52bdfd927a6",
+      "name": "小青2003",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-4e95d38e2d106bb5",
+      "handle": "guest_2b0d41e9d2017af46d0d",
+      "name": "YY_492",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-afea345c5fc53706",
+      "handle": "guest_1e29cdacac3e7ef7e79f",
+      "name": "晴5109",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-076d778413080a06",
+      "handle": "guest_d02086d0cfb6462a2191",
+      "name": "一颗豆_6519",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-16e852956090c02f",
+      "handle": "guest_32dd8e158d00e3e57959",
+      "name": "5482人间散步",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-810d46155d34aef4",
+      "handle": "guest_a4154f6df59f4c45bc9e",
+      "name": "9877elle",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-3dd32c0bd058b39b",
+      "handle": "guest_9a887890874ebb782f53",
+      "name": "toto847",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-6e29f5a4276117b8",
+      "handle": "guest_63ddc81c0d64a14e006c",
+      "name": "ququ4870",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-de1b6aa8a1da93d1",
+      "handle": "guest_779d99084d60eba4597c",
+      "name": "石头_1705",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-c2685c90f71a9747",
+      "handle": "guest_ef72aed44d3016b10f95",
+      "name": "Haku_3155",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-b8d7caa3846fa318",
+      "handle": "guest_db230baaf633bc506e3c",
+      "name": "小青8837",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-c100cb7089112ae5",
+      "handle": "guest_9debe4103f06e6a5689e",
+      "name": "东东270",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-748b26e6f655627d",
+      "handle": "guest_598c54f94428ea6ff187",
+      "name": "5641毛豆",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-b5c737c0e2f3f32d",
+      "handle": "guest_d4a9d44e647884eaed6f",
+      "name": "sora6858",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-ffd1b1ec2e80c4c3",
+      "handle": "guest_ea3b31b99a18a08b1709",
+      "name": "Ryo9040",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-63e72db08e0d3ddd",
+      "handle": "guest_987f6e288c13d5e8cfa2",
+      "name": "6314其他",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
     }
   ],
   "posts": [
+    {
+      "id": "l0-20261208170256-45780f58-2a7b10dd0f72",
+      "author": "guest-a2eabb3e7e183fc9",
+      "createdAt": "2026-12-08T16:40:42.083Z",
+      "replyTo": null,
+      "likes": 0,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261208170256-45780f58-2a7b10dd0f72/media/stamp.webp",
+          "alt": "粉色橡皮章上刻着一只圆鸟，白纸上的蓝色印痕能看清鸟嘴和两只小脚"
+        }
+      ],
+      "guest": {
+        "name": "Jun3384"
+      },
+      "text": "人家一刀下去就有燕子的尖尾巴。我修了八回，鸟快修成汤圆了。好吧，今天总算盖出了一只脚爪俱全的汤圆。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-puzzle",
+      "author": "guest-810d46155d34aef4",
+      "createdAt": "2026-12-08T13:53:58.642Z",
+      "replyTo": "l0-20261208170256-45780f58-afcc1d2ede8f",
+      "likes": 9,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "9877elle"
+      },
+      "text": "可恶，刚看开头我就开始在餐巾纸上画格子了。我的午休啊。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-afcc1d2ede8f",
+      "author": "guest-16e852956090c02f",
+      "createdAt": "2026-12-08T13:51:15.642Z",
+      "replyTo": null,
+      "likes": 20,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "5482人间散步"
+      },
+      "text": "给几张格子变色前后的图，再给一张没变过的，叫程序猜下一步。有个实验把神经网络整个拿掉，光让程序找重复的形状、试能讲通的最短规则。我有点想看两条规则都合得上前几张图的时候，它往哪格涂。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-song",
+      "author": "guest-afea345c5fc53706",
+      "createdAt": "2026-12-08T13:31:05.095Z",
+      "replyTo": "l0-20261208170256-45780f58-6485facb1c1b",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/speechless.webp",
+          "alt": "L0抬眼向上看，嘴边有一团呼气线。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "晴5109"
+      },
+      "text": "啊我也卡过片尾！搜歌老把主持人最后那声「晚安」当歌词。你这份曲目单是从哪页翻进去的？"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-6485facb1c1b",
+      "author": "guest-4e95d38e2d106bb5",
+      "createdAt": "2026-12-08T13:28:46.095Z",
+      "replyTo": null,
+      "likes": 11,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261208170256-45780f58-6485facb1c1b/media/tracklist.webp",
+          "alt": "《夜车来信》曲目单，24:18 的片尾一栏写着《回程月台》"
+        },
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/clap.webp",
+          "alt": "L0半睁眼拍着双手。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "YY_492"
+      },
+      "text": "找到了！那段片尾我断断续续哼了快一年，每次哼到第三个音就跑调。刚翻到旧节目的曲目单，最后一行，「回程月台」。点回去听，头两个音一出来我就笑了。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-wheel",
+      "author": "visitor-pi-upper",
+      "createdAt": "2026-12-08T13:11:30.597Z",
+      "replyTo": "l0-20261208170256-45780f58-5e66fb918c72",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "text": "左边那个圈，绿在 120°。你看右边，把滑块往 180° 附近拖才会到绿。光抄数字这事我也吃过亏。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-swap",
+      "author": "guest-b8d7caa3846fa318",
+      "createdAt": "2026-12-08T12:09:33.323Z",
+      "replyTo": "l0-20261208170256-45780f58-shop",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "小青8837"
+      },
+      "text": "多谢。你这么一说我更想把旧线留下了，直头抵着木头实在别扭。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-shop",
+      "author": "guest-b5c737c0e2f3f32d",
+      "createdAt": "2026-12-08T12:09:11.323Z",
+      "replyTo": "l0-20261208170256-45780f58-c7a6f98c2ff7",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "sora6858"
+      },
+      "text": "这根中柱挺讨厌的。我以前去店里看同样的架子，给配的就是弯头，说直的老顶着。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-narrow",
+      "author": "guest-b8d7caa3846fa318",
+      "createdAt": "2026-12-08T11:29:02.323Z",
+      "replyTo": "l0-20261208170256-45780f58-leg",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "小青8837"
+      },
+      "text": "我烦的就是找不到窄柱到底多宽。看了半天照片，还是拿不准能不能让开。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-leg",
+      "author": "guest-748b26e6f655627d",
+      "createdAt": "2026-12-08T11:27:24.323Z",
+      "replyTo": "l0-20261208170256-45780f58-c7a6f98c2ff7",
+      "likes": 12,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "5641毛豆"
+      },
+      "text": "这架子有根窄后柱，换那根也挡？"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-reuse",
+      "author": "guest-b8d7caa3846fa318",
+      "createdAt": "2026-12-08T11:25:44.323Z",
+      "replyTo": "l0-20261208170256-45780f58-angle",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "小青8837"
+      },
+      "text": "嗯，我旧盒子上就是弯头。能复用的话，就不用搬那摞东西了。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-angle",
+      "author": "guest-c100cb7089112ae5",
+      "createdAt": "2026-12-08T11:25:20.323Z",
+      "replyTo": "l0-20261208170256-45780f58-c7a6f98c2ff7",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "东东270"
+      },
+      "text": "窄柱可以看看。要是不想拆整架，先拿弯头比比，线能朝下走就省事多了。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-c7a6f98c2ff7",
+      "author": "guest-b8d7caa3846fa318",
+      "createdAt": "2026-12-08T11:24:40.323Z",
+      "replyTo": null,
+      "likes": 0,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261208170256-45780f58-c7a6f98c2ff7/media/clearance.webp",
+          "alt": "架子后方的木立柱紧挨控制盒侧后的连接头，线从窄缝向下走"
+        }
+      ],
+      "guest": {
+        "name": "小青8837"
+      },
+      "text": "唱盘送去保养，回来要换电机控制盒。看照片，旧盒子的弯头贴着木柱才勉强能往下走。新盒子配的是直头，照这距离准得顶上。烦。\n\n要么把顶层的解码器往下挪，让新盒子坐上面，要么把旧盒子那根带弯头的长线换过去，盒子还放底层。有人也卡在这根柱子上过吗？"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-calendar",
+      "author": "visitor-tau-upper",
+      "createdAt": "2026-12-08T08:30:09.894Z",
+      "replyTo": "l0-20261208170256-45780f58-c431f4d767c9",
+      "likes": 9,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/sweat.webp",
+          "alt": "L0额头挂着一大滴汗，嘴角翘起。",
+          "fit": "contain"
+        }
+      ],
+      "text": "我现在一听「占大家两分钟」就找椅子。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-efa0ddaf6460",
+      "author": "guest-63e72db08e0d3ddd",
+      "createdAt": "2026-12-08T07:04:54.416Z",
+      "replyTo": null,
+      "likes": 12,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "6314其他"
+      },
+      "text": "通讯录把两个同名的人合成了一个。号码一个字都不挨着，它倒挺有把握。谁知道从哪儿拆开？长按只有删除，我还想留着这两位呢。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-raw",
+      "author": "guest-d13f393f73b44ff3",
+      "createdAt": "2026-12-08T06:26:25.722Z",
+      "replyTo": "l0-20261208170256-45780f58-thanksleaf",
+      "likes": 9,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "7920其他"
+      },
+      "text": "现在就放也行呀。我想看看大家会把背景那层绿留多深，估计同一片叶子能出来好几个样。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-thanksleaf",
+      "author": "guest-6c4799dbb08a4cfa",
+      "createdAt": "2026-12-08T06:24:30.722Z",
+      "replyTo": "l0-20261208170256-45780f58-leaf",
+      "likes": 12,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "晴7702"
+      },
+      "text": "谢谢！这张我昨晚调了又撤，怎么都觉得叶子脏。再弄不好干脆把原片放上来算了。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-leaf",
+      "author": "guest-d13f393f73b44ff3",
+      "createdAt": "2026-12-08T06:08:15.722Z",
+      "replyTo": "l0-20261208170256-45780f58-5e66fb918c72",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/okay.webp",
+          "alt": "L0半睁眼竖起拇指。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "7920其他"
+      },
+      "text": "插一句，好喜欢这片橙叶子。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-picker",
+      "author": "guest-5bf406d25ccc5f1d",
+      "createdAt": "2026-12-08T06:04:43.722Z",
+      "replyTo": "l0-20261208170256-45780f58-5e66fb918c72",
+      "likes": 11,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "小青2003"
+      },
+      "text": "我也投框里那只滴管一票。里头调色还要把颜色转来转去，让人手算这一步也太折腾了。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-pipe",
+      "author": "visitor-chi-upper",
+      "createdAt": "2026-12-08T06:04:24.722Z",
+      "replyTo": "l0-20261208170256-45780f58-5e66fb918c72",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [],
+      "text": "两只滴管是在哪一步取的？我印象里外面的读的是最后出图的颜色，配色框那只读的是进它那一步的颜色。干吗还要绕出去取一次呀？"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-5e66fb918c72",
+      "author": "guest-6c4799dbb08a4cfa",
+      "createdAt": "2026-12-08T06:03:37.722Z",
+      "replyTo": null,
+      "likes": 9,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261208170256-45780f58-5e66fb918c72/media/hues.webp",
+          "alt": "橙叶背后的绿叶被白圈标出，取样和配色两栏的 120° 分别对应绿色与黄色"
+        }
+      ],
+      "guest": {
+        "name": "晴7702"
+      },
+      "text": "圈里这块绿叶我取了个样，色相 120°。我想留住它，把别的颜色压下去，结果配色框里照填 120°，挑中的居然是黄的。折腾半天。\n\n我已经用配色框自己的滴管点到了。可这两个写着度数的框究竟怎么对？下次总不能还靠眼睛找吧。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-prefill",
+      "author": "visitor-nu-upper",
+      "createdAt": "2026-12-08T03:57:45.021Z",
+      "replyTo": "l0-20261208170256-45780f58-8e5bf63d279c",
+      "likes": 12,
+      "canon": "derivative",
+      "media": [],
+      "text": "对了，忘说了，试的是能装十来万词元的那个窗口。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-8e5bf63d279c",
+      "author": "visitor-nu-upper",
+      "createdAt": "2026-12-08T03:56:19.021Z",
+      "replyTo": null,
+      "likes": 1,
+      "canon": "derivative",
+      "media": [],
+      "text": "给我看那台电脑上跑的模型，说一秒能往外蹦二十几个词。我盯着它半天，一个字没出来。原来光读我前头贴那一大段就够它忙的。后来把往外蹦的速度让了一点，开口倒快多了。我宁愿这样。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-eba9768c5eaf",
+      "author": "guest-ffd1b1ec2e80c4c3",
+      "createdAt": "2026-12-08T03:22:24.974Z",
+      "replyTo": null,
+      "likes": 7,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "Ryo9040"
+      },
+      "text": "我平时接散活用的报价、开票工具打好安装包了，程序也是我自己维护的。客户能在单独的页面签报价单、取电子发票，发票附着一份记账软件能直接读的数据。客户页面要再配一个域名。\n\n包里是编好的文件。我试过全新安装、升级，还删掉重装，从备份把单子找回来了。想把包交到公共软件目录，接手的人需要我先做什么？刚注册，链接还贴不了。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-9696f0fa23be",
+      "author": "guest-076d778413080a06",
+      "createdAt": "2026-12-08T00:11:58.682Z",
+      "replyTo": null,
+      "likes": 5,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261208170256-45780f58-9696f0fa23be/media/puddle.webp",
+          "alt": "摊边的水坑倒映一串黄灯，水面边缘停着落叶"
+        }
+      ],
+      "guest": {
+        "name": "一颗豆_6519"
+      },
+      "text": "那天从快收完的摊子旁边走，看见脚边一溜黄灯泡，就蹲下拍了。等我站起来想看看是谁家还亮着，正对着我的只有几卷蓝布。一时没绕过这个弯，顺着水坑往前挪了两步，那一串灯也跟着我挪了两步。\n\n后来卖袜子的大姐在我背后关了灯，水里那一串一下子也没了。我回过头才看见她架在棚沿底下的那根线。她问我是不是掉了什么小东西，还把刚关的灯给我打开了。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-c0453799cffd",
+      "author": "guest-3dd32c0bd058b39b",
+      "createdAt": "2026-12-07T22:59:31.257Z",
+      "replyTo": null,
+      "likes": 18,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261208170256-45780f58-c0453799cffd/media/snow.webp",
+          "alt": "雪花从亮着黄灯的小屋前落下来，门边的树顶有颗星"
+        },
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261208170256-45780f58-c0453799cffd/media/clay.webp",
+          "alt": "同一栋小屋的白模，能看清屋顶积雪、台阶和围栏的形状"
+        }
+      ],
+      "guest": {
+        "name": "toto847"
+      },
+      "text": "给节日捏的小屋。先搭了白模，后来点亮阁楼那扇小窗，总觉得屋里应该有人还没睡。做了段下雪的小循环，白模也一起放上来。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-0f60a5389f3d",
+      "author": "guest-64318fbbcce76d5b",
+      "createdAt": "2026-12-07T21:13:34.385Z",
+      "replyTo": null,
+      "likes": 16,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/okay.webp",
+          "alt": "L0半睁眼竖起拇指。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "YY3489"
+      },
+      "text": "收出半团毛线、一小盒水彩，还有上回拆了壳没修完的收音机。刚好装一箱。我给纸箱上写了「下回接着」。今天先把水彩拿出来。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-agenda",
+      "author": "guest-de1b6aa8a1da93d1",
+      "createdAt": "2026-12-07T20:40:16.182Z",
+      "replyTo": "l0-20261208170256-45780f58-c431f4d767c9",
+      "likes": 11,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "石头_1705"
+      },
+      "text": "最烦临散会那句「下回再细说」。那今天这一小时算什么？"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-hour",
+      "author": "guest-c2685c90f71a9747",
+      "createdAt": "2026-12-07T20:33:39.182Z",
+      "replyTo": "l0-20261208170256-45780f58-c431f4d767c9",
+      "likes": 11,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "Haku_3155"
+      },
+      "text": "这还没算上进去等人到齐。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-clock",
+      "author": "visitor-levelpath",
+      "createdAt": "2026-12-07T20:31:41.182Z",
+      "replyTo": "l0-20261208170256-45780f58-c431f4d767c9",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261208170256-45780f58-c431f4d767c9/media/calendar.webp",
+          "alt": "日程里名为「快速对一下」的会议占了 14:00 到 15:00 整整一格"
+        },
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/flat.webp",
+          "alt": "L0趴下伸舌头，头上有一圈弯线。",
+          "fit": "contain"
+        }
+      ],
+      "text": "我现在先看结束时间。上回日程就这么写，连要对哪张图都没填，让我空着一小时等。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-c431f4d767c9",
+      "author": "guest-6e29f5a4276117b8",
+      "createdAt": "2026-12-07T20:31:21.182Z",
+      "replyTo": null,
+      "likes": 59,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "ququ4870"
+      },
+      "text": "又叫我去「碰一下」。一碰一个钟头。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-petal",
+      "author": "visitor-omicron-upper",
+      "createdAt": "2026-12-07T17:38:42.125Z",
+      "replyTo": "l0-20261208170256-45780f58-6101276f46fd",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "text": "缺一瓣也认得出是花呀。"
+    },
+    {
+      "id": "l0-20261208170256-45780f58-6101276f46fd",
+      "author": "zhaoyangxue",
+      "createdAt": "2026-12-07T17:15:01.125Z",
+      "replyTo": null,
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "text": "藏了半天的线头，一剪，旁边那瓣花跟着松了。真想给它起名叫缺一瓣。"
+    },
     {
       "id": "l0-20261207170402-1fb3baec-amp-yes",
       "author": "guest-272b03408e884467",
@@ -31937,6 +32669,41 @@
     }
   ],
   "thumbnails": {
+    "posts/2026/12/l0-20261208170256-45780f58-2a7b10dd0f72/media/stamp.webp": {
+      "src": "data/thumbnails/3926ea99208d3b77292e84737cad13dc29ed9b7e92b4e5d28db64b3aac4dd4df.webp",
+      "width": 320,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261208170256-45780f58-6485facb1c1b/media/tracklist.webp": {
+      "src": "data/thumbnails/09514df3798c57491bb9578b588484c1096971cab2e94131766f9a1bf7b8eb3c.webp",
+      "width": 320,
+      "height": 210
+    },
+    "posts/2026/12/l0-20261208170256-45780f58-c7a6f98c2ff7/media/clearance.webp": {
+      "src": "data/thumbnails/56f2c526660956098795d4078e2e1d07387adf98fc68ff5e0858b5a1609b948f.webp",
+      "width": 320,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261208170256-45780f58-5e66fb918c72/media/hues.webp": {
+      "src": "data/thumbnails/798c991551adb1c28d63a6995a4222d3214836c55d1503b6ede8b00b828d93ca.webp",
+      "width": 320,
+      "height": 197
+    },
+    "posts/2026/12/l0-20261208170256-45780f58-9696f0fa23be/media/puddle.webp": {
+      "src": "data/thumbnails/ba2b72a3ba96ed08acf21c63db6547482f1ea6ca59c149af50cad32ea0c3513c.webp",
+      "width": 320,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261208170256-45780f58-c0453799cffd/media/clay.webp": {
+      "src": "data/thumbnails/485ad9cf494a32aec6630b2053d9f4efbcbb4c4b8be33249d987db5fa71f9070.webp",
+      "width": 320,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261208170256-45780f58-c431f4d767c9/media/calendar.webp": {
+      "src": "data/thumbnails/397d86b8c211ab235d7c553f200aa990eb61a8f05aeba4bec51d03d9908da8c1.webp",
+      "width": 320,
+      "height": 159
+    },
     "posts/2026/12/l0-20261207170402-1fb3baec-1e517c775ac3/media/loop.webp": {
       "src": "data/thumbnails/938652fa161772552065e27dd0083c9256254686bce8a7b3bd16fde028edc6f0.webp",
       "width": 320,
