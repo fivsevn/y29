@@ -11742,9 +11742,712 @@
       "kind": "guest",
       "sourceWork": "",
       "inFollowing": false
+    },
+    {
+      "id": "guest-100af2f83efc89c3",
+      "handle": "guest_e390b5eb6aedbdc622ef",
+      "name": "R.5910",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-1a20025d2c0e5926",
+      "handle": "guest_0019cf242ab9d99fb71d",
+      "name": "2587圆圆",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-b47953fa882ff27e",
+      "handle": "guest_e346d83fd8b86bc24251",
+      "name": "米粒1864",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-d85fc2b01b5d6979",
+      "handle": "guest_c26ae89ac5ac450bcf1d",
+      "name": "ququ_2483",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-dae2ddc93771a199",
+      "handle": "guest_c56652961db37b7c83ca",
+      "name": "一颗豆_1431",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-ea7df8ee44cb4ea4",
+      "handle": "guest_d0c0fcf1ca969c042292",
+      "name": "R._1945",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-2b4597a3edda523a",
+      "handle": "guest_cf8c06e2903abb439def",
+      "name": "南_68",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-b9e18a3973227e38",
+      "handle": "guest_ba43e063e7ffa5c9c5a8",
+      "name": "Ryo3346",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-fcc25d0979af335d",
+      "handle": "guest_720fd213d660351f67cc",
+      "name": "9617人间散步",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-358f4c5c150b0170",
+      "handle": "guest_fae030b3d835a6ca494a",
+      "name": "8582小青",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-5d0daa7e3e8713af",
+      "handle": "guest_20a709cc40aaf4ed4245",
+      "name": "木木6415",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-57b5671edca01771",
+      "handle": "guest_506e19862a5daad034d6",
+      "name": "R.6425",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-4ff44c6c6e4f5ab5",
+      "handle": "guest_f4f99cedecbbd9a0e54f",
+      "name": "阿敏_5797",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-bdd60a033eebdd3f",
+      "handle": "guest_9f8195e79987ed13e0bc",
+      "name": "人间散步3584",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-55cac9d4b7c0a5d3",
+      "handle": "guest_1cc8d76883936f4c9a78",
+      "name": "elle686",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-31ac5e0424582515",
+      "handle": "guest_401edf42c2de566a0d52",
+      "name": "一一_4903",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-b9fd89633350badd",
+      "handle": "guest_2322f8e02f54456e1b01",
+      "name": "ququ6531",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-e04fc9772e120e3f",
+      "handle": "guest_c3cd301fff2a08e1e810",
+      "name": "Mio888",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-b942fd71df1539c0",
+      "handle": "guest_e06b54f99192d70b9231",
+      "name": "圆圆1912",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-e88d3ab627fb31bb",
+      "handle": "guest_cc8b9d38ed02487b5bca",
+      "name": "mika7339",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-11fd2c92088d82bb",
+      "handle": "guest_71496f5b894f2a300207",
+      "name": "路人甲30",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-6aaae126ebc6605e",
+      "handle": "guest_997e78b053b5fe74fd83",
+      "name": "阿佑3091",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-ff6d287c09e06407",
+      "handle": "guest_fde455ad7582391c544d",
+      "name": "AB12_1399",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
     }
   ],
   "posts": [
+    {
+      "id": "l0-20261209170348-581f2e0a-bills",
+      "author": "guest-4ff44c6c6e4f5ab5",
+      "createdAt": "2026-12-09T16:56:46.385Z",
+      "replyTo": "l0-20261209170348-581f2e0a-d210fd29f954",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/laugh.webp",
+          "alt": "L0仰躺着张嘴笑，双腿抬起。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "阿敏_5797"
+      },
+      "text": "我那信箱快成广告单专用回收箱了。来点真的信吧。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-rules",
+      "author": "visitor-latebell",
+      "createdAt": "2026-12-09T16:54:54.952Z",
+      "replyTo": "l0-20261209170348-581f2e0a-magnet",
+      "likes": 12,
+      "canon": "derivative",
+      "media": [],
+      "text": "啊，这个真不知道，谢谢。磁贴我先划掉，回头看看平信到底能装啥。人在外地的也看下你那边的寄法。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-magnet",
+      "author": "guest-bdd60a033eebdd3f",
+      "createdAt": "2026-12-09T16:52:11.952Z",
+      "replyTo": "l0-20261209170348-581f2e0a-d210fd29f954",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "人间散步3584"
+      },
+      "text": "绣片我想收！磁贴可别试，薄也照样会吸。我以前分信见过信封挂在机器里面，收信的人还以为寄丢了。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-account",
+      "author": "guest-100af2f83efc89c3",
+      "createdAt": "2026-12-09T15:08:34.049Z",
+      "replyTo": "l0-20261209170348-581f2e0a-approved",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/flat.webp",
+          "alt": "L0趴下伸舌头，头上有一圈弯线。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "R.5910"
+      },
+      "text": "我也想交应用啊。现在是公司的账号连门都没给开，根本没到看应用那步。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-approved",
+      "author": "visitor-mu",
+      "createdAt": "2026-12-09T15:01:29.548Z",
+      "replyTo": "l0-20261209170348-581f2e0a-010b24f22cf8",
+      "likes": 7,
+      "canon": "derivative",
+      "media": [],
+      "text": "刚还看见有人说一天就过了。他说交的是早就在另一边上架的应用。这跟你卡的地方是同一关吗？"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-010b24f22cf8",
+      "author": "guest-100af2f83efc89c3",
+      "createdAt": "2026-12-09T14:24:29.689Z",
+      "replyTo": null,
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "R.5910"
+      },
+      "text": "我们两个人做的东西，一边已经上架了，另一边连交应用的门都没进去。申请公司账号，让补身份证明、公司登记、账单，补齐以后很快回了句「材料已收到」。然后一个多月了。\n\n我开的工单也只有自动回复。这期间给我寄了三封活动简报，头一封我还挺高兴，以为终于轮到我。资料有哪张看不清，倒是跟我说一声啊。有人真把这种卡住的申请催动过吗？"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-moving",
+      "author": "guest-55cac9d4b7c0a5d3",
+      "createdAt": "2026-12-09T14:06:25.385Z",
+      "replyTo": "l0-20261209170348-581f2e0a-d210fd29f954",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "elle686"
+      },
+      "text": "啊想玩，偏赶上我搬家。寄旧的怕收不着，新的连钥匙都没拿到，这回先看你们换。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-d210fd29f954",
+      "author": "visitor-latebell",
+      "createdAt": "2026-12-09T14:04:29.385Z",
+      "replyTo": null,
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "text": "一月想试一回换信。先写下你喜欢什么颜色、什么东西，挑了你那张的人照着做个小手工，塞进普通信封里给你。比如有人写蓝白球鞋，我可能会给他做张鞋盒样子的小折页。\n\n小贴纸、绣片都行，能贴一张普通邮票寄走就好。薄磁贴算不算也行？先玩一回看，月月办我可不敢答应。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-ditch",
+      "author": "visitor-alpha-upper",
+      "createdAt": "2026-12-09T12:58:25.038Z",
+      "replyTo": "l0-20261209170348-581f2e0a-1dc576cf2df9",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "text": "换。这系列别的我都能忍，就那个破左键。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-423f284be83f",
+      "author": "guest-b9e18a3973227e38",
+      "createdAt": "2026-12-09T11:18:28.424Z",
+      "replyTo": null,
+      "likes": 20,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "Ryo3346"
+      },
+      "text": "在外头住的日子快比在家多了，想把随身听和耳机一起换换。我手里这台本来就不便宜，再往上挑该听哪儿？光比解码芯片好坏够吗？"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-clarify",
+      "author": "visitor-levelpath",
+      "createdAt": "2026-12-09T10:35:20.808Z",
+      "replyTo": "l0-20261209170348-581f2e0a-profile",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [],
+      "text": "我说的是大的能另接电源，有这个选项。哪句话说我两台摆一块比过了？不打算再添东西的话，留原机也行。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-profile",
+      "author": "guest-6aaae126ebc6605e",
+      "createdAt": "2026-12-09T10:23:27.808Z",
+      "replyTo": "l0-20261209170348-581f2e0a-supply",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "阿佑3091"
+      },
+      "text": "等会，你说的是你听了电源以后觉得好。那天听的就是楼主问的这台前级吗？这中间是不是跳了一步。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-supply",
+      "author": "visitor-levelpath",
+      "createdAt": "2026-12-09T10:22:02.808Z",
+      "replyTo": "l0-20261209170348-581f2e0a-fba37b0da6ed",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "text": "前阵子要是谁劝我再买只电源，我会觉得他在逗我。后来听了一回，我现在倒肯给能外接电源的那台留位子了。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-psu",
+      "author": "guest-ff6d287c09e06407",
+      "createdAt": "2026-12-09T10:13:21.808Z",
+      "replyTo": "l0-20261209170348-581f2e0a-cheaper",
+      "likes": 8,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "AB12_1399"
+      },
+      "text": "除非后面还想添那只独立电源，不然大的贵出来那一截我觉得挺冤。小的找个二手就很好了。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-heard",
+      "author": "guest-e88d3ab627fb31bb",
+      "createdAt": "2026-12-09T10:02:03.808Z",
+      "replyTo": "l0-20261209170348-581f2e0a-cheaper",
+      "likes": 60,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "mika7339"
+      },
+      "text": "「差不多」这话我有点怀疑。我问过拿它俩轮着当前级听的人，他觉得大的还高一截。先说清，我没亲耳比。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-bet",
+      "author": "guest-e04fc9772e120e3f",
+      "createdAt": "2026-12-09T09:59:40.808Z",
+      "replyTo": "l0-20261209170348-581f2e0a-fba37b0da6ed",
+      "likes": 12,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/heh.webp",
+          "alt": "L0半睁眼，嘴角轻微上扬。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "Mio888"
+      },
+      "text": "拿我这两台接同一部后级听，我敢说十个里八个分不清。要是就放串流，不加电源也不接唱盘，我宁愿留小的，模样我还更喜欢。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-cheaper",
+      "author": "guest-b942fd71df1539c0",
+      "createdAt": "2026-12-09T09:59:14.808Z",
+      "replyTo": "l0-20261209170348-581f2e0a-fba37b0da6ed",
+      "likes": 9,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "圆圆1912"
+      },
+      "text": "换我先听那台小的耳机前级。也是能串流、能接你手上那台后级的，干吗上来就看最贵的？"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-phones",
+      "author": "guest-11fd2c92088d82bb",
+      "createdAt": "2026-12-09T09:58:45.808Z",
+      "replyTo": "l0-20261209170348-581f2e0a-fba37b0da6ed",
+      "likes": 11,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "路人甲30"
+      },
+      "text": "接箱子听我选大的，只插耳机就算了。两台的耳机口我真没觉得差多少，为这个花钱我嫌贵。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-fba37b0da6ed",
+      "author": "guest-b9fd89633350badd",
+      "createdAt": "2026-12-09T09:57:17.808Z",
+      "replyTo": null,
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "ququ6531"
+      },
+      "text": "旧的一体机已经外接后级，里面的功放等于闲着。我现在犹豫要不要换台串流前级，后级还留这台。有人单比过前面这一截么？花那么多，最怕买回来只有架子上看着不一样。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-mono",
+      "author": "guest-5d0daa7e3e8713af",
+      "createdAt": "2026-12-09T02:19:18.350Z",
+      "replyTo": "l0-20261209170348-581f2e0a-ac738cf580e4",
+      "likes": 12,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261209170348-581f2e0a-ac738cf580e4/media/mono.webp",
+          "alt": "黑白处理的街角，墙面与自行车轮的明暗对比更强"
+        }
+      ],
+      "guest": {
+        "name": "木木6415"
+      },
+      "text": ""
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-light",
+      "author": "guest-358f4c5c150b0170",
+      "createdAt": "2026-12-09T00:47:39.350Z",
+      "replyTo": "l0-20261209170348-581f2e0a-ac738cf580e4",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261209170348-581f2e0a-ac738cf580e4/media/light.webp",
+          "alt": "同一处街角提亮后的版本，车筐、车架和墙面剥落的细节更清楚"
+        }
+      ],
+      "guest": {
+        "name": "8582小青"
+      },
+      "text": "只提了点曝光，把亮处收了一下。就停这儿了。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-warm",
+      "author": "guest-57b5671edca01771",
+      "createdAt": "2026-12-09T00:39:36.350Z",
+      "replyTo": "l0-20261209170348-581f2e0a-ac738cf580e4",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261209170348-581f2e0a-ac738cf580e4/media/warm.webp",
+          "alt": "墙面偏金黄、巷道保留蓝调的清晨街景"
+        }
+      ],
+      "guest": {
+        "name": "R.6425"
+      },
+      "text": ""
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-ac738cf580e4",
+      "author": "guest-fcc25d0979af335d",
+      "createdAt": "2026-12-09T00:27:43.350Z",
+      "replyTo": null,
+      "likes": 18,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261209170348-581f2e0a-ac738cf580e4/media/corner.webp",
+          "alt": "清晨的弯道，灰墙边倚着一辆有车筐的自行车，墙沿刚有一点日光"
+        }
+      ],
+      "guest": {
+        "name": "9617人间散步"
+      },
+      "text": "清旧照片翻出来的。那会儿早上喜欢绕这个弯走，抬头看见墙沿有点亮就按了一下。大概三年前拍的。挂出来给大家调着玩，我自己倒是好久没动过这张了。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-f24425e6008d",
+      "author": "guest-31ac5e0424582515",
+      "createdAt": "2026-12-08T23:48:35.724Z",
+      "replyTo": null,
+      "likes": 13,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "一一_4903"
+      },
+      "text": "那只鸭子都贴着岸往芦苇里挤了，还有人说「你看它不怕人」。你手收回去它就不用挤了啊。后面那位也是，看见前面摸了一把就觉得自己排上号了？"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-six",
+      "author": "guest-ea7df8ee44cb4ea4",
+      "createdAt": "2026-12-08T20:56:58.732Z",
+      "replyTo": "l0-20261209170348-581f2e0a-1dc576cf2df9",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "R._1945"
+      },
+      "text": "我这只第六年，中间换过一次能插拔的微动，还在使。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-hold",
+      "author": "guest-dae2ddc93771a199",
+      "createdAt": "2026-12-08T20:13:50.732Z",
+      "replyTo": "l0-20261209170348-581f2e0a-1dc576cf2df9",
+      "likes": 1,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "一颗豆_1431"
+      },
+      "text": "我那只是能点，拖着文件走到半路它就自己松手，气得我。换了左键那个小开关才消停。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-cost",
+      "author": "guest-b47953fa882ff27e",
+      "createdAt": "2026-12-08T20:02:06.732Z",
+      "replyTo": "l0-20261209170348-581f2e0a-1dc576cf2df9",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "米粒1864"
+      },
+      "text": "一颗微动才几块钱。寄去修来回折腾，三十来块都打不住的话我就舍不得了。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-double",
+      "author": "guest-d85fc2b01b5d6979",
+      "createdAt": "2026-12-08T20:02:00.732Z",
+      "replyTo": "l0-20261209170348-581f2e0a-1dc576cf2df9",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "ququ_2483"
+      },
+      "text": "你的是按了没反应，我那只更烦，点一下给你开两份。后来买的免焊小板。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-quiet",
+      "author": "news-surf",
+      "createdAt": "2026-12-08T19:54:01.732Z",
+      "replyTo": "l0-20261209170348-581f2e0a-1dc576cf2df9",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "text": "静音微动我见过最损的一句评语是「按湿纸板」。那位好不容易把焊好的小板换上，用了两天，嫌手感太肉，连鼠标都搁回去了。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-solder",
+      "author": "guest-2b4597a3edda523a",
+      "createdAt": "2026-12-08T19:52:02.732Z",
+      "replyTo": "l0-20261209170348-581f2e0a-1dc576cf2df9",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "南_68"
+      },
+      "text": "手头有烙铁就修呗。"
+    },
+    {
+      "id": "l0-20261209170348-581f2e0a-1dc576cf2df9",
+      "author": "guest-1a20025d2c0e5926",
+      "createdAt": "2026-12-08T19:51:30.732Z",
+      "replyTo": null,
+      "likes": 7,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "2587圆圆"
+      },
+      "text": "昨晚选个文件没选上，还以为手抖。再点几下，好么，刚开始是偶尔不灵，后来是偶尔才灵。\n\n以前那个小鼠标我用好几年都没事，换了个大点的，同一家，搁单位用了一年，带回家以后连游戏都没拿它打过。早知道就接着用小的了。刚去看新的，长这副模样的居然一排，还有能充电的，比我当初买这只便宜。"
+    },
     {
       "id": "l0-20261208170256-45780f58-2a7b10dd0f72",
       "author": "guest-a2eabb3e7e183fc9",
@@ -32669,6 +33372,26 @@
     }
   ],
   "thumbnails": {
+    "posts/2026/12/l0-20261209170348-581f2e0a-ac738cf580e4/media/mono.webp": {
+      "src": "data/thumbnails/1f7f7c31af869f54faf6ffe41cd1c4d4cc49ce6f6c1c23cf288eb3a6114216bf.webp",
+      "width": 320,
+      "height": 240
+    },
+    "posts/2026/12/l0-20261209170348-581f2e0a-ac738cf580e4/media/light.webp": {
+      "src": "data/thumbnails/8e48950c0cf577c5c66bb8388157d84fefbe40c6fd9e1dc4dda3cdbeaad57a62.webp",
+      "width": 320,
+      "height": 240
+    },
+    "posts/2026/12/l0-20261209170348-581f2e0a-ac738cf580e4/media/warm.webp": {
+      "src": "data/thumbnails/6c26b05bbd554623ac9e1a21df9d14c2d9db89239f5a7f96c403451c2a0249ef.webp",
+      "width": 320,
+      "height": 240
+    },
+    "posts/2026/12/l0-20261209170348-581f2e0a-ac738cf580e4/media/corner.webp": {
+      "src": "data/thumbnails/75e97454686e96e42efa64326fcea7a416f4d85c28467c811df5bb7ffce82f55.webp",
+      "width": 320,
+      "height": 240
+    },
     "posts/2026/12/l0-20261208170256-45780f58-2a7b10dd0f72/media/stamp.webp": {
       "src": "data/thumbnails/3926ea99208d3b77292e84737cad13dc29ed9b7e92b4e5d28db64b3aac4dd4df.webp",
       "width": 320,
