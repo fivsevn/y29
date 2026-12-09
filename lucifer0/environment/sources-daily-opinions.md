@@ -354,41 +354,7 @@
 
 ### 讨论 10
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：NSC222 v Nova  
-     
-   would be interested to hear views as to whether upgrading from my old Nova to a NSC 222. Currently the Nova is powered separately by a new 250 amp and this would continue with the upgrade.
-
-2. **发言者 2**（回复第 1 条）：If you accept another look, then somebody say the Atom HE has the basic performance of a 222.  
-     
-   Money saved perhaps ?
-
-3. **发言者 3**（回复第 2 条）：I think perceived wisdom is the 222 makes sense over the atom if you plan to add a power supply to the 222  
-     
-   For c£1200 used the atom he is a fine solution  
-     
-   Gary
-
-4. **发言者 4**（回复第 2 条）：Good as the Atom HE undoubtedly is, I think you’ll  find the 222 performance is a good step above. At least that’s what I’ve been told by those who have directly compared  the two  as streamer/pre-amps \(I haven’t\).
-
-5. **发言者 5**（回复第 1 条）：The 222 is a massive step ahead of the Atom HE.  A caveat to this would be if headphones are your primary source, then the difference is much less, since the 222 headphone stage is similar to the Atom HE headphone stage.
-
-6. **发言者 6**（回复第 5 条）：I agree, I thought the Atom and Nova sounded good for what they are but the 222 is a much better sounding piece of kit and it should be. And you can take it to a higher level with a 555 or 300.
-
-7. **发言者 1**（引用未收录发言）：Thanks Bobby that is the exact path I am treading Nova then 250 amp now 222 based on all your replies  thanks guys.
-
-8. **发言者 7**（回复第 1 条）：Atom HE \+ 250 vs 222 \+ 250 - I would bet my 222 that 8 out 10 here would not detect the difference.:slight\_smile:  
-     
-   …  I know I have tried as I have both.  
-     
-   For streaming only and not thinking of the NPX300 upgrade or no/not planning for a TT, I would say value for money \(well, and looks, to me at least\) the Atom HE is a no-brainer.
-
-9. **发言者 8**（回复第 1 条）：My biggest revelation this year has been how much a dedicated power supply makes to a set up. Before I would have scoffed at the suggestion but now I’m sold. Upshot, if you plan to add a power supply then 222 all day long. If not go with Atom HE or Nova. I’m still amazed what the PS has brought to the party.
-
-10. **发言者 9**（回复第 9 条）：I note the 222 is not in your profile. Confused\!
-
-11. **发言者 8**（回复第 10 条）：My point was adding a power supply is an option with the 222 and is a definite further upgrade. If you don’t want this option then HE or Nova could be an option.
+已做去辨识转述：讨论独立播放设备是否值得替换，以及试听时如何对照。
 
 ### 讨论 11
 
@@ -1059,57 +1025,7 @@
 
 ### 讨论 30
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Ongoing flat envelope swap  
-     
-   Just to let everyone know that in January we are going to try out a new swap for ongoing flat envelope ran similar to the ongoing ATC swap.  But it will not be every month.  We will try it out and see how it goes.  
-     
-   People will list themes, colors, fandoms, other things they like and the person who picks them will craft and send something that can be sent for a first class stamp.  
-     
-   What you craft is up to you as long as it can fit in a normal envelope and go through the mail but you would do it in the colors/themes of the person you craft for.  
-     
-   Ideas of things to make:  
-     
-   zines  
-     
-   ATCs, Twinchies, inchies, ATCoins, 4x6 art  
-     
-   flat badges and patches  
-     
-   small cross stitch/embroidery  
-     
-   magnets \(IF they are FLAT\)  
-     
-   postcards  
-     
-   self designed stickers  
-     
-   etc
-
-2. **发言者 2**（回复第 1 条）：Love this idea\! I think it would be fun to branch out.  
-     
-   A word to the wise from a former USPS employee, flat envelopes with magnets are very likely to get stuck in the machinery used to sort letters. Best to only put those in actual packages or else it may get lost or damaged.
-
-3. **发言者 3**（回复第 1 条）：I adore this idea and will definitely jump in\!
-
-4. **发言者 1**（回复第 2 条）：thanks, that’s very helpful\!  I will peruse the USPS site before creating the swap to make sure I have all the guidelines down.  
-     
-   International folk will need to do the homework for their postal services.
-
-5. **发言者 4**（回复第 1 条）：This interests me\!
-
-6. **发言者 5**（回复第 1 条）：This sounds fun\!
-
-7. **发言者 6**（回复第 1 条）：Oh this sounds interesting\! I’m always down for getting envelopes that aren’t junk mail or bills. :grin:
-
-8. **发言者 7**（回复第 1 条）：I would also be interested in this swap, sounds fun\!
-
-9. **发言者 8**（回复第 1 条）：I love this idea\!
-
-10. **发言者 9**（回复第 1 条）：Oh I like this idea.
-
-11. **发言者 10**（回复第 1 条）：This idea sounds really fun\! I will be taking a break from swaps until I get my house situation figured out.\( Trying to move\)
+已做去辨识转述：讨论寄送小型手作品，主题与组织方式可另行创作。
 
 ### 讨论 31
 
@@ -1235,11 +1151,7 @@
 
 ### 讨论 36
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：I seek advice on getting a high end network portable media player  
-     
-   I use an Astell&amp;Kern Kan Ultra. I now spend much time away from home. I am looking for advice on getting a high end player and headphones \(or is the consensus of opinion that the A&amp;K is about as good as I can get?\). Is it simply a matter of getting one with the best DAC?
+已做去辨识转述：讨论旅行途中听音乐时怎样搭配播放设备和耳机。
 
 ### 讨论 37
 
@@ -1375,15 +1287,7 @@
 
 ### 讨论 39
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：某社区: Apple ignored our developer enrollment for 47 days. Google took a day  
-     
-   We're a two-founder company. On October 23 we enrolled in the Apple Developer Program as an organization. The same day Apple emailed that it couldn't verify my identity and asked for a list of documents: ID, employment verification, company registry certificates, bank reference letter, utility bill. I uploaded them and got "We received your documents" an hour later.That was the last real email from Apple.On November 3 I opened a support case. Auto-reply, then nothing. Since then Apple has sent me three newsletters, one of them inviting me to its new Developer Center in Berlin.Same company, same documents on Google Play: identity verified in under 24 hours. Our Android app was approved within hours and is live. The iOS app is built and can't ship.I'm not asking for special treatment, just for someone to look at the documents Apple asked for and tell us if anything is missing.If anyone at Apple sees this: enrollment ID G2U68VCLNB, case 103017660816.Has anyone got a stuck organization enrollment unstuck? What actually worked?
-
-2. **发言者 2**（回复第 1 条）：Ours got approved within a day\! But we submitted an app established on Play Store.
-
-3. **发言者 1**（回复第 2 条）：I didn't even have a chance to submit the app yet :\(. Still stuck at the Apple dev account approval stage.
+已做去辨识转述：讨论软件发布权限久未开通。此处略去具体个案、时间和申请标识。
 
 ### 讨论 40
 
@@ -1513,33 +1417,7 @@
 
 ### 讨论 42
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：买之前听说过，但是觉得大厂应该还好吧？之前用过他家那种迷你小鼠标，好些年都没有坏，想着换个大点的。  
-   然后买了 304，也没有太高强度使用，不打游戏，放单位工作用了一年，然后就放家里周末和晚上偶尔用一会。  
-   昨晚就发现左键偶尔不灵，然后过一会就是偶尔才灵一会了。  
-   然后想换线，发现这款鼠标似乎成了“公模”了，市面好些品牌都有差不多的，充电款的不少，价格也不贵。
-
-2. **发言者 2**：有工具自己动手买几块钱的微动就可以了。寄修估计得 30 左右。
-
-3. **发言者 3**：换完微动的 罗技是真好用，G903 换完用了好几年也没事
-
-4. **发言者 4**：修啊,我最近给 master3s 换了微动. 也是左键问题,不能长按
-
-5. **发言者 5**：有烙铁就修吧
-
-6. **发言者 6**：G304 的微动还是比较好换的，现在市面成熟的方案很多，有焊好的，有可换微动的，主要就是几颗螺丝。我上次买了环诺白点静音的换上后发现静音是静音了，但是肉了，手感稀烂，最后没用了，换了别的鼠标。
-
-7. **发言者 7**：我的用了 6 年了，中间换了个可插拔的微动
-
-8. **发言者 8**：同 304，上次处出现连点情况，pdd 买了免焊接微动换上了，还有多种手感微动可选
-
-9. **发言者 9**：tb 买个微动，只要不是太手残，二十分钟左右就能换好
-
-10. **发言者 10**：\[链接隐去\]   
-   我换的这个微动很好用,有电烙铁自己换就行
-
-11. **发言者 11**：换，罗技的垃圾鼠标是这样的。
+已做去辨识转述：讨论鼠标按键失灵后的维修和更换取舍。
 
 ### 讨论 43
 
@@ -1582,35 +1460,7 @@
 
 ### 讨论 45
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Juat around the corner.  
-     
-   Another potential Play Raw I came across while sorting through and tidying up a lot of older shots. Taken about three years ago while on an early morning stroll. Just around the corner from where I live.  
-     
-   \[图片省略\]Z72\_01892461×1280 1.05 MB  
-     
-   Z72\_0189.nef \(51.1 MB\)  
-     
-   Z72\_0189.nef.xmp \(19.6 KB\)  
-     
-   Enjoy\!  
-     
-   This file is licensed Creative Commons, By-Attribution, Share-Alike.
-
-2. **发言者 2**（回复第 1 条）：Just Exposure and FilmicRGB, and I’ll leave it right there.  
-     
-   \[图片省略\]Z72\_01891980×1318 596 KB  
-     
-   Z72\_0189.nef.xmp \(6.7 KB\)
-
-3. **发言者 3**（回复第 1 条）：\[图片省略\]Z72\_01892200×1582 1.45 MB  
-     
-   Z72\_0189.nef.xmp \(39,5 KB\)
-
-4. **发言者 4**（回复第 1 条）：\[图片省略\]Z72\_01891999×1236 771 KB  
-     
-   Z72\_0189.nef.xmp \(27,6 KB\)
+已做去辨识转述：讨论同一张随手拍的照片用不同方式处理；此处略去原图与附件信息。
 
 ### 讨论 46
 
