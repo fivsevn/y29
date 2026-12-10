@@ -620,37 +620,7 @@
 
 ### 讨论 21
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Opening a file gives error 12. What does it mean?  
-     
-   Godot Version  
-   v4.7.2.stable.official \[ed1daf0bf\]  
-     
-   Question  
-   Hi, I’m making an app that uses Godot as its engine. It’s a keyboard running on a Raspberry Pi connected to my PC via USB.  
-     
-   To actually write anything to the USB, I need to open and write to the /dev/hidg0 file. Thing is, when I try to use FileAccess.open\(\), it returns error 12, even with sudo.  
-     
-   What does error 12 mean? Like, can’t open file, because of what? I’m genuinely confused.
-
-2. **发言者 1**（引用未收录发言）：\[图片省略\]image1066×425 43 KB  
-     
-   This is running on a \[某参与者\] script, in the editor. It ran once with the old code \(without error\_string\(\)\), and once with the new code \(with it\).  
-     
-   Like, I’m just really confused lol  
-     
-   Edit: This is running on the Pi itself, btw, not on my computer.
-
-3. **发言者 2**（回复第 2 条）：What happens if you run stat /dev/hidg0 in a terminal? a normal file will be marked regular file, special files may not be supported by Godot, but I’m not sure
-
-4. **发言者 1**（回复第 1 条）：Worst case scenario, I’ll do OS.execute\("echo", \["-ne", packed\_string, "&gt;", "/etc/hidg0"\]\), but doing it with the FileAccess would be the cleaner way…  
-     
-   \(I can’t test if the echo method works rn, I’m ending my day, it’s time to sleep\)
-
-5. **发言者 3**（回复第 4 条）：Pretty sure that calling echo through OS.execute like that won’t work, because it’ll interpret the “&gt;” as a literal argument.  Output redirection is a function of the shell, not of the echo program, so you’ll need to do something like this if you want to use OS.execute:  
-     
-   OS.execute\("sh", \["-c", "echo -ne %s &gt; /etc/hidg0" % packed\_string\]\)
+已做去辨识转述：讨论设备输出失败时如何区分问题发生的环节；略去具体设备、日志与回复。
 
 ### 讨论 22
 
@@ -1005,19 +975,7 @@
 
 ### 讨论 34
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：做了个网页小游戏《\[Emoji 融合小厨房\]\(\[链接隐去\]  
-     
-   这个游戏比较独特的地方，在于我把不同游戏的长处揉进了一套原创机制里，而且做得足够直观、简单。现在的很多网页小游戏，包括以前在平板上玩过的一些游戏，实在太烧脑了，我觉得它们肯定有拉高用户留存度的考虑，但我想反其道而行之，完全不在乎什么留存率指标，一心只想把游戏体验做好。我说说它为什么解压，游戏里模拟了真实的物理碰撞，食材撞到一起会弹开，有时还会把旁边的食材也撞出去。本来只瞄准了一组，结果好几组食材同时合成了，经常能碰上这种没料到的场面，看着挺过瘾，就挺解压的，所以我就干脆把它定位成了舒压小游戏。  
-     
-   再就是这游戏玩起来够简单，不费脑子，哪怕上了一天班或者学累了，打开也能直接玩。每关的食物、通关文案和小彩蛋也都是花了心思重新设计的，玩到后面不会觉得重复。虽然有过关奖励，但我没做那些催人一直玩下去的机制，就是随玩随走。  
-     
-   再说说我自己折腾的独创部分。美术素材方面，我用了一部分 Twemoji，又在这个基础上做了扩展和二次创作。比如 Twemoji 原版只有一片西瓜🍉，我就自己画了一整颗西瓜，游戏里可以用好几片西瓜去合成。音乐则是全部原创的，先是我在 MIDI 键盘上摸出一段自己觉得不错的旋律，再用一个叫 BeepBox 的网页小工具给它加节奏，每一小段循环都搭配了不同的音色，既有音乐盒也有合成器。前前后后反复折腾了半天，最后听着确实很有那种解压音乐的感觉。  
-     
-   \[点这里试玩《Emoji 融合小厨房》\]\(\[链接隐去\]  
-     
-   欢迎大家摸鱼时点开玩两把，如果觉得哪关角度太刁钻或者手感哪里怪，直接回复反馈就行。
+已做去辨识转述：讨论轻量网页游戏的碰撞反馈与节奏；略去具体作品名、素材与制作细节。
 
 ### 讨论 35
 
