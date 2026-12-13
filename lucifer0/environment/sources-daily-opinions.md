@@ -1254,39 +1254,11 @@
 
 ### 讨论 39
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+为避免辨识来源，以下仅保留匿名概述，并非原话。
 
-1. **发言者 1**：LL1, RL1, LLP1, RLP1  
-     
-   Hi there\!  
-     
-   It’s been quite a while; I have been diagnosed with Parkinson’s and have just begun trying to knit again after being very frustrated with my obvious decrease of manual dexterity. I am working on a pattern “Crossroads Sweater” that requires LL1, RL1, LLP1 &amp; RLP1 increases. I have looked at a number of 某社区 videos for these increases and am a little confused as to whether or not we are supposed to knit through the back \(or purl through the back for purl increases\) when lifting the leg to the left needle. Does anyone have a hard and fast rule for this? I have practiced doing the knit increases \(but not the purl just yet\) and don’t want to start on the actual project until I get some clarity on this. Any advice or pointers to the best 某社区 clips are appreciated. I am a English style knitter, so if you find some good ones showing English style, even better\! Thank you in advance\!\!\!
-
-2. **发言者 2**（回复第 1 条）：Hello.  It’s good to see you here again.  
-     
-   Sorry to hear you’ve been frustrated with your dexterity… one stitch at a time…  
-     
-   There are a few tops called Crossroads, is it this one with the lovely detail at the split hem?  
-     
-   \[链接隐去\]
-
-3. **发言者 1**（回复第 2 条）：Hi 发言者 2,  
-     
-   Yes, that’s the one\! I was struck by the detail and also that it is a lot of stockinette, which is easier for me to manage\!
-
-4. **发言者 1**（引用未收录发言）：Thank you, 发言者 3\!
-
-5. **发言者 2**（回复第 3 条）：Its a a great choice, the detail really sets it off.  
-     
-   Cheering you on \(and available for rants of frustration if you need to vent\).
-
-6. **发言者 3**（回复第 1 条）：The markers look more like this:  
-     
-   \[图片省略\]IMG\_21201920×1630 185 KB  
-     
-   Placing them either side of the raglan k3, slip 3, k3.  
-     
-   Do you just have those 4 makers and a BOR marker? Are there other markers placed after the German short rows?
+1. **发言者 1**：做手工时拿不准左右两边的步骤该怎么对照，想先弄清楚再动手。
+2. **发言者 2**（回复第 1 条）：先问对方做的是哪一种，再核对细节。
+3. **发言者 3**（回复第 1 条）：补充了怎么用标记来定位。
 
 ### 讨论 40
 
