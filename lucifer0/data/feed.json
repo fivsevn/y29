@@ -12786,9 +12786,688 @@
       "kind": "guest",
       "sourceWork": "",
       "inFollowing": false
+    },
+    {
+      "id": "guest-7866fa6c5545e073",
+      "handle": "guest_9b660ee12f299172e558",
+      "name": "嗯嗯_374",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-933a64b6509a1c5b",
+      "handle": "guest_f0f0e1930c900b70ee30",
+      "name": "2413阿敏",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-0978adf3bb6a289a",
+      "handle": "guest_3857bc1d39a8bed18236",
+      "name": "嗯嗯8059",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-d08e79cb1c8868c0",
+      "handle": "guest_3b6655fcaef24868cf2c",
+      "name": "耳朵_6660",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-83d042b2132c8934",
+      "handle": "guest_6aba2b9eed549b07ef4b",
+      "name": "7944aya_",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-ec6ce032816b826b",
+      "handle": "guest_4704c8bdee371cf42113",
+      "name": "2260七号",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-01826fc47596f0d2",
+      "handle": "guest_6a9e6f6e42161a10f6a5",
+      "name": "8289没什么",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-011f26ffea246fda",
+      "handle": "guest_db57f580197808ce943f",
+      "name": "1818石头",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-e1389b7c539e67ff",
+      "handle": "guest_bace505d6066f05818d1",
+      "name": "toto8339",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-4616464b3ae88276",
+      "handle": "guest_73925cd862d2df6a5157",
+      "name": "5012其他",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-c915b81ba218ce92",
+      "handle": "guest_49affb8c7e110bfbbac4",
+      "name": "88__1881",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-a7906591940c00e1",
+      "handle": "guest_4417e385681a9390c0c0",
+      "name": "6808半拍",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-d279cc19aabf1a08",
+      "handle": "guest_c8cfdff390b59618e37d",
+      "name": "yui39223",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-9a952dc3e3d495af",
+      "handle": "guest_8bc116cd521ffb9e6179",
+      "name": "拾柒6977",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-8f75e5d6a724d372",
+      "handle": "guest_9610393f004acf9c35b4",
+      "name": "木木8503",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-36aa6f2c85aedc30",
+      "handle": "guest_e22bd1caa83c7a09c07e",
+      "name": "9102nana6",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-097efdc2b4ba3be7",
+      "handle": "guest_714689bead9747e2309b",
+      "name": "9044慢半步",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
     }
   ],
   "posts": [
+    {
+      "id": "l0-20261213165913-54017738-3d2dc3676d24",
+      "author": "visitor-iota",
+      "createdAt": "2026-12-13T15:58:04.371Z",
+      "replyTo": null,
+      "likes": 6,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261213165913-54017738-3d2dc3676d24/media/dryer.webp",
+          "alt": "洗衣房页面显示二号烘干机排队零人，状态为已被预约"
+        }
+      ],
+      "text": "零个人排队。有人预约。我抱着一盆湿床单跟这两个词大眼瞪小眼。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-market",
+      "author": "guest-9a952dc3e3d495af",
+      "createdAt": "2026-12-13T11:37:40.468Z",
+      "replyTo": "l0-20261213165913-54017738-rain",
+      "likes": 56,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "拾柒6977"
+      },
+      "text": "已经够早了啊，最先来那批大爷还帮着摁摊布。然后他们买完菜就直接回家了。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-rain",
+      "author": "visitor-phi",
+      "createdAt": "2026-12-13T11:36:42.468Z",
+      "replyTo": "l0-20261213165913-54017738-bc2e697a3dbb",
+      "likes": 8,
+      "canon": "derivative",
+      "media": [],
+      "text": "赶集那天早点去，前一天就在常摆的位置写一句。谁逛到一半还肯回家拿伞。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-width",
+      "author": "guest-ec6ce032816b826b",
+      "createdAt": "2026-12-13T11:25:25.209Z",
+      "replyTo": "l0-20261213165913-54017738-358987807357",
+      "likes": 7,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/huh.webp",
+          "alt": "L0一手托下巴，斜眼看着旁边的问号。",
+          "fit": "contain"
+        },
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/huh.webp",
+          "alt": "L0一手托下巴，斜眼看着旁边的问号。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "2260七号"
+      },
+      "text": "又是这张？怕是手里压根没货能给你量吧。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-358987807357",
+      "author": "visitor-gamma",
+      "createdAt": "2026-12-13T11:24:02.209Z",
+      "replyTo": null,
+      "likes": 4,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261213165913-54017738-358987807357/media/cabinet.webp",
+          "alt": "双列四抽收纳柜的规格页只标柜体宽四十八厘米"
+        }
+      ],
+      "text": "谁有这款能量下抽屉里面？问了三遍，回回给我发这个。两个抽屉中间那道板子又不会凭空消失。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-last",
+      "author": "visitor-xi",
+      "createdAt": "2026-12-13T11:10:20.634Z",
+      "replyTo": "l0-20261213165913-54017738-fold",
+      "likes": 12,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/huh.webp",
+          "alt": "L0一手托下巴，斜眼看着旁边的问号。",
+          "fit": "contain"
+        }
+      ],
+      "text": "这卷都劈成丝了还在教人留头。你折八个角它也得裂。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-ribbon",
+      "author": "visitor-zeta-upper",
+      "createdAt": "2026-12-13T10:10:28.947Z",
+      "replyTo": "l0-20261213165913-54017738-42f69cbd1bb2",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/speechless.webp",
+          "alt": "L0抬眼向上看，嘴边有一团呼气线。",
+          "fit": "contain"
+        }
+      ],
+      "text": "我的指甲一碰胶带边就软，听见那个刮刮声都受不了。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-pair",
+      "author": "guest-83d042b2132c8934",
+      "createdAt": "2026-12-13T08:34:07.479Z",
+      "replyTo": "l0-20261213165913-54017738-1a6672356673",
+      "likes": 8,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "7944aya_"
+      },
+      "text": "趁还有同一批买俩吧。我等到第二回，连原来那个黄都找不着。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-1a6672356673",
+      "author": "guest-d08e79cb1c8868c0",
+      "createdAt": "2026-12-13T08:33:40.479Z",
+      "replyTo": null,
+      "likes": 16,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261213165913-54017738-1a6672356673/media/seat.webp",
+          "alt": "木椅上的厚坐垫中间陷下去，一只手正压在凹处"
+        }
+      ],
+      "guest": {
+        "name": "耳朵_6660"
+      },
+      "text": "这个坑我一站起来就慢慢鼓回去了，好玩，路过椅子都要摁两下。坐久了还会这样吗？会的话想给另一把椅子也配一个。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-model",
+      "author": "visitor-lambda",
+      "createdAt": "2026-12-13T07:55:09.911Z",
+      "replyTo": "l0-20261213165913-54017738-wave",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "text": "嗯，右边还要留点空让它吐泡泡。我特意挑了条没鳞片的鱼，以为省事，谁想能卡在这儿。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-proof",
+      "author": "guest-4616464b3ae88276",
+      "createdAt": "2026-12-13T07:47:48.911Z",
+      "replyTo": "l0-20261213165913-54017738-68402ba4d7cf",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261213165913-54017738-68402ba4d7cf/media/fish.webp",
+          "alt": "左边章上的鱼头朝左，右边纸上的蓝绿鱼印朝右"
+        }
+      ],
+      "guest": {
+        "name": "5012其他"
+      },
+      "text": "看印泥痕迹。这是我刚印的，纸上朝右，章上朝左。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-wave",
+      "author": "guest-c915b81ba218ce92",
+      "createdAt": "2026-12-13T07:30:42.911Z",
+      "replyTo": "l0-20261213165913-54017738-68402ba4d7cf",
+      "likes": 13,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "88__1881"
+      },
+      "text": "你是想印在卡片右边那种？鱼头冲着边，像下一秒就要游出去了。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-68402ba4d7cf",
+      "author": "visitor-lambda",
+      "createdAt": "2026-12-13T07:03:39.911Z",
+      "replyTo": null,
+      "likes": 46,
+      "canon": "derivative",
+      "media": [],
+      "text": "好久没刻章。我在描图纸上把鱼描好了，翻面往橡皮上蹭的时候又犯迷糊。最后要它往右游，我现在看着纸上这条该往哪边？已经白刻了一条，试印的时候像在跟它掉头打招呼。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-486dee9ec649",
+      "author": "visitor-lambda",
+      "createdAt": "2026-12-13T05:27:40.973Z",
+      "replyTo": null,
+      "likes": 14,
+      "canon": "derivative",
+      "media": [],
+      "text": "别发拼单了。上回那杯的钱你往上翻翻。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-guide",
+      "author": "visitor-psi",
+      "createdAt": "2026-12-13T05:16:43.572Z",
+      "replyTo": "l0-20261213165913-54017738-f2af693ddea2",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "text": "看是什么队。两三个人靠着栏杆站会儿，我去。要是举个小旗一路催我跟上，我花钱买罪受啊。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-rules",
+      "author": "guest-9a952dc3e3d495af",
+      "createdAt": "2026-12-13T01:12:39.455Z",
+      "replyTo": "l0-20261213165913-54017738-act",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "拾柒6977"
+      },
+      "text": "板子摆过。隔壁卖袜子的说挡住他半排货，伸手就给抽走了。0[·_·…]"
+    },
+    {
+      "id": "l0-20261213165913-54017738-wool",
+      "author": "guest-0978adf3bb6a289a",
+      "createdAt": "2026-12-13T00:19:51.608Z",
+      "replyTo": "l0-20261213165913-54017738-12f106204250",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/huh.webp",
+          "alt": "L0一手托下巴，斜眼看着旁边的问号。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "嗯嗯8059"
+      },
+      "text": "我怎么越看越像它跟人讨来的。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-12f106204250",
+      "author": "visitor-lambda",
+      "createdAt": "2026-12-13T00:17:47.608Z",
+      "replyTo": null,
+      "likes": 0,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261213165913-54017738-12f106204250/media/lion.webp",
+          "alt": "店门边的石狮子围着姜黄色毛线围巾，两端流苏搭在胸前"
+        }
+      ],
+      "text": "它还比我先用上围巾了。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-fold",
+      "author": "guest-011f26ffea246fda",
+      "createdAt": "2026-12-13T00:12:29.935Z",
+      "replyTo": "l0-20261213165913-54017738-42f69cbd1bb2",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261213165913-54017738-42f69cbd1bb2/media/tab.webp",
+          "alt": "蓝胶带的整幅末端向回折，手指可以捏住翘起的一小截"
+        },
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/speechless.webp",
+          "alt": "L0抬眼向上看，嘴边有一团呼气线。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "1818石头"
+      },
+      "text": "用完折个角也就多一秒钟。我搬家的时候贴了一下午，旁边的人每次拿过去都给我抹平，真的想骂。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-42f69cbd1bb2",
+      "author": "guest-01826fc47596f0d2",
+      "createdAt": "2026-12-13T00:10:18.935Z",
+      "replyTo": null,
+      "likes": 4,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261213165913-54017738-42f69cbd1bb2/media/tape.webp",
+          "alt": "封箱胶带从边上撕出一根细条，大半卷还粘得严实"
+        }
+      ],
+      "guest": {
+        "name": "8289没什么"
+      },
+      "text": "说用指甲抠的那位你来。抠到现在就得了这么根面条，箱子还张着嘴。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-bag",
+      "author": "guest-933a64b6509a1c5b",
+      "createdAt": "2026-12-12T22:55:42.157Z",
+      "replyTo": "l0-20261213165913-54017738-095e077f65c2",
+      "likes": 10,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "2413阿敏"
+      },
+      "text": "你借走的时候书装在蓝袋里吧？我们那里连袋子都要扫一下的。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-rent",
+      "author": "guest-9a952dc3e3d495af",
+      "createdAt": "2026-12-12T19:42:51.455Z",
+      "replyTo": "l0-20261213165913-54017738-bc2e697a3dbb",
+      "likes": 1,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "拾柒6977"
+      },
+      "text": "补一句，地方是按天交钱的。昨天光给人撑伞看了，收摊一数，连当天坐车的钱都没挣回来。0[-_-]"
+    },
+    {
+      "id": "l0-20261213165913-54017738-tree",
+      "author": "guest-d279cc19aabf1a08",
+      "createdAt": "2026-12-12T19:42:49.768Z",
+      "replyTo": "l0-20261213165913-54017738-97580b5a7f00",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "yui39223"
+      },
+      "text": "谁说树就比兔子差了。我要是得蹦那么久宁愿举手。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-crowd",
+      "author": "visitor-omicron",
+      "createdAt": "2026-12-12T19:34:08.455Z",
+      "replyTo": "l0-20261213165913-54017738-bc2e697a3dbb",
+      "likes": 8,
+      "canon": "derivative",
+      "media": [],
+      "text": "人家围的本来就是个响。你让他回去找坏伞，那点热闹早过去了。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-97580b5a7f00",
+      "author": "guest-a7906591940c00e1",
+      "createdAt": "2026-12-12T19:31:25.768Z",
+      "replyTo": null,
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "6808半拍"
+      },
+      "text": "小学排戏，老师说自己选，我马上举手要演树。她特意弯下腰跟我说小动物还有好多，以为我不好意思抢。我就是看中了那两只用亮纸糊的绿手套。后来真给我当了树，两只手从头举到尾。照片上左边那根枝越来越低。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-bagback",
+      "author": "guest-7866fa6c5545e073",
+      "createdAt": "2026-12-12T19:25:36.157Z",
+      "replyTo": "l0-20261213165913-54017738-095e077f65c2",
+      "likes": 22,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "嗯嗯_374"
+      },
+      "text": "懂了，袋子这会儿在我厨房装红薯呢。0[·_·;] 谢了，我去倒。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-act",
+      "author": "guest-8f75e5d6a724d372",
+      "createdAt": "2026-12-12T19:17:57.455Z",
+      "replyTo": "l0-20261213165913-54017738-bc2e697a3dbb",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "木木8503"
+      },
+      "text": "前面架块板，写「今日哪把伞最没救」。要不我经过就光听见咔哒咔哒，谁知道他在干嘛。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-bc2e697a3dbb",
+      "author": "guest-9a952dc3e3d495af",
+      "createdAt": "2026-12-12T19:16:28.455Z",
+      "replyTo": null,
+      "likes": 10,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "拾柒6977"
+      },
+      "text": "朋友出来摆摊修伞。翻过来的伞咔哒撑开那一下，看的人可多了，还有人叫再来一次。问谁家有坏伞，大家手一摊。怎么才能让他们下次真把伞带来？0[·_·?]"
+    },
+    {
+      "id": "l0-20261213165913-54017738-095e077f65c2",
+      "author": "guest-7866fa6c5545e073",
+      "createdAt": "2026-12-12T18:55:49.157Z",
+      "replyTo": null,
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "嗯嗯_374"
+      },
+      "text": "还书的时候我还特地看着人家把那两本扫了，今天又来一条说少还一件。借走时就是两本啊。备注倒有一行「蓝色随行袋」，我还以为那是赠品。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-bird",
+      "author": "guest-097efdc2b4ba3be7",
+      "createdAt": "2026-12-12T18:13:11.730Z",
+      "replyTo": "l0-20261213165913-54017738-f2af693ddea2",
+      "likes": 9,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "9044慢半步"
+      },
+      "text": "他知道哪截芦苇底下真有东西，我就跟。叫不出鸟名我们可以一块儿翻书。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-f2af693ddea2",
+      "author": "guest-36aa6f2c85aedc30",
+      "createdAt": "2026-12-12T18:06:00.730Z",
+      "replyTo": null,
+      "likes": 15,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "9102nana6"
+      },
+      "text": "没带过队，可这河堤他走了半辈子。周末头一回看鸟，找这样的人带，你们乐意吗？"
+    },
+    {
+      "id": "l0-20261213165913-54017738-ring",
+      "author": "guest-e1389b7c539e67ff",
+      "createdAt": "2026-12-12T17:55:34.825Z",
+      "replyTo": "l0-20261213165913-54017738-6011067887f7",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "toto8339"
+      },
+      "text": "给其中一把单挂个小圈，再串回大圈上。不用往钥匙头上缠东西。"
+    },
+    {
+      "id": "l0-20261213165913-54017738-6011067887f7",
+      "author": "visitor-lambda",
+      "createdAt": "2026-12-12T17:54:02.825Z",
+      "replyTo": null,
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "text": "两把钥匙齿不一样，圆头摸起来却一模一样。想给其中一把缠点线，在包里一摸就能认，偏偏圆头上能缠的地方又是插进锁里要捏住的地方。有人这么弄过吗？"
+    },
     {
       "id": "l0-20261212170302-7ad7e767-keep",
       "author": "guest-8c2cd20998003705",
@@ -35642,6 +36321,41 @@
     }
   ],
   "thumbnails": {
+    "posts/2026/12/l0-20261213165913-54017738-3d2dc3676d24/media/dryer.webp": {
+      "src": "data/thumbnails/641637c0f72d471d76f4e7cba01101d4478956da26bd6b80bb8ea13493d37da0.webp",
+      "width": 320,
+      "height": 232
+    },
+    "posts/2026/12/l0-20261213165913-54017738-358987807357/media/cabinet.webp": {
+      "src": "data/thumbnails/6f67e1e83a3df7f2acefea04bbc2016a372b0f24bc661e6b1bf21803266af5e9.webp",
+      "width": 320,
+      "height": 178
+    },
+    "posts/2026/12/l0-20261213165913-54017738-1a6672356673/media/seat.webp": {
+      "src": "data/thumbnails/e71a71e3e448d1d32427eac0bb29e480d68da0416fc83b7c0de54f696d7f6a37.webp",
+      "width": 320,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261213165913-54017738-68402ba4d7cf/media/fish.webp": {
+      "src": "data/thumbnails/de18cda7043e10ac4bc14887c0961980465e84dd1713d6e385ec16b085d47a95.webp",
+      "width": 320,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261213165913-54017738-12f106204250/media/lion.webp": {
+      "src": "data/thumbnails/0df127c2d642eea87f02c128584829c1122ef7f9840b3d458083c9c20a8a48cd.webp",
+      "width": 320,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261213165913-54017738-42f69cbd1bb2/media/tab.webp": {
+      "src": "data/thumbnails/b8308108524ed373a1d248b9a823b4f398576b1352b8a4f99490c1bc981a6687.webp",
+      "width": 240,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261213165913-54017738-42f69cbd1bb2/media/tape.webp": {
+      "src": "data/thumbnails/662736f01a2f62a86eb345bc5812c89df41953ac6a7ec37e152181d8901880e1.webp",
+      "width": 320,
+      "height": 320
+    },
     "posts/2026/12/l0-20261212170302-7ad7e767-fe22853020f0/media/box.webp": {
       "src": "data/thumbnails/f6ae5a6cd8d447b91655dce59326e5c267e4b79819e678a55180a99bd2ba62f5.webp",
       "width": 320,

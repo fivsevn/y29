@@ -1,89 +1,5 @@
 [
   {
-    "fingerprint": "10b66ca25dd9394087df2a231b0f87fbf90a511a83563e74fbfbbd2ecc2f7251",
-    "usedAt": "2026-11-12T17:56:02.837Z"
-  },
-  {
-    "fingerprint": "57cce364a01661d5f55f8767fc97487f22e187ee432af1b87878feef0e807fa9",
-    "usedAt": "2026-11-12T17:56:02.837Z"
-  },
-  {
-    "fingerprint": "bd245e1be41151ffa556292eb823fec02fd8c184f1a74e5a8a85a6ede6d19614",
-    "usedAt": "2026-11-12T17:56:02.837Z"
-  },
-  {
-    "fingerprint": "45b1a8f7ba791a2d2415b8bb4ac1c1c54d92178ac29543a2bd77fe3434e1146f",
-    "usedAt": "2026-11-12T23:27:32.519Z"
-  },
-  {
-    "fingerprint": "22bf6c8aa799bdd98edebb842d378a870706a480a88c28cc230451a223adf2b1",
-    "usedAt": "2026-11-12T23:27:32.519Z"
-  },
-  {
-    "fingerprint": "12b3f4598a2ceeaae0d06d25bd3b527968bcfeabb7b9e0de3be99483f5e87851",
-    "usedAt": "2026-11-12T23:27:32.519Z"
-  },
-  {
-    "fingerprint": "cdaab63b0198336cc35eeb4bff8adf2df5b148445cd2c172c922fb4c0ac21789",
-    "usedAt": "2026-11-13T02:23:25.565Z"
-  },
-  {
-    "fingerprint": "94958efb5f3127e0110b0994e774340e68aa010c85e32d155f75a998142ec37d",
-    "usedAt": "2026-11-13T02:23:25.565Z"
-  },
-  {
-    "fingerprint": "31aeb293c3ca1e5a781db9f4d9ae9afb3b9f2353c5f79129dd7063933de260ac",
-    "usedAt": "2026-11-13T02:23:25.565Z"
-  },
-  {
-    "fingerprint": "a22c04856bc25374a13ce092d540c47057ae9a63cdf9bc3f829140ac04a68b1b",
-    "usedAt": "2026-11-13T03:06:49.956Z"
-  },
-  {
-    "fingerprint": "15dbaa4d23ede28a5e0e3e039450b7a141c47b3baed27e58bffd5eb11b674f94",
-    "usedAt": "2026-11-13T03:06:49.956Z"
-  },
-  {
-    "fingerprint": "853c7bb53d7b4f82dc1856d96d02b3afa1d2f411d450dda864df64f1a113c7e5",
-    "usedAt": "2026-11-13T03:06:49.956Z"
-  },
-  {
-    "fingerprint": "a74e5729c5b73ad6b90d3f8a327067e75c5b489a9af8224cb50cca39d0539e0a",
-    "usedAt": "2026-11-13T09:02:26.436Z"
-  },
-  {
-    "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "usedAt": "2026-11-13T09:02:26.436Z"
-  },
-  {
-    "fingerprint": "ee0b383bd36af12ec75ec992dc64f795d231bdb88ee63fe9fb1bfc0c9ef1b1a5",
-    "usedAt": "2026-11-13T09:02:26.436Z"
-  },
-  {
-    "fingerprint": "e34a29b88faf14982dece6d8012a4d97df1fb90310704ab7b4671fc9bb1ef27f",
-    "usedAt": "2026-11-13T14:52:17.260Z"
-  },
-  {
-    "fingerprint": "05a448ddedacae9df3e1d9f30d3fae50492cd9cfca6936a0f4c15c613a26e3c8",
-    "usedAt": "2026-11-13T14:52:17.260Z"
-  },
-  {
-    "fingerprint": "381e3a6f5644b6a9e63f79f0269f7d1620eec5e24ab3bb2acde2deab95f9c075",
-    "usedAt": "2026-11-13T14:52:17.260Z"
-  },
-  {
-    "fingerprint": "8512a617fbe33ff1cfa7f92b753a3a6d9c1bee0e03b6edb8adfe2e12f106d837",
-    "usedAt": "2026-11-13T15:50:21.166Z"
-  },
-  {
-    "fingerprint": "e6223efb5366ff5b74211eb301bac3b8e694ac1ddf08c684a46891dcc63581a2",
-    "usedAt": "2026-11-13T15:50:21.166Z"
-  },
-  {
-    "fingerprint": "3f10e7355223eeda2ea2a3e46bf08e4ef3a49543f24084c2f24da46f697d5c79",
-    "usedAt": "2026-11-13T15:50:21.166Z"
-  },
-  {
     "fingerprint": "cec2da1ce389f082f00e910e6102675f2792df82160e7d55685c512ea176fc51",
     "usedAt": "2026-11-13T21:02:56.501Z"
   },
@@ -1006,5 +922,29 @@
   {
     "fingerprint": "e162f3ad5ce7a7fce4500ec7453d84f9eab25947f202f7bf3ff9368483b69627",
     "usedAt": "2026-12-12T17:09:28.431Z"
+  },
+  {
+    "fingerprint": "eaf1fce6846861395facf2971c94ecb7c4db64778243c83948b539b49c03af94",
+    "usedAt": "2026-12-13T17:05:44.267Z"
+  },
+  {
+    "fingerprint": "0224ec622a5174a79d6208b747c3d388e06cb5c34a4a26aec1f1fa04c48d0d41",
+    "usedAt": "2026-12-13T17:05:44.267Z"
+  },
+  {
+    "fingerprint": "506b5a9ed79aae370e6628beef958e0072eb833509ec508da62ddeda8999a5b9",
+    "usedAt": "2026-12-13T17:05:44.267Z"
+  },
+  {
+    "fingerprint": "9ad7c26f705c2d2021d40e1dae06065dfd55a38af178660e7c5fe955b570d951",
+    "usedAt": "2026-12-13T17:05:44.267Z"
+  },
+  {
+    "fingerprint": "69f648370598fa942523e6cb1c9ba7ff5ee5af601ef2df2150c8fcf7ce7d3759",
+    "usedAt": "2026-12-13T17:05:44.267Z"
+  },
+  {
+    "fingerprint": "91dcb49780b139e997b09c9eafe23b2008a6a3c4e28ff60e1aa0e9144d0f2fc0",
+    "usedAt": "2026-12-13T17:05:44.267Z"
   }
 ]
