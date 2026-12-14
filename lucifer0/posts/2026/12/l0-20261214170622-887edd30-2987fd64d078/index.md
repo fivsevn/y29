@@ -5,7 +5,7 @@ createdAt: "2026-12-14T07:12:48.928Z"
 replyTo: null
 likes: 19
 canon: "derivative"
-media: []
+media: [{"kind":"emote","src":"assets/emotes/l0/wait.webp","alt":"L0蹲着，双手托住脸，尾巴向一侧弯起。","fit":"contain"}]
 guest: {"name":"momo6587"}
 ---
 
