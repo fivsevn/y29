@@ -637,15 +637,7 @@
 
 ### 讨论 18
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：首先我知道这只是个带logo的深色衣服晾在外面  
-     
-   其次你们根本不知道半夜看恐怖视频的时候这衣服被风吹得缓缓转过来，余光幻视成一个巨大的黑色人脸从门角探出窥视自己这种事情有多恐怖  
-     
-   我要回家\( ;ﾟдﾟ\)我不睡了\( ;´д\`\)
-
-2. **发言者 2**：是啊一看到就想起曼联现在倒数第一，确实很恐怖
+匿名摘要（非逐字节选）：有人夜里被门边慢慢挪动的影子吓到，后来才看清是日常物件。有人接话说，那东西真正让人害怕的地方在别处。
 
 ### 讨论 19
 
@@ -853,33 +845,7 @@
 
 ### 讨论 28
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Translations running off the page  
-     
-   Just saw this happening on this thread, with this post as a good example: Automatischer Abgleich der Öffnungszeiten der Standorte der Universitätsbibliothek Bamberg - \#22 by Universitätsbibliothek\_Bamberg  
-     
-   Original German text shows as:  
-     
-   \[图片省略\]Library German1062×387 40.8 KB  
-     
-   but when I use the translator it then changes to:  
-     
-   \[图片省略\]image1361×482 38.7 KB  
-     
-   which runs across over off the side of the page, making it much harder to read.  
-     
-   I assume this is a quirk of the translator, but would be nice if it could be fixed\!  
-     
-   Thanks
-
-2. **发言者 2**（回复第 1 条）：That just looks like a Discourse bug - long “code” lines are truncated with a scroll bar, but translated ones don’t get that.  Perhaps mention at \[链接隐去\]
-
-3. **发言者 1**（回复第 2 条）：\[图片省略\] 发言者 2:  
-     
-   Perhaps mention at \[链接隐去\]  
-     
-   Was that aimed at me, Andy, or one of the mods, who will actually know what they’re talking about\! :laughing:
+匿名摘要（非逐字节选）：有读者发现，切换文字显示方式后，一行内容跑出了可视范围。有人建议报告显示问题，发帖者拿自己讲不清原因开了个玩笑。
 
 ### 讨论 29
 
@@ -1061,46 +1027,7 @@
 
 ### 讨论 37
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：JLPT July 2027  
-     
-   \[图片省略\]images369×160 1.96 KB  
-     
-   Let’s continue the tradition and start this new thread already\! Now that the December 2026 test is behind us, share your goals or study plan for the July 2027 test in this topic - or connect with other learners with questions about the JLPT in general.  
-     
-   N5  
-     
-   N4  
-     
-   N3  
-     
-   N2  
-     
-   N1  
-     
-   0  
-   voters
-
-2. **发言者 2**（回复第 1 条）：I thought I was going crazy having this thread open on the side while doing chores and seeing pictures appearing and being updated lol
-
-3. **发言者 1**（回复第 2 条）：I’m still getting used to the new forum and all the new features, lol.
-
-4. **发言者 3**（回复第 1 条）：Another post that was not created by あるウサギさん、大歓迎\! As a tradition, I will start the count down: ONLY 206 days left\!
-
-5. **发言者 4**（回复第 1 条）：My progress is kind of all  over the place but if I’d to say I’m somewhere between N4-N3 as of now. Gave N5 in December and maybe got 1-2 wrong overall. It might be a bit too early for N3 so planning to give N4.
-
-6. **发言者 5**（回复第 1 条）：\[某参与者\] 先輩 is loosing their touch :pensive\_face:
-
-7. **发言者 5**（回复第 1 条）：Not sure what I’ll do yet, based on N3 results I might try for N2. But Paris in the summer scares me and there is a very real possibility that I’ll be in Japan next July so we’ll see. Definitely registering for next December N2 though.
-
-8. **发言者 1**（回复第 1 条）：I am planning to take the N2 in July, but not with the goal of reaching a passing mark since I have only just finished N3. I still want to do the test in July, and use it as a real-life practice to prepare for the N2 in December 2027 with the goal of passing it then.
-
-9. **发言者 6**（回复第 1 条）：We’re basically at the same spot.  N2 in December is what I’m aiming for.  The 2027 July exam will depend on how I do in this December’s N3 exam - either I retake the N3, or take a potshot at N2 if I feel up to snuff.
-
-10. **发言者 7**（回复第 1 条）：I’m still not sure about whether I’ll sit the July exam. I passed N4 in July this year but I’ll have to see how the next few months go with consistency before I fully commit. It is an excuse to go out for a trip though so maybe that will sway things
-
-11. **发言者 8**（回复第 1 条）：I don’t think I’ll be retaking the test this year. I wasn’t happy with the result last year, but it was technically a pass, and I haven’t improved since.
+匿名摘要（非逐字节选）：有人照惯例开帖聊下一轮的计划。有人离开一会儿回来，发现配图已经换过。另有人把这次当练习，也有人还在犹豫要不要参加。
 
 ### 讨论 38
 
