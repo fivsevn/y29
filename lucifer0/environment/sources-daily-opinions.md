@@ -50,807 +50,554 @@
 
 <!-- samples:start -->
 
-采集时间：2026-12-16 03:09:01（北京时间）
+采集时间：2026-12-16 19:30:16（北京时间）
 
 ### 讨论 1
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：Toolbox - BA25-08 10 Cubes  
+1. **发言者 1**：dark table vi.po  
      
-   \[图片省略\]08 Toolbox-10 Cubes2000×1500 518 KB  
+   Hello darktable team,  
      
-   In case it isn’t clear how the 10 cubes were used:  
+   Thank you for your incredible work on developing and maintaining darktable. It is a powerful, open-source RAW workflow application that is gaining growing interest among photographers in Vietnam.  
      
-   \[图片省略\]image1498×1050 47.7 KB
+   I would like to propose adding Vietnamese \(vi\) language support to the user interface. Because darktable contains many specialized photography and color-grading terms, having an official Vietnamese translation would make the software much more accessible to Vietnamese users and help expand the local community.  
+     
+   Could you please let me know how we can initiate the Vietnamese translation process \(e.g., setting up the .po template or translation workflow\)? I would also be happy to help with testing or contributing to the translation if needed.  
+     
+   Thank you for considering this request\!
 
-2. **发言者 2**（回复第 1 条）：Clean and precise 10 cubes modeling, nice work\!
+2. **发言者 2**（回复第 1 条）：Oh, my bad :rofl:  
+     
+   Well, the docs need a translation to go along with it :smiley:
 
 ### 讨论 2
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：想问一下有无肥哥用过esjzone这个网站\( ﾟ∀。\)  
+1. **发言者 1**：\[心情\] 女孩整體比台男更有愛國意識  
      
-   小肥现在虽然登的进去但是加载速度比之前两个月前慢了好多，而且加载也经常出错，试过爬墙但也没快多少
+   我觀察這次的選舉  
+   洋流大多數都是女性，年輕到中年的居多  
+   年輕的男生卻只有一半，中年才偏多  
+     
+   484證明了現代女生天生比男生更懂得獨立思考
+
+2. **发言者 2**（回复第 1 条）：484在臭女生的智商普遍……
 
 ### 讨论 3
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：how to shape shoulders and back neck  
+1. **发言者 1**：I need help with x and y axis again  
      
-   this is the instruction :Shape shoulders and back neck Next row \(RS\): Cast off 9 \[10: 11: 13\] sts, patt until there are 13 \[14: 15: 17\] sts on right needle and turn, leaving rem sts on a holder. Work each side of neck separately. Cast off 3 sts at beg of next row. Cast off rem 10 \[11: 12: 14\] sts.  
+   Godot Version  
+   godot 3.6  
      
-   With RS facing, rejoin yarn to rem sts, cast off centre 35 \[35: 37: 37\] sts, patt to end. Complete to match first side, reversing shapings. Therefore need to cast off the 35 stitches before completing the first side,    but don’t know how to reverse shapings for the 2nd side of the neck and shoulder.  :frowning:
-
-2. **发言者 1**（引用未收录发言）：thank you for your help.  I am following the pattern Textured Cardigan \| Women's Knitting Pattern \| Rowan
-
-3. **发言者 1**（引用未收录发言）：thank you so much for providing me with the instructions and the diagram. :folded\_hands:
-
-4. **发言者 2**（回复第 2 条）：Cute\!
+   Question  
+   I need help with X and Y axis in my 2d Godot game for the godot wild jam.  
+     
+   The food keeps flying out of the window everytime i run it and i need help preventing this from happening  
+     
+   extends KinematicBody2D  
+     
+   var min\_x = 0  
+   var max\_x = 800  
+     
+   var min\_y = 0  
+   var max\_y = 600  
+     
+   var xpos = 0  
+   var ypos = 0  
+     
+   var position2 = Vector2\(xpos, ypos\)  
+     
+   func \_physics\_process\(delta\):  
+   	modify\_tfoodpos\(delta\) \# &lt;= Here  
+     
+   func modify\_tfoodpos\(delta\): \# &lt;= And here  
+   	randomize\(\)  
+   	  
+   	xpos = rand\_range\(min\_x, max\_x\)  
+   	ypos = rand\_range\(min\_y, max\_y\)  
+   	  
+   	position2 = Vector2\(xpos, ypos\)  
+   	  
+   	position.x \+= xpos \* delta  
+   	position.y -= ypos \* delta
 
 ### 讨论 4
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：某社区: Why do nations become hostile toward one another?  
+1. **发言者 1**：NAC332 remote control  
      
-   Why can’t they unite and cooperate to foster human progress?
+   A NAC332 arrived to replace a NAC202 with HiCap. The power amp is  a NAP250 NC. This is a clear step forward. The  ZigBee RF remote  is very convenient in our room where the hifi is hidden from the listener view. This remote has a volume display that was IMHO lacking from the Narcom. I regret however that this display is not well synchronized  with the  NAC332 volume display \(and to the actuel volume\), namely each time I press the plus button on the remote, the NAC332 volume display show this increase, but the remote volume display remains unchanged. It takes several volume step increases to see a couple more led to light up on the remote. I was told this is not a problem of my remote, and that to have a nicer remote control I would have to use the Focal NAIM app that requires a compatible streamer.
 
-2. **发言者 2**（回复第 1 条）：It's not the population, it is the rulers and bankers.Throughout history, it was always about loot, treasure and tributes. In many cases the bankers were like VCs, funding both sides at interest rates where they made out like bandits regardless of which side eventually won. These days you also have the MIC that profits from wars. The gravy train just rolls on.
-
-3. **发言者 1**（回复第 2 条）：So, this is the result of the interplay between human nature and practical interests.
-
-4. **发言者 3**（回复第 1 条）：Socialism.Murdered 100 million last century, we fought two world wars to put it down.
-
-5. **发言者 1**（回复第 1 条）：The "prisoner's dilemma" in game theory: everyone knows that cooperation yields a better outcome, but for fear of being betrayed by the other party, they ultimately choose not to cooperate.
-
-6. **发言者 4**（回复第 4 条）：The so-called "National Socialists" were not socialist. \[链接隐去\]
-
-7. **发言者 5**（回复第 1 条）：Over the years I realized that the best and most fundamental, accurate and low level \(as in "low level programming language"\) answer is — sinfulness of human nature. There is a potential for a very ugly and unwarranted shit in every one of us, no exceptions. And it manifests itself unless one puts some intentional effort to foster the good parts.
-
-8. **发言者 6**（回复第 1 条）：Because people feel different about anything when something happens. Some people unite, some people change. Have a good day. I respond rarely, if I want, if I can and if I read.
-
-9. **发言者 1**（引用未收录发言）：This is a very interesting angle.
-
-10. **发言者 7**（回复第 4 条）：You appear rather confused. What part of the Keisers' war \(or Hitlers war for that matter\) involved 'putting down' socialism?If anything, the Keisers' war promoted a rise in left wing politics throughout Europe as people questioned the ruling classes that lead them into war; the Russian revolution being the most extreme example.
-
-11. **发言者 8**（回复第 5 条）：I don't think "fear of being betrayed by the other party" is the primary driver. As long as the other players in the prisoner's dilemma can't consistently punish you \(because you're generally stronger\), you can maximize your wealth by periodically defecting.
+2. **发言者 2**（回复第 1 条）：发言者 1 I’ve just tried it with mine and it’s the same which I’ve noticed before. It’s seems to jump 3 dots at once on the remote after 3 or 4 volume adjustments on the 332.
 
 ### 讨论 5
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：SPECIAL 20G KVM PROMO V5 - CN2 GIA ECOMMERCE  
-   之前是用这两个机房  
-   US: Los Angeles, California \(DC6 CT CN2GIA-E, CMIN2, CUP\) \[USCA\_6\]  
-   US: Los Angeles, California \(DC9 AMD\+NVMe, CT CN2GIA-E, CMIN2, CUP\) \[USCA\_9\]  
-   用了很多年，之前只要开会前后就无法用，从各种最早的 ss，到 trojan，vless 各种。  
-   纯自用也没分享的。  
-   之前那个 IP 用了 5 年以上，切了个日本新机房。  
-   Japan: Tokyo \(AMD\+NVMe, China Direct\) \[JPTY\_1\] \(current\)  
-   说下问题吧  
-   重新用 3X-UI 建了个，vless\+Reality   
-   一个 443，一个 8443，8443 几乎没用过几天端口就被 ban 了  
-   443 现在是可以 ping 的通，但是连不上  
-   把 443 改成任意端口就可以用。  
-   也就证明 IP 没问题  
-   TCPing 测速 443 的话全绿  
-   都说 443 反而更安全。  
-   或者各位大佬有推荐可以搭建一个长期稳定的吗？  
-   真的只查资料，连 某社区 都没看过  
-   但是经常不稳定的想用的时候就连不上很闹心。  
-   现在切换了个 65741 的端口大概用了一个多月还没问题。
-
-2. **发言者 2**：可以用这个工具检测下是否被墙了：\[链接隐去\]  
+1. **发言者 1**：\( ﾟ∀。\)说实话不知道会不会碎饼  
      
-   支持 IP 或 IP\+端口。
+   之前充的pixivcoban点数快过期了我打算抓紧订几个fanbox  
+     
+   \( ﾟ∀。\)有没有肥哥有想看的画师fanbox  
+     
+   虽然不保证但我可能会挑两三个打包发eh
+
+2. **发言者 2**：不 不会碎冰冰吧（）
+
+3. **发言者 3**：肥肥们快跑，红名来钓鱼执法了\( \`д´\)  
+     
+   \[h\]你这样只会害肥哥们的饼干跟你的饼干一起被碎掉\[/h\]
+
+4. **发言者 4**：你知道的，我最喜欢MildT了，肥哥帮我支持一下\(つд⊂\)
+
+5. **发言者 1**：单纯发画师名字应该没事吧\( ﾟ∀。\)红名别杀我
+
+6. **发言者 5**：カオミンplz\(ﾟ3ﾟ\)
+
+7. **发言者 6**：这不是求车吗？  
+     
+   fest
+
+8. **发言者 6**（回复第 7 条）：\[引用第 7 条\]  
+     
+   顺便来个感想
 
 ### 讨论 6
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：Should a beginner use tilemaps or sprites for level design?  
+1. **发言者 1**：ToneField, un instrument virtuel génératif pour Mac et Windows  
      
-   Question  
-   so i was thinking of making a auto runner with endless levels, and id figured id ask a question: what should i be using for level design, tile maps or sprites? i was trying the latter a bit, but it seems a bit annoying to use. and tile maps look easier to use. but, i’ve heard that i should be using sprites and not tile maps. which one would y’all recommend?
-
-2. **发言者 1**（引用未收录发言）：i think i did this already \(after realizing i was learning godot wrong\). i’m just trying to figure out what to work on next. and i thought an auto runner would be easy enough to do.
-
-3. **发言者 2**（回复第 2 条）：Thing is, you ask such a broad question any answer becomes valid. My suggestion: try them both, compare what works for you\!
-
-4. **发言者 3**（回复第 1 条）：You can use hand-crafted tilemaps instead of filling them with code.  The key is to have multiple tilemaps, or multiple copies of the same tilemap.  Place one tilemap, and when the player gets near the end of the map, place another one next to it to create the illusion that you have one infinitely long tilemap.
+   Article publié sur :			ToneField, un instrument virtuel génératif pour Mac et Windows - 某社区.fr  
+     
+   Misant sur une approche minimaliste et une prise en main à la portée des novices de la compo musicale, ToneField est un instrument virtuel génératif pour Mac et Windows. Un chouette outil pour faire des « blips » et des « bloups » sans écrire la moindre note et sans avoir besoin de connaître le solfège. Fan de TonePad Pro…
 
 ### 讨论 7
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：Two Japanese output drills to try after your 某社区 reviews  
+1. **发言者 1**：Re: \[閒聊\] 分享婚姻中的鬼故事  
      
-   Hey everyone\! I help build 发言者 1, and we’ve added two ways to practice using the Japanese you’ve been studying. I’d love to hear how they fit into your routine.  
+   \[引用未收录发言\]  
+   : 先祝您手續順利  
+   : 可以順利和平的分開  
+   : —  
+   : 看完文章其實有一種奇怪違和的感覺  
+   : 為什麼先生會不想離？  
+   : 按照版主給的資訊  
+   : \*他根本不愛也不關心你這邊確定（無性\+生病事件還有日常相處）  
+   : \*看起來也沒有很疼小孩（湯姆熊事件直接丟包）  
+   : 對他來說，有什麼理由堅持著不離？按照文章資訊換作任何人都會開開心心的簽字恢復  
+   單  
+   : 身吧。  
+   : 反正本來就不愛，不是剛好擺脫嗎...  
+   : 是否是經濟或是什麼其他財產、人生規劃或是其他的考量嗎？還是可以補充更多先生的  
+   資  
+   : 訊（他的付出、優點和他不願意離的原因），相信他不是一無是處吧？不然怎麼可以撐  
+   快  
+   : 15年的...  
      
-   Kaiwa - What would you say if the udon shop was full?  
+   我是原po，  
+   我其實也想知道他不肯離的原因，  
+   除了懷二胎那次提過離婚，  
+   我從112年開始就提過三次離婚，  
+   他都不肯，說他會盡力改，  
+   而我選擇給他機會…  
      
-   You walk into an udon shop with a friend. The server says there are no tables. Do you ask how long the wait is, or see if you can order takeaway?  
+   直到今年我清醒了，不想再忍了，  
+   我今年跟他談，他還是不願意，  
+   我說：那我只能走法律程序了…  
      
-   Say or type your reply in Japanese and the scene continues based on what you say. If you get stuck, you can ask for a hint. Try “A Table for Two”  
+   或許這次我有別於以前，  
+   真的強硬起來，他有點慌了，  
+   他說：他還是愛我的，  
+   但他的種種表現看來，  
+   他說愛我，我真的是滿頭問號???  
      
-   某社区 practice - Say a line from a video you already enjoy  
+   我提供給律師的證據及對話記錄，  
+   其實都是我原po文寫的內容，  
+   大部分都是不利於他的，  
+   而他堅持不肯協議，非要走法院，  
+   也是我百思不得其解的地方，  
+   可能是想做最後的掙扎？？  
      
-   Paste a Japanese 某社区 link and 发言者 1 turns selected lines into prompts. You get the meaning in English, try saying or typing it in Japanese, and get AI feedback.  
-     
-   For a quick example, try the 0:14 prompt in Japanese with Shun’s Tokyo vlog. Answer before revealing the Japanese. Then see if you can use the same pattern to talk about somewhere you’ve been. Try the Tokyo video or Bring your own video  
-     
-   You can try one Kaiwa skit and the video exercise for free without an account. Would love your feedback when you give either one a try.
+   至於先生的優點，  
+   我想到的只有每月固定給家用，  
+   摩托車有狀況時，會幫忙處理吧！
 
-2. **发言者 2**（回复第 1 条）：Nice\! I tried “A Table for Two”. I told it I was just 1 person ordering and it just went along with it and I got the udon, but I wondered if I was meant to get it for 2 people :thinking:
+2. **发言者 2**（回复第 1 条）：趙駙馬也說他沒有要離婚阿
 
-3. **发言者 3**（回复第 1 条）：I also got the table for two, but then only ordered for myself lewl.  
-     
-   One think that was off putting is it wouldnt let me type Kanji. Which would have been nice
+3. **发言者 2**（回复第 1 条）：但他有把愛放在妻子和孩子上嗎?
 
-4. **发言者 4**（回复第 2 条）：The game got confused because you didn’t order the 大盛り人参
+4. **发言者 2**（回复第 1 条）：男人講什麼不重要,看他行為舉止才準確
+
+5. **发言者 3**（回复第 1 条）：不離婚可以理解呀，離婚對他有什麼好處？如果老婆帶
+
+6. **发言者 3**（回复第 1 条）：走小孩，他要付撫養費，老婆不帶走小孩，他必須自己
+
+7. **发言者 3**（回复第 1 条）：帶。不離婚，小孩有老婆處理，家務也可能是老婆處理
+
+8. **发言者 3**（回复第 1 条）：比較多，那他幹嘛要離？
+
+9. **发言者 1**（回复第 1 条）：同意发言者 3說的，離婚的成本太高了，可能是他
+
+10. **发言者 1**（回复第 1 条）：堅持不想離的原因
+
+11. **发言者 4**（回复第 1 条）：被這種人拖這麼久 辛苦妳了
 
 ### 讨论 8
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：Any interest in a Gilmore Girls swap?  
+1. **发言者 1**：L608 als Trunk / Dorsten / Marl  
      
-   Hi Friends\!  
+   VIeleicht hat da jemand mehr Meinung.  
      
-   I am getting to the end of a binge watch of Gilmore Girls and thought I would gauge interest to see if anyone would want to join in on a themed swap? This show is constantly playing for me- as soon as it ends, episode one is restarted.  
+   Ich halte das für falsch. Und auch die Nutzung von trunk\_link und primary\_link:  
      
-   I would love to receive some Stars Hollow goodies and I would be willing to organize. I would think we would want to start this after the holidays, just to let the craziness die down a bit and maybe have it as a swap with multiple items?  
+   \[链接隐去\]  
      
-   Let me know\!
+   Flo
 
-2. **发言者 2**（回复第 1 条）：\[某参与者\] - tagging you for this one\!
-
-3. **发言者 3**（回复第 1 条）：Love Gilmore Girls. And yes\!
+2. **发言者 1**（引用未收录发言）：Ich hab nur grob die changesets durchgesehen - die von gestern auf heute sind alle eher zweifelhaft. Alles mögliche auf Trunk umgetagged.
 
 ### 讨论 9
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：Better Software Conference 2026
-
-2. **发言者 1**（回复第 1 条）：This is the second instalment of the conference. Talk videos from this year are being published on \[their 某社区 channel\]\(\[链接隐去\]
-
-3. **发言者 2**（回复第 1 条）：Excited for the talks\! Last year’s were great.  
-     
-   Not sure if there’s anyone working on the conf here, but the website is kind of broken on mobile \(iOS\)
+1. **发言者 1**：Fast Software Rendered 3D Graphics in an Interpreted Language
 
 ### 讨论 10
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：Wedding present  
+1. **发言者 1**：OPTA watchdog reset expansion modules  
      
-   Odd request, but looking for ideas. Our daughter is getting married next year. She has done us a massive favour and of there own choice opted for a small intimate “do”. We are going to cover this, but as they are way under the expected outlay I thought that some hifi might be a nice bonus gift. So here is the brief:  
+   Hi all,  
      
-   Budget £1000 - 1500  
+   Has anyone figured out how to reset the expansion output \(AFX00007,AFX00007 etc.\) state to OFF during a watchdog reset? Without cutting the \+24V to the expansion etc.  
      
-   They both prefer " warmer" to “bright” He has some brand loyalty to Ruark. Medium sized room. They have a NAS with lots of films stored and soon to be lots of their CDs. Happy to go preloved.  
+   It's hard for me to believe this case was not taken in to account when designing the device.  
      
-   Minimum requirement, amp and passive speakers. Streaming a bonus, CD player not too bothered.  
+   Apparently Claude finds the function in the Blueprint library:  
      
-   The obvious route is a Ruark r610 and sabre r speakers, does the collective have any more imaginative ideas?
+   Analog expansion: setTimeoutForDefaultValues\(ms\) plus setDefaultPinVoltage\(\) / setDefaultDac\(\) / setDefaultPwm\(\). This is documented in the release notes.  
+     
+   Digital expansion: DigitalExpansion::setDefault\(controller, device, bitmask, timeout\). The function exists in the library, but what the expansion does when the timeout runs out isn't documented.  
+     
+   In both cases it's off by default.  
+     
+   Thanks a lot\!  
+     
+   Best,  
+     
+   Jeppe
 
-2. **发言者 2**（回复第 1 条）：Muso?
-
-3. **发言者 3**（回复第 2 条）：\+1 for a MuSo and give the rest of the money towards the honeymoon
-
-4. **发言者 4**（回复第 1 条）：Have they clearly said that they’d like some hifi equipment? If not there is a big risk of giving them something that clutters up the place. If it were me I’d give them a cheque for £1,500 to do with as they please.
-
-5. **发言者 5**（引用未收录发言）：\[图片省略\] 某参与者:  
+2. **发言者 1**（引用未收录发言）：Hi 某参与者.  
      
-   Think creating lasting memories  
-     
-   That’s the beauty of buying Vinyls or Cds.  
-     
-   In 40 years time when they play or hear a record they will remember when they bought that record together, or if it was present.  
-     
-   That won’t happen with streaming.
-
-6. **发言者 5**（回复第 1 条）：Denon do some very nice sounding and very nice looking gear.  
-     
-   Peter Tyson do some great value bundles.  
-     
-   This one is £1500  
-     
-   \[图片省略\]10000048441080×1906 218 KB  
-     
-   Photo NTS. :grin:
-
-7. **发言者 1**（引用未收录发言）：We’ve done the jewellery thing with her having a ring made using stones from a couple of unworn family pieces. She is probably harder to buy jewellery for than hifi.
-
-8. **发言者 1**（回复第 1 条）：We have discussed hifi, it is something they were thinking of, so not a total stab in the dark.
-
-9. **发言者 6**（回复第 1 条）：Spend it all on an ex-dem Atom \(with full warranty\) and let them purchase their own speakers to suit their room/style/listening preference, etc.  It’ll be the gift that just keeps on giving pleasure for a decade or more.
+   Thank you very much. This was the exact worst case scenario I wanted to avoid. I will try to implement it in my PLC program and update here if I find anything of interest to the community.
 
 ### 讨论 11
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：Seafile-thumbnail fails after upgrade to v13.0.32-ynh1  
+1. **发言者 1**：To Track Study or Not  
      
-   What app is this about, and its version: Seafile 13.0.32~ynh1  
+   Hello\! I’m a bit lost on if I want to continue tracking study or not. I’ve been doing this for a little over a year now, including things like Anki, 某社区, and other various things.  
      
-   What YunoHost version are you running: 12.1.43  
+   I’ve seen some definite benefits, like keeping me consistent. It pains me to see a blank space so I’ll do as much as I’m up for on off days. I also like to see what areas I’m lacking time in \(for me, listening and speaking…\), and seeing the days I read/watch something, keeping track of media \(something I did ish with native content anyways\).  
      
-   What type of hardware are you using: Raspberry Pi 3, 4\+  
+   However, for the past couple of months it’s felt more like a chore. I feel like I can’t just enjoy something in Japanese without sitting down and timing it, treating it more like study. Thinking about accurate timing, or what should count towards timed during more passive things, kind of takes a bit of fun out of it.  
      
-   Describe your issue  
-   After the latest upgrade to Seafile v13.0.32~ynh1 the diagnosis shows this error:  
+   What are y’all’s thoughts on tracking long term?  
      
-   \[ERROR\] Service seafile-thumbnail is failed :slightly\_frowning\_face:  
-     
-   You can try to restart the service, and if it doesn’t work, have a look at the service logs in the webadmin \(from the command line, you can do this with ‘yunohost service restart seafile-thumbnail’ and ‘yunohost service log seafile-thumbnail’\).  
-     
-   When I restart the service, it goes down after a couple of minutes.  
-     
-   Share relevant logs or error messages  
-     
-       
-     
-         \[链接隐去\]  
-       
-     
-       
-         
-     
-   hastebin
-
-2. **发言者 2**（回复第 1 条）：Hello,  
-     
-   Thank you for your report. I can’t reproduce the issue on my instance \(that is on x86-64\).  
-     
-   Unfortunately I don’t have the full log of the error, could you provide it, because it seem that we have only the end of the stacktrace.  
-     
-   Thanks
-
-3. **发言者 1**（回复第 1 条）：I tried a force upgrade to the same version, and still fails, same log.
-
-4. **发言者 3**（回复第 1 条）：Logs says that playwright install  needs to be run inside the app env. This can be handled by the upgrade script.
-
-5. **发言者 2**（回复第 1 条）：Hello,  
-     
-   发言者 1 could you give me the result of this command:  
-     
-   ls /var/www/seafile/thumbnail-server\_image/opt/  
-     
-   ?
-
-6. **发言者 1**（回复第 5 条）：$ sudo ls /var/www/seafile/thumbnail-server\_image/opt/  
-   ms-playwright  seafile
-
-7. **发言者 2**（回复第 1 条）：Thanks,  
-     
-   Maybe can you try the fix done by Fix playwright issue by 发言者 2-T · Pull Request \#214 · YunoHost-Apps/seafile\_ynh · GitHub.  
-     
-   You can upgrade the apps with:  
-     
-   sudo yunohost app upgrade seafile -u \[链接隐去\]
-
-8. **发言者 1**（回复第 7 条）：Apparently there’re some issues but at least the service has not stopped, here’s the latest log:  
-     
-   \[链接隐去\]
-
-9. **发言者 2**（回复第 1 条）：Hello,  
-     
-   Thanks for the feedback. Following your log, if I see the log newer than Dec 13 16:51:45  it seem all good. The previous one seem to be before the fix.
-
-10. **发言者 1**（回复第 9 条）：Ups sorry, you’re right, it seems ok. I got confused with yesterday’s logs :sweat\_smile:  
-     
-   Thank you\!
+   Edit: I’ve decided to drop tracking for now and see how it goes. 某社区 and Anki already have their own tracking functions so those should suffice. Thank you for the responses\!
 
 ### 讨论 12
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：Driving the Relay  
+1. **发言者 1**：Onlyoffice-converter and onlyoffice-docservice will not run  
      
-   I want to drive the below relay Relay  
+   What app is this about, and its version: onlyoffice, latest  
      
-   \[图片省略\]  
+   What YunoHost version are you running: latest  
      
-   What does the Resistance \(Initial\) indicate? The power is 2W, resistance = 72Ohm, V = 12V, hence I = 2W/12V = 166mA.  
+   What type of hardware are you using: VPS bought online  
      
-   Should I plan for the collector current of 166mA when driving with Arduino io pin, am i correct?
+   Describe your issue  
+   onlyoffice-converter and onlyoffice-docservice du not run.  
+     
+   When I tru to start them they still will not run.  
+     
+   I have tried to force update onlyoffice, but it did not succeed. Underway I get a message the a json file does not exist.  
+     
+   Share relevant logs or error messages  
+   Log for onlyoffice: hastebin  
+     
+   Log for onlyoffice-converter: hastebin  
+     
+   Log for onlyoffice-docservice: hastebin
 
-2. **发言者 2**（回复第 1 条）：Just select a suitable transistor to drive the relay.  
+2. **发言者 2**（回复第 1 条）：hi 发言者 1,  
      
-   For small relays, something like 2N3904 is good.  
+   seems you have an problem in  
      
-   The small base current with a resistor in series with the Arduino pin keeps everything safe.  
+   /var/www/onlyoffice/config/local.json  
      
-   And don't forget the diode across the coil.
+   line 66 \(devilish :slight\_smile: \)  is T but has to be t i think.  
+     
+   good luck
 
-3. **发言者 3**（回复第 1 条）：Yes.  
+3. **发言者 1**（回复第 2 条）：Hi. Thanks for your response.  
      
-   12V/0.166A=72ohm  
+   As far as I can see, line 66 says:   66         “enable”: true,  
      
-   Initial resistance is for contacts, not coil.
+   so no “T” it seems ?
 
-4. **发言者 4**（回复第 2 条）：\[图片省略\] 发言者 2:  
-     
-   For small relays, something like 2N3904 is good.  
-     
-   Generally yes but in this case 166mA is getting close to the \(200mA\) limit for a 2N3904.  
-     
-   Another vintage part with a bit more headroom would be a 2N2222A
+4. **发言者 1**（回复第 3 条）：However, after I closed said json file again and ran systemctl restart onlyoffice it worked\!??
 
-5. **发言者 3**（回复第 1 条）：Or BC337.  
-     
-   And pick base resistor low enough, 470-1k for example.
+5. **发言者 2**（回复第 4 条）：there is a default.json file too. may that overwrites the the local one.
 
-6. **发言者 5**（回复第 1 条）：\[图片省略\] 发言者 1:  
+6. **发言者 1**（回复第 5 条）：That might be, but I wouldn’t know.  
      
-   Should I plan for the collector current of 166mA when driving with Arduino io pin, am i correct?  
-     
-   Since the absolute maximum current an Arduino pin can provide is 40 mA, plan to go the route posted above and use a driver transistor.  
-     
-   \[图片省略\]Arduino TypicalOutputs1867×1380 449 KB
-
-7. **发言者 6**（回复第 1 条）：I'm confused by this graph. What do the curves for 0A and 30A mean?  
-     
-   \[图片省略\]image537×544 44 KB
-
-8. **发言者 3**（回复第 7 条）：Load \(contact\) current, adding heat to the relay.  
-     
-   For example at 20'C ambient and 30A load coil voltage should be below 1.6x nominal.
-
-9. **发言者 6**（回复第 8 条）：So at 30A  and 20  degrees, you multiply the nominal voltage by 1.6?
-
-10. **发言者 7**（回复第 6 条）：good work.  
-     
-   A thought on this: Have you also incorporated filters?  
-     
-   Motors generate transient interference signals that could "tickle" \(i.e., disrupt or affect\) the microcontroller. In this case, RC filters—so-called "snubber" circuits—would be appropriate.
-
-11. **发言者 3**（回复第 9 条）：No, but you stay within 0.8 -1.6 x nominal.  
-     
-   At 100'C ambient you don't have margin.
+   Anyway, it works now, and it seems to somehow be related to the fact that I opened said json file which your advice led me to, so thanks for helping me out :slight\_smile:
 
 ### 讨论 13
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：BA25 - Dancer  
+1. **发言者 1**：手里有台闲置的 Mac mini，但是配置稍微低一点  
+   M 芯片\+8GB\+256  
+   准备租给有需要做开发的朋友  
      
-   \[图片省略\]4096×4096 570 KB  
+   一般不是干特别重的开发工作的话  
+   8GB 内存的 Mac mini 基本够用，有愿意稳定用来做开发的吗？  
      
-   Robot doing Robot dance
-
-2. **发言者 2**（回复第 1 条）：heh, good one
+   8GB 如果不够的话，考虑整台 16GB 的 Mac mini
 
 ### 讨论 14
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：Help with Flax Sweater  
+1. **发言者 1**：Money  
      
-   I am working on the Flax Worsted pattern by Tin Can Knits.  I am up to the short rows section and I am confused.  Here is how it reads:  
-     
-   Marker set-up:\[knit to marker, SM\] 3 times, k 46 , place CB marker, stop  
-     
-   While working the short row section, slip all raglan markers as you come to them.  
-     
-   Short row 1 \(RS\):k 66 , turn work  
-     
-   Short row 2 \(WS\):double the stitch, purl to CB, SM, p 66 , turn work  
-     
-   I am confused by the word “stop”.  I don’t understand what happens after I knit 46 stitches, place the CB marker and stop.  Where do I pick up to knit the next 66 stitches?
+   made with krita
 
-2. **发言者 1**（引用未收录发言）：Thanks\! I thought that was what it meant but I wasn’t sure. It was also confusing to me that the CB marker was 46 stitches in but then you do 66 stitches.
-
-3. **发言者 2**（回复第 2 条）：Have fun knitting this sweater. I’ve made a couple in different sizes and loved the results.
-
-4. **发言者 3**（回复第 2 条）：Yes, that’s a bit confusing, but then after you turn, you’ll work to 66 stitches past the CB marker, so your short row turns will be balanced.  They often go past the raglan markers and into the sleeve sections, and sometimes a bit into the fronts.  This is all to raise the back neck so the shoulders will fit properly.
-
-5. **发言者 1**（回复第 4 条）：Thank you.  That answers the other question I had\!
-
-6. **发言者 4**（回复第 1 条）：There several excellent tutorials on 某社区 for the flax sweater.  iKnits and Simply in Stitches have good videos on it.
+2. **发言者 2**（回复第 1 条）：how many euros worth would the banknote be without the bird?  
+     
+   again, one beautifully executed work piece.  
+     
+   happy :blender\_logo\_64\_png:ing \[plus bird illustrations for the win\]\!
 
 ### 讨论 15
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：Ethernet or WiFi  
-     
-   Is it worth the trouble drilling a hole through my floor and pulling an ethernet cable into my basement studio or is WIFI not really a bottleneck?  Primarily music production and general internet
+1. **发言者 1**：某社区: Free client-side browser tools for transcribing music
 
 ### 讨论 16
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：想看看自己的头像听到鼓点会怎么蹦？我做了个网页版的 \[Head Bop\]\(\[链接隐去\] 6 秒的带音乐短视频，也可以导出无声 GIF。  
+1. **发言者 1**：An alternative to GCam for those who shoot in DNG: Unspektrawesome  
      
-   不用注册，点首页的 Try a character 就能拿内置角色试。可以先把 Shake 调到 0，看它一本正经地点头，再把 Nod depth 拉大，看看同一段音乐能有多上头。  
+   \[链接隐去\]  
+       
      
-   免费导出是 720p，会带水印。用自己的照片时，网页会把缩小后的图片发到服务器抠图。  
+       
+         
+     \[图片省略\]  
      
-   想听听大家的意见，默认的点头节奏踩得准吗？如果觉得抢拍或慢了半拍，欢迎告诉我用的是哪个角色。
+     GitHub - JohnTheFarm3r/Unspektrawesome: A RAW camera for Android that develops every frame...  
+     
+       A RAW camera for Android that develops every frame like film, live in the viewfinder.  
+     
+       
+     
+       
+         
+         
+       
+     
+       
+     
+   It allows you to capture a very clean and flexible multi-shot DNG \(up to 30 frames\).  
+     
+   Supports 12-bit DCG
 
 ### 讨论 17
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：The AdMob plugin does not appear.  
+1. **发言者 1**：Subwoofers with ATC’s  
      
-   Godot Version  
-   4.6  
+   I have ATC 40A. I want more bass, my experiences with Subs is that they also add a bloom to the sound. Anyway I’ve been considering a few and I think the ATC C1 MK2 would be the best match. I’ve had several REL’s but my feeling is that the ATC will tonally match better. Since I’m in the US no home demo is available. Any thoughts are appreciated.
+
+2. **发言者 2**（回复第 1 条）：I use Rel t5xs with my 20asl no bloom great match, for me anyway. Rel reckoned the S550 either single or pair for your speakers.
+
+3. **发言者 3**（回复第 1 条）：I’ve never heard ATC subs but have had excellent results with a pair of rel s510 subs with 40a’s and 20a’s  
      
-   Question  
-   I installed the Admob Cengiz pz plugin, but it doesn’t appear, so I can’t activate it.
+   If I was starting from scratch I would explore the ATC subs. Ruled them out initially due to cost and my dealer not stocking at the time.  
+     
+   My suspicion is they would both be excellent and from my experience a pair works really well\!  
+     
+   Best of luck with your decision  
+     
+   Gary
+
+4. **发言者 1**（引用未收录发言）：Seriously? The C4 is $7000. Each  A pair ? Not nearly even close to being in my budget. And 103 db of bass is a lot. Specs don’t tell us something will sound, you know that  
+     
+   \[图片省略\]IMG\_43381179×2556 300 KB
+
+5. **发言者 4**（回复第 1 条）：Alpha audio in the Netherlands reviewed the C1 before and considered it not a very good match with the 40’s. Too light and there are better REL alternatives for the money.
+
+6. **发言者 5**（引用未收录发言）：The RELs have Left and Right inputs via the high-level connection \(recommended\). Via low-level indeed they only have mono input\(s\), Low Level or LFE.
+
+7. **发言者 1**（回复第 6 条）：Can’t use the high level due to ATC’s active setup
+
+8. **发言者 6**（回复第 1 条）：I have ATC SCM20PSL speakers and an ATC C1 Sub Mk2 in my system, and I think they make a very good combination. The subwoofer doesn’t add any bloom to the sound; it simply fills in the lower frequencies. I previously owned a REL T/9x, but in my personal opinion, the ATC subwoofer is a much better match for ATC speakers.
+
+9. **发言者 1**（回复第 1 条）：发言者 6  Well well well :joy:  某参与者  seems to think C1 wouldn’t play loud enough. I think I’ll call ATC I think they might know a thing or two.
+
+10. **发言者 6**（回复第 9 条）：发言者 1 These are my personal experiences in my own listening room. For me, a subwoofer should add the lower frequencies, not simply be loud \(whatever that means\)
 
 ### 讨论 18
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：Warum wird alles Mittwoch Abends hochgeladen?  
+1. **发言者 1**：老中医的各位，大家好。  
      
-   Beim Blick auf den Uploadplan wünsche ich mir gerne etwas mehr Aufteilung auf die anderen Tage, im speziellen hier bezogen auf die Talkformate.  
+   小肥我目前很想看邱炯炯导演的痴。  
      
-   Nächsten Mittwoch sollten innerhalb einer Stunde Nerd Quiz, Kino Plus Sonderfolge und der Gametalk hochgeladen werden. Wäre doch schön wenn hier ein paar Formate mehr Spotlight an einem Montag oder Dienstag Abend \(wie früher Gametalk\) bekommen würden. So hat man als Konsument eventuell auch mehr Zeit mehreres anzuschauen. Mittwoch Abend bin ich beispielsweise gut bedient mit dem Angebot aber Montag Abend wär so ein Format doch auch schön.  
+   但是目前没找到相应的资源，唯一已知的光盘购买渠道也已经没货了，各大购物平台均搜寻无果。  
      
-   Liebe Grüße,
+   因此想来求助各位肥哥，不知道各位有没有寻找建议？或者有光盘愿意转卖与我？谢谢各位！
+
+2. **发言者 1**：分享图片
+
+3. **发言者 2**：闲鱼一搜就有啊
+
+4. **发言者 1**（回复第 3 条）：\[引用第 3 条\]  
+     
+   这个一直没回我
+
+5. **发言者 3**：「邱」，复制整段内容，打开最新版「夸克APP」即可获取。  
+     
+   无需下载在线播放视频，畅享原画5倍速，支持电视投屏。  
+     
+   /~aef633RJ3m~:/  
+     
+   链接：\[链接隐去\]  
+     
+   你看一下这个是不是
+
+6. **发言者 1**（回复第 5 条）：\[引用第 5 条\]  
+     
+   我到家就看！这个电影是有导剪版的，时长是350分钟，请问你这个资源的时长是多久的？
+
+7. **发言者 4**（回复第 6 条）：\[引用第 6 条\]  
+     
+   在线预览了一下，2小时\+2小时\+1小时
+
+8. **发言者 1**（回复第 7 条）：\[引用第 7 条\]  
+     
+   好的！谢谢！
+
+9. **发言者 5**（回复第 2 条）：\[引用第 2 条\]  
+     
+   这也太怪了
+
+10. **发言者 6**（回复第 3 条）：\[引用第 3 条\]  
+     
+   po要光盘的\(　ﾟ 3ﾟ\)
+
+11. **发言者 1**（回复第 10 条）：\[引用第 10 条\]  
+     
+   是的，我是最想要光盘，因为特别特别喜欢邱炯炯
 
 ### 讨论 19
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：Star Wars : le jeu de rôle culte s'offre un lifting gratos  
+1. **发言者 1**：\[求助\]先生要買車，岳父母要贊助但他拒絕  
      
-   Article publié sur :			Star Wars : le jeu de rôle culte s’offre un lifting gratos - 某社区.fr  
+   先說一下背景，我先生是醫師，收入算穩定，這是他要買的第一台車，預算大概抓 100～  
+   120 萬。我本身有駕照但平常不太敢開車，所以這台車基本上就是他自己開、我們家一起  
+   用。  
      
-   Initialement publié par West End Games en 1987 \(et traduit en français par Jeux Descartes en 1988\), Star Wars: The Roleplaying Game a non seulement marqué l’histoire du jeu de rôle, mais aussi profondément influencé la franchise dans son ensemble. Il a en effet servi de « bible » officieuse à Lucasfilm au moment où la licence était en sommeil,…
+   一開始我爸媽看他要買車，主動說要出錢當嫁妝贊助，也請我弟幫忙去詢價、給建議。我  
+   爸媽有先講明指定不要紅色\(因為一些信仰因素\)，也不要旅行車；我自己則是比較喜歡某  
+   牌的休旅車。  
+   但整個過程我先生一直很排斥，覺得他自己出錢就好，不用我爸媽出、也不用聽別人的。  
+   他原本喜歡某牌的紅色休旅，因為我爸媽說不要紅色只好作罷；他也比較喜歡某牌的旅行  
+   車，但後來我們還是選了我比較喜歡的那款休旅車。  
+     
+   中間我弟幫我爸媽出主意，包括買什麼款式、配什麼配備、什麼時候買最划算，我弟態度  
+   滿強勢的，覺得這是爸媽交代他做的事，所以大家應該要聽他的。結果我先生就很不爽，  
+   覺得我們完全不尊重他，這台車明明是他要開的，卻好像什麼都沒決定到。  
+     
+   後來我先生跟我弟大吵一架，關係鬧得很僵。我弟覺得自己沒做錯什麼，雖然我爸媽有叫  
+   我弟要跟我先生道歉，但氣氛還是很差。  
+     
+   吵架之後，我弟有一些需求，像是請我先生（醫師）幫忙拿藥、想來我們家借宿，或是請  
+   他去好市多順便幫忙買東西，我先生全部都拒絕了。  
+     
+   老實說，我們跟家人的衝突都是從這次吵架之後才開始的。我站在中間滿難做的，一方面  
+   覺得我爸媽跟弟弟也是好意想幫忙出錢、出主意，覺得我先生怎麼都不能讓步、硬要跟大  
+   家唱反調；但另一方面也知道先生確實是車主跟出錢主力，現在家裡氣氛變這樣，我也不  
+   知道該怎麼拿捏，想問問大家的想法跟建議。  
+     
+   是否同意記者抄文：NO
 
-2. **发言者 2**（回复第 1 条）：Et j’ai encore 3 campagnes en cours sur ce système :grin:
+2. **发言者 2**（回复第 1 条）：請你們家人尊重他本人的想法，就這樣而已
 
-3. **发言者 3**（回复第 1 条）：Ça fait un moment que je me dis que je dois ressortir mes livres.  
-     
-   Sinon a priori l' "IA" aurait aidé au moins pour les illustrations \(mais c'est un truc que j'ai vu rapidement sur un RS sans avoir vu le travail fait\).  
-     
-   Edit : ah ben ils le disent eux-mêmes :  
-     
-   \[图片省略\]image381×488 42.3 KB  
-     
-   Edit 2: mince ça me fait penser que je dois me récupérer les plans du B-Wing \!
+3. **发言者 2**（回复第 1 条）：版上眾多媳婦最討厭的事情之一就是公婆的好意
 
-4. **发言者 1**（回复第 3 条）：\[图片省略\] 发言者 3:  
-     
-   Sinon a priori l' "IA" aurait aidé au moins pour les illustrations \(mais c'est un truc que j'ai vu rapidement sur un RS sans avoir vu le travail fait\).  
-     
-   Tu as vu ça où exactement ? C'est une certitude ou une assomption ? Parce que je pense qu'ils auraient été transparents là-dessus \(et les illustrateurs sont crédités\).
+4. **发言者 2**（回复第 1 条）：比如說夫妻買房，公婆贊助同時發表買房建議
 
-5. **发言者 4**（回复第 1 条）：C'est les vendeurs de D6 qui vont être contents :grin: . Que de bons moments passés avec l'édition Descartes, c'est l'avantage de la viellerie, on a connu tant de chose que des humains plus jeunes ne pourraient pas croire :sweat\_smile:  
-     
-   Merci pour le partage, je vais me replonger là-dedans avec grand plaisir \!
+5. **发言者 3**（回复第 1 条）：人家要買車 關妳爸媽弟弟什麼事啊 又不是買不起 湊
 
-6. **发言者 5**（回复第 5 条）：Ahah, trop bien.  
-     
-   Du coup j'ai ressorti mes vieux livres.  
-     
-   \[图片省略\]IMG\_9754925×689 286 KB  
-     
-   \[图片省略\]IMG\_97571012×348 172 KB  
-     
-   \[图片省略\]IMG\_97581024×768 363 KB  
-     
-   \[图片省略\]IMG\_9759576×768 179 KB  
-     
-   \[图片省略\]IMG\_97561008×333 145 KB  
-     
-   \[图片省略\]IMG\_9755576×768 223 KB
+6. **发言者 3**（回复第 1 条）：什麼熱鬧
 
-7. **发言者 1**（回复第 1 条）：Aaaah "Chasse à l'homme sur Tatooine" et "La bataille du Soleil d'Or", que de souvenirs \! :heart:
+7. **发言者 3**（回复第 1 条）：你爸媽要出錢 買他們自己的 你老公自己出錢想買什麼
 
-8. **发言者 6**（回复第 7 条）：Oui \! :heart\_eyes:
+8. **发言者 3**（回复第 1 条）：車還要被娘家人干涉很好笑啊
 
-9. **发言者 7**（回复第 6 条）：oh putain les souvenirs,j'ai la seconde edition \!
+9. **发言者 4**（回复第 1 条）：先生自己全出，其他人閉嘴，結案。
+
+10. **发言者 4**（回复第 1 条）：自己要開的車還為何要迎合別人的喜好？人生有必要這
+
+11. **发言者 4**（回复第 1 条）：麼痛苦嗎…其他人為何要去控制你先生在用的東西。
 
 ### 讨论 20
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：User script to reveal pitch accent during reviews  
+1. **发言者 1**：Neighbourhood boundaries for the District of North Vancouver  
      
-   I want to check my knowledge of pitch accent during vocab reviews, so I found myself pressing F to bring up the More Info screen during every single review, which got so tedious I decided to automate with Claude.  
+   Hi\! Would anyone be interested in adding neighbourhood outlines across the District of North Vancouver? The District publishes a neighbourhood boundary dataset with separate outlines for each neighbourhood.  
      
-   Here’s the link:  
-     
-   \[链接隐去\]  
-     
-   What it looks like:  
-     
-   \[图片省略\]image1559×784 123 KB  
-     
-   Footnote: I know most advice on the internet says it’s bad to focus on memorizing pitch accent, and it’s true that real spoken Japanese doesn’t follow pitch accents in the dictionary 100% of the time, but I still wanted to make this.
+   Several Vancouver neighbourhoods already have outlines in OSM, and it would be great to see the same level of detail across the District and the North Shore. Has anyone looked at using this dataset already?
 
 ### 讨论 21
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：3D Printing Craftalong\!  
-     
-   Hi\!  
-     
-   You’ve found the 3D Printing Craftalong\! Post what you’re making, ask questions, have fun\!  
-     
-   This is a spot for all our “makes,” whether they’re a crafty project you’re working on or simply some useful shelf brackets. lol. Let’s see them all\!  
-     
-   \[图片省略\]IMG\_62174517×3127 1.66 MB
+1. **发言者 1**：Even old CPUs are fast. Stop assuming cryptography is expensive
 
-2. **发言者 2**（回复第 1 条）：Some of my favorite 3d prints, an exploding anatomical skull \(so many magnets\) and an Asaro head  
-     
-   \[图片省略\]IMG\_17741920×1440 171 KB
+2. **发言者 2**（回复第 1 条）：That's just dismissing a whole range of devices from uicc/smartcard, to IoT, and others. Not everything can handle ML-KEM out-of-the-box. I'm in the telco field and it's a whole conundrum to update sim cards to support PQC \(non-volatile and volatile memory\), and it's going to take a few years.
 
-3. **发言者 1**（回复第 2 条）：I love the poly type look\! Does the exploding skull open up?
-
-4. **发言者 2**（回复第 3 条）：Yep\! Its 22 pieces, IIRC, all magneted together so you can take it apart and study individual pieces.
-
-5. **发言者 1**（回复第 4 条）：Wow\! That’s nuts. I haven’t done anything with magnets yet.
-
-6. **发言者 1**（引用未收录发言）：I love it\! And I’m happy you had your glasses on. It looks like it’d hurt\!
-
-7. **发言者 3**（回复第 1 条）：\[图片省略\]18281920×2560 603 KB  
-     
-   These are my current projects. About to take the supports off. One is bigger than I expected. Lol.
-
-8. **发言者 2**（引用未收录发言）：You’ve been busy\!\! For the axe, you can try super gluing it back on if you want to try to save it.
-
-9. **发言者 3**（回复第 8 条）：What type of glue do you use?  
-     
-   I’ve had a good experience with this one:  
-     
-   \[图片省略\]18311920×2560 662 KB
-
-10. **发言者 4**（回复第 1 条）：I don’t have a 3D printer but love the things people come up with to solve a problem or create in general.
-
-11. **发言者 1**（引用未收录发言）：A buckle\!\! Love practical stuff we can get on demand
+3. **发言者 3**（回复第 1 条）：Can confirm. I was recently upgrading some ESP32 firmware to handle ML-DSA verification \(for obvious reasons\) and pleasantly surprised to find that the ML-DSA-65 signatures were actually verified 2-3x quicker than ECDSA. The RAM cost for certificates does hurt, though.
 
 ### 讨论 22
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：\[討論\]告白氣球女主娜然嫁入香港豪門?憑啥?  
-     
-   \[链接隐去\]  
-     
-   告白氣球女主娜然近日嫁入香港豪門霍啟山家  
-   成為郭晶晶妯娌  
-   \[链接隐去\]  
-     
-   \[链接隐去\]  
-     
-   近年作品封神蘇妲己  
-     
-   梁洛施最終無法成為李嘉誠媳婦  
-   \[链接隐去\]  
-     
-   娜然為何能嫁入霍家
-
-2. **发言者 2**（回复第 1 条）：感覺婚紗不貴耶？？？
-
-3. **发言者 3**（回复第 1 条）：男生也能像唐禹哲一樣入豪門
-
-4. **发言者 4**（回复第 1 条）：小刀也嫁入豪門過，後來離婚了
-
-5. **发言者 4**（回复第 1 条）：霍家娶媳婦不太在意出身，似乎偏好
-
-6. **发言者 4**（回复第 1 条）：家世清白的有名美女
-
-### 讨论 23
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Open call: €10-€60 million programme for entrepreneurial tech and science leaders
-
-2. **发言者 1**（回复第 1 条）：To be clear, I think our society has given entirely too much prominence and funding to "tech" in the past decades.  But I also think this kind of support for R&amp;D that does not have an immediate marketable application might lead to interesting failures.
-
-### 讨论 24
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Cocktail Audio  
-     
-   I bought a Cocktail Audio streamer second hand and a few months later the company closed.  
-     
-   A German company has just released an app that brings CA streamers back to life, if you have not got the original App anymore.  
-     
-   Google Cuvée Audio
-
-2. **发言者 2**（回复第 1 条）：Coktail audio, with Cuvée audio app, so probably next Champagne update.
-
-### 讨论 25
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：darktable windows insider program 12/13/26  
-     
-   Here’s the link to the latest weekly build of darktable 5.7, \[链接隐去\]  The list of latest changes is at Comparing e577330ea3…932be3daa0 darktable-org/darktable · GitHub
-
-### 讨论 26
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：The Last Light - live Blender world-building WIP  
-     
-   We’re building The Last Light, a Blender world with a floating island, villa and pool. It’s still in an early blockout. We’re live now and feedback is welcome:  
-     
-       
-       \[图片省略\]
-
-### 讨论 27
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：求助下肥哥们，能不能推荐下工装的衣服裤子和鞋\(つд⊂\)小肥因为工作经常接触金属粉末，想买套粉末不会钻进的衣物里做工装，最好能有些保暖功能，虽然工作室里有空调但脚和手还是有些冷，之前一直穿的自己的衣服上班，现在两三个月了发现衣服里一照全是反光的金属颗粒\|д\` \)而且不保暖，价格希望在单件一百以下
-
-2. **发言者 2**：先弄个N95吧
-
-3. **发言者 3**：工装保暖鞋\( ﾟ∀。\)经典大黄靴子吧
-
-### 讨论 28
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：某社区: MacPeek – Ports, Process, Memory, GPU and Alerts, from the Mac Menu Bar
-
-### 讨论 29
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：真实合规 IP，千万级纯净池，190\+国家覆盖，城市级精准定位  
-     
-   \*\*✨ 兑换码：\*\*  
-   &gt; QBQ7-KVLG-ENKT  
-   WG6H-JFU9-VUYJ  
-   BUL6-AUGJ-AUJU  
-   2ZJ2-Y6KG-3ZEY  
-   6GPE-HN5C-HVX2  
-   KQLV-AC7A-23VE  
-   \[联系标识隐去\]  
-   RG37-455J-5HXT  
-     
-   📝 领取步骤：  
-   官网注册：\[链接隐去\]  
-   登录后台 → 用户中心 → CDK 兑换  
-   输入码，流量到账  
-     
-   填邀请码 66668888 再送流量包  
-     
-   领了的回帖说一声用了哪个  
-   📢 更多福利 👉\[链接隐去\]
-
-### 讨论 30
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Modified Datum einer Karte/Kachel  
-     
-   Nach Änderungen möchte ich gerne wissen wann diese auf der Karte sichtbar sind, sprich das modified Datum der entsprechenden Kachel\(n\). Das für Standardkarte und CycleOsm, wo die Kacheln ja bei OpenStreetMap Frankreich gehostet werden. Auf odin kann man tatsächlich zugreifen und ich erhalte ab Zoomstufen 16 auch Ergebnisse. Ich finde eine solche Methode ziemlich umständlich. Eine irgendwie geartete Tabelle wäre aus meiner Sicht schon hilfreich. Gibt es so etwas oder wie löst ihr dieses Problem?
-
-2. **发言者 2**（回复第 1 条）：Danke für die Erläuterung. Meine Frage war aus Interesse an deiner Arbeitsweise gestellt und sollte keineswegs infrage stellen, welche Informationen du für deine Mapping-Arbeit benötigst. Falls meine Formulierung anders angekommen ist, entschuldige ich mich dafür.  
-     
-   Ich wünsche dir viel Erfolg bei der weiteren Suche nach einer geeigneten Lösung.
-
-3. **发言者 1**（回复第 2 条）：Danke für die Klarstellung. Vielleicht habe ich deine Frage auch vor dem Hintergrund der vorherigen Kommentare etwas falsch interpretiert. Insofern ist alles gut.
-
-### 讨论 31
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Pocket Junk Journal  
-     
-   I made this little pocket junk journal for \[某参与者\] in the Nerd Games swap. It was fun finding ephemera and photos to include.  
-     
-   \[图片省略\]PSX\_20261208\_231927\_17967936414051920×1517 693 KB  
-     
-   Interior pics:  
-     
-   \[图片省略\]20261124\_093327\_17967936759001920×2560 1.32 MB  
-     
-   \[图片省略\]20261124\_093334\_17967937090911920×2016 886 KB  
-     
-   \[图片省略\]20261124\_0932531920×2560 1.21 MB  
-     
-   \[图片省略\]20261124\_0932571920×2560 915 KB  
-     
-   \[图片省略\]20261124\_0933011920×2560 983 KB  
-     
-   \[图片省略\]20261124\_0933081920×2560 1.03 MB
-
-2. **发言者 2**（回复第 1 条）：This is super cute. I love the colours you have chosen
-
-3. **发言者 3**（回复第 1 条）：I love this\!  
-     
-   I’m currently working on my first junk journal, and I hope it’s half as nice as this one\!
-
-4. **发言者 4**（回复第 1 条）：Oh\! Your junk journal is so charming\! I love the misty colors.
-
-5. **发言者 5**（回复第 1 条）：Did you go to antique stores to find some of the pieces? I like how it folds out, too\!
-
-6. **发言者 6**（回复第 1 条）：This is beautiful\!
-
-7. **发言者 1**（回复第 1 条）：Thank you\!
-
-### 讨论 32
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：\[閒聊\] 健身VS皮拉提斯  
-     
-   最近有點被同事洗腦想去試試看皮拉提斯矯正體態  
-   但自己有已經有在健身 不確定再多一個會不會太浪費錢
-
-### 讨论 33
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Has TV firmware been optimised to illegitimately pass reviewer tests?
-
-2. **发言者 2**（引用未收录发言）：I suspect the fix isn't always on because it affects some other part of display peformance \(ghosting or colors or whatever\). It's way cheaper to detect specific tests and simply turn on localized optimization at the expense of overall performance.
-
-3. **发言者 3**（回复第 2 条）：Oh good point. The worst case scenario is a terrible panel which is bad at everything but can be made to pass each test individually by switching into a different cheat mode for each test, which makes that one test pass at the expense of making everything else even worse.
-
-### 讨论 34
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Deen Castronovo RIP  
-     
-   Anyone who is a fan of Journey will know who Deen Castronovo is as he has been their drummer for a number of years and he has tragically died age 62 during a private performance.  
-     
-   He will remembered by Journey fans as not only a superb drummer but also a very good vocalist who sounded remarkably like Steve Perry on tracks like Lights and Still They Ride.  
-     
-   RIP Dean
-
-2. **发言者 2**（回复第 1 条）：Also excellent with his band Revolution Saints and more recently some good music as part of Generation Radio.  
-     
-   RIP - another one sadly gone.
-
-3. **发言者 1**（回复第 2 条）：He was also part of the excellent Bad English along with Journey band mates Johnathan Cain and Neil Schon with John Waite on vocals, I think I have a copy of their self titled debut release that I must give a spin
-
-### 讨论 35
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Post Quantum Cryptography PQC  
-     
-   Discuss  
-   I ran a ssl cert test on my unpost domain and all the tests are saying my LE cert is ok but my server doesn’t support PQC / Post Quantum Cruptography. Specifically my server doesn’t support X25519MLKEM768. I’m on the latest yunohost how can I enable this? Or can the next update add support for it? Thanks  
-     
-   Test used: SSL Server Test \(Powered by Qualys SSL Labs\)
-
-### 讨论 36
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：database migration SQLite &gt; MariaDB  
-     
-   Downloaded digikam 9.2 this morning and read that MySQL will not be maintained in the future: Also, MySQL support is dropped in favor of \[MariaDB\]. It’s highly recommended to migrate your database from MySQL to MariaDB..  
-     
-   I am on Appimage, Ubuntu 24.04 and currently use SQLite. To migrate I installed via packagemanager mariadb-client and -server. I tried to use database migration tool but was not successful. The mariadb binaries are found but upon initialisation it says “The internal server is not used and is not active”.  
-     
-   The log says: \[34mDigikam::DbEngineParameters::defaultParameters \[0m: ConnectOptions  “UNIX\_SOCKET=/home/georg/.local/share/digikam/db\_misc/mysql.socket”  
-     
-   SQLite works fine for me - will it be supported/maintained in future?  
-     
-   How to upgrade to MariaDB internal?  
-     
-   Greetings \!
-
-2. **发言者 2**（回复第 1 条）：Keep in mind that MySQL is not the same thing as SQLite, they are completely unrelated projects \(other than both using SQL as query language\).  
-     
-   MySQL and MariaDB, on the other hand, are compatible \(the MariaDB documentation claims it is the successor to MySQL\).  
-     
-   So if you are now using SQLite, the change from MySQL to MariaDB is not a reason to switch to MariaDB.
-
-### 讨论 37
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
@@ -913,225 +660,221 @@
 
 8. **发言者 1**（回复第 7 条）：you enlightened me, much thanks :handshake:
 
-### 讨论 38
+### 讨论 23
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：好……冷……  
+1. **发言者 1**：How do you study 'overloaded' grammar points?  
      
-   本来想出门拿快递，一穿上运动鞋冻的一哆嗦\(;´Д\`\)发现自己还穿着加绒卫衣，脖子凉嗖嗖的，惊觉已经快忘记怎么过冬了。  
+   What I mean with overloaded is a lesson that’s technically about a single grammar point, but then contains multiple variations where practicing one does not help you with the others.  
      
-   肥哥们有无过冬好物推荐\|д\` \)
-
-2. **发言者 1**：分享图片
-
-3. **发言者 1**：已经冷的jp混乱了\(;´Д\`\)
-
-4. **发言者 2**：被窝
-
-5. **发言者 1**：分享图片
-
-6. **发言者 3**：老吴哈吉米围巾\(　ﾟ 3ﾟ\)
-
-7. **发言者 1**（回复第 6 条）：\[引用第 6 条\]  
+   The easiest example is the ～て grammar point that contains 10 rules \+ 5 exceptions. Just because you know 死\(\)ぬ→ 死んで doesn’t mean you also know 飛ぶ→飛んで. Of course, you get to practice ～て in a million other grammar points, so that might work itself out.  
      
-   已下单\(つд⊂\)
+   But other grammar points like 過すぎる also includes how ない will turn into なさすぎる, which is only tested 2/13 sentences so it will be pretty easy to not really learn that.  
+     
+   How do you practice those kinds of sub grammar points?
 
-8. **发言者 4**：热水袋\(　ﾟ 3ﾟ\)
+2. **发言者 2**（回复第 1 条）：You can use the Cram feature \(From the top menu, Practice → Cram\) to study that single grammar point, and then activate “Complete” mode so that you are exposed to all the example sentences and variations.
 
-9. **发言者 1**（回复第 8 条）：\[引用第 8 条\]  
-     
-   已买\(つд⊂\)
-
-10. **发言者 1**（回复第 4 条）：\[引用第 4 条\]  
-     
-   已严肃钻进被窝\(つд⊂\)
-
-11. **发言者 4**（回复第 9 条）：\[引用第 9 条\]  
-     
-   执行力好高  
-     
-   那我这里还有一个  
-     
-   \(〃∀〃\)  
-     
-   \(つд⊂\)
-
-### 讨论 39
+### 讨论 24
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：某社区: If DeepSeek released a model that's better than Claude would you swap?  
+1. **发言者 1**：How many skeins of yarn  
      
-   I think if Ds released a model at same pricing or even a bit more expensive with similar performance, Claude stock could have a huge dip. And ChatGPT be in big trouble to cover their future expensesWhat you think?Would you instantly swap and use ds? Your company would stop paying millions to Claude?
-
-### 讨论 40
-
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：几年前就看到这个 get-某社区 项目，感觉很漂亮，但是自己不懂技术，无法操作。  
-   \[图片省略\]  
+   Hi everyone,  
      
-   今天无聊突发奇想用 AI 来分析一下，一下就复刻了一个，但是内容换成了 某社区.  
-   部署在 cloudflare pages 上，大家可以看看。  
-   \[图片省略\]
+   I am knitting a sweater. The pattern is called Stormcoat by MONM Knitting.  Pattern calls for WoolFolk Flecy Bulky yarn. One skein weight 100 grams and is 109 yards long For Size Medium pattern states 1100 grams of yarn are needed.  I am substituting the yarn with Malabrigo Chunky Yarn.  one skein weighs 100 grams and 100 yrds.  How many skeins of yarn do I need.  Thanks for the help
 
-2. **发言者 1**：\[链接隐去\]  网址是这个 。
+2. **发言者 2**（回复第 1 条）：Have you swatched with the yarn you wish to use?  There’s a difference in yds/gr so gauge could be an important factor.  
+     
+   Note:  I’m avoiding the math story problem on purpose.  On it’s face it looks pretty simple but the diffence in yds/gr could matter more than I think it should.  I suck at math anyhoo.
 
-3. **发言者 2**：我跟你类似，非常喜欢看 某社区，所以五月时就用 ai 复刻了 某社区 风格：赛博鸡蛋 - 数字羊毛: \[链接隐去\]
+3. **发言者 3**（回复第 1 条）：You would need 12 skeins or about 1200 yards. Maybe add in one more skein just to be sure to have enough.  
+     
+   \[链接隐去\]  
+     
+   Great looking coat\!
 
-### 讨论 41
+4. **发言者 1**（回复第 3 条）：Thank you. I wasn’t quite sure.
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+5. **发言者 1**（回复第 3 条）：Do you think that the Malabrigo yarn is a good substitute ?
 
-1. **发言者 1**：Is there a faster way to check if an array contains any element in another array, or is it necessary to use a loop to check manually?  
-     
-   Godot Version  
-   Godot v4.8.stable - Windows 10 \(build 19044\)  
-     
-   Question  
-   Sorry if this is a simple or stupid question, but I was wondering if there was a faster way to check if Array A contains at least one element from Array B than to loop through each element of Array B and check if Array A contains that single element. If not, perhaps consider implementing this functionality? I believe it could reduce clutter in code. Of course, I’m rather new to programming so more experienced developers would know better ^^
+6. **发言者 1**（回复第 2 条）：Thanks for the tip. I haven’t ordered the yarn yet, so I haven’t swatched the yarn. The pattern states you can use any bulky or super bulky yarn, but it reminds you to check the gauge and needle size.
 
-2. **发言者 2**（回复第 1 条）：Arrays do have a arr.has\(\) function to check if an item is present in an array.  
-     
-   Like:  
-     
-   var arr1 = \{1,2,3,4,5\}  
-   var arr2 = \{3,9,15,4\}  
-     
-   if arr1.has\(arr2\[0\]\)  
-   ...  
-     
-   as a small pseudo example.  
-     
-   beside that, iterating intersections it is.
+7. **发言者 1**（引用未收录发言）：Thank you I’m going to save this email so I can figure the math out myself
 
-3. **发言者 3**（回复第 2 条）：Iterating over an array is pretty fast. Of course, doing it in a scripting language will always be slower than doing it in a lower level language. If you just want to reduce clutter, this is a single line check and does what you want:  
-     
-   if arr\_a.any\(arr\_b.has\):  
-       print\("some elem from a in b\!"\)
-
-### 讨论 42
+### 讨论 25
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：Proposal to clean up multiple values in \`int\_name\` in Oman  
+1. **发言者 1**：Wood burnt serving board  
      
-   I have noticed many nodes in Oman where the int\_name tag contains multiple names:  
+   I made this for a Christmas gift for our friends  
      
-       
-         \[图片省略\]  
+   Took a boring hostess set and zhuzhed it up a lil bit  
      
-         OpenStreetMap  
-       
+   \[图片省略\]IMG\_11612016×1512 415 KB  
      
-       
-       \[图片省略\]  
-     
-   Relation: Gulf of Oman \(9326279\)  
-     
-     OpenStreetMap is a map of the world, created by people like you and free to use under an open license.  
-     
-       
-     
-       
-         
-         
-       
-     
-       
-     
-       
-         \[图片省略\]  
-     
-         OpenStreetMap  
-       
-     
-       
-       \[图片省略\]  
-     
-   Node: Al Maladda \(1721019466\)  
-     
-     OpenStreetMap is a map of the world, created by people like you and free to use under an open license.  
-     
-       
-     
-       
-         
-         
-       
-     
-       
-     
-       
-         \[图片省略\]  
-     
-         overpass-turbo.eu  
-       
-     
-       
-         
-     
-   overpass turbo  
-     
-     A web based data mining tool for OpenStreetMap which runs any kind of Overpass API query and shows the results on an interactive map.  
-     
-       
-     
-       
-         
-         
-       
-     
-       
-     
-   I suggest reviewing and cleaning up these tags across Oman, keeping only one international name per object in int\_name  
-     
-   Note: CoMaps renders all names stored in int\_name, resulting in multiple names being displayed on the map:  
-     
-   \[图片省略\]image647×1280 117 KB
+   \[图片省略\]IMG\_11622856×2142 609 KB
 
-2. **发言者 2**（引用未收录发言）：\[图片省略\] 某参与者:  
-     
-   Al Maladda, Al Muladdah, Muladdah, Al Maladda, Al Muladdah, Muladdah  
-     
-   \[图片省略\] 某参与者:  
-     
-   Unless they’re different languages, which they don’t appear to be, then there only needs to be 3 of them shown, not 6.  
-     
-   Since this is Arabic, I assume the issue is that the correct Latin transliteration depends on the Arabic dialect and isn’t very standardized even then.
+2. **发言者 2**（回复第 1 条）：Very fancy\!
 
-3. **发言者 1**（回复第 1 条）：Germany: 5 nodes have int\_name values longer than 30 characters containing , or ;  
-     
-   Iraq: 12225  
-     
-   Syria: 2136  
-     
-   Egypt: 1453 nodes  
-     
-   Oman: 861 nodes  
-     
-   Yemen: 416  
-     
-   Iran: 47  
-     
-   UAE: 17 nodes, all around the Oman border  
-     
-   Libya: 3  
-     
-   Morocco: 1  
-     
-   Sudan: 1  
-     
-   Tunisia: 1  
-     
-   Chad: 0  
-     
-   Algeria: 0  
-     
-   Somalia: 0
+3. **发言者 3**（回复第 1 条）：That’s a cool personalization right there\!
 
-### 讨论 43
+4. **发言者 4**（回复第 1 条）：Love the font style, and this will be treasured\!
+
+### 讨论 26
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：有朋友在外面搞了一批 Claude 成品号，然后说卖了一个月没有找到好的渠道，我想问现在 claude 成品普号没人要吗？  
+     
+   这个生意能做吗？
+
+2. **发言者 2**：我需要。前不久刚被封了
+
+### 讨论 27
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Celestial Mischief  
+     
+   A stylized fantasy character inspired with amazing artwork by Marie Magny Circus Magus full of celestial magic, fortune telling and whimsical fantasy aesthetics.  
+     
+   The project explores a vibrant color palette, playful shapes and rich decorative details, combining magical motifs with a colorful, expressive character design. I focused on creating a cohesive visual identity through contrasting materials, bold colors and ornamental elements while maintaining a playful, approachable silhouette.  
+     
+   Triangles: 46.2k, Blender 5.1.2, Textured in Substance Painter, background and compositing - Affinity Photo  
+     
+   \[图片省略\]Art11427×2040 181 KB  
+     
+   \[图片省略\]Art3840×1201 923 KB  
+     
+   \[图片省略\]Art2840×1201 910 KB  
+     
+   Renders on neutral background\[图片省略\]pose14201×2040 422 KB  
+     
+   A-pose  
+     
+   \[图片省略\]A-Pose4080×2087 2 MB  
+     
+   Wireframe  
+     
+   \[图片省略\]wireframe4080×2225 2.01 MB  
+     
+   3D models by Dasha Klyusova \(发言者 1\) - Sketchfab
+
+### 讨论 28
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：某社区: Proof, a traction page for solo founders from Stripe data
+
+### 讨论 29
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：CPU load after downloading images  
+     
+   v0.9.38b2, Ubuntu 26.10  
+     
+   After downloading, or simply after launching the application, RPD continues to occupy a CPU core.  
+     
+   \[图片省略\]image2584×587 78.3 KB  
+     
+   At the command-line, the log shows no activity \(attaching anyway\).  
+     
+   rpd.log.txt \(16.8 KB\)
+
+2. **发言者 2**（回复第 1 条）：This is off topic: what programm do you use for monitoring. Is this top in a special setup which I do not know or something else?
+
+3. **发言者 1**（回复第 2 条）：top is a basic CPU monitoring tool for the console, routinely installed on all Linux machines.
+
+4. **发言者 3**（回复第 3 条）：Isn’t that htop you are using?  
+     
+   It isn’t the default top that’s on Linux boxes. Or does Ubuntu link top to htop out-of-the-box?
+
+5. **发言者 1**（回复第 4 条）：I have both. top has been there since ancient times \(it was certainly part of my first Unix/Linux experience during university, so mid 90s\). htop is ‘new’, early 2000s. I’m not sure of top is now installed by default, or if it is just carried over \(I don’t reinstall Linux, just upgrade, so packages are usually kept\).
+
+6. **发言者 3**（回复第 5 条）：Yeah, top has been around for ages, remember it being part of my first Linux box \(Slackware ~1995\).  
+     
+   The reason I asked about htop is 发言者 2’s question  about what you are using and your answer: What you are showing in your OP isn’t the default top that has been around for ages. Thought I recognised htop, hence my question.  
+     
+   Anyway, back on topic…
+
+7. **发言者 1**（回复第 6 条）：Ah yes, sorry, I misunderstood. Yes, I used htop. The issue linked above had a comment specifically requesting top, though.
+
+8. **发言者 4**（回复第 1 条）：To further wander along this off-topic-path: I like btop :-D.
+
+9. **发言者 5**（回复第 1 条）：See the GitHub issue for the patch. Let me know if it works out for you.
+
+### 讨论 30
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：草了，我的肛门现在和老蒋一样了  
+     
+   最近一直隐隐约约痛，总觉得应该没啥事吧，今天洗澡用手机拍了一下，发现自己怎么有两个肛门  
+     
+   然后才发现其中一个是空洞，里面还有东西堵着\( ・\_ゝ・\)  
+     
+   用碘伏沾棉签伸出掏，用了十几根，掏了一堆脓血出来，现在什么都掏不出来了，单纯在肉上刮只能刮出普普通通的血
+
+2. **发言者 2**：去医院啊\(\|\|\|ﾟДﾟ\)肛瘘可不是开玩笑的
+
+3. **发言者 3**：e6s肛门受伤事件
+
+4. **发言者 4**：肛瘘，去医院
+
+5. **发言者 5**：吓人
+
+6. **发言者 6**：呕呕呕
+
+7. **发言者 1**：已经紧急挂了明天的号  
+     
+   \( ;\`д´; \)哎呦我草这和给自己拔牙完全不一样啊，我还以为刮的时候才会痛之后就没那么痛了  
+     
+   但是能感觉到脓没有了以后空洞里的肉壁开始向内合拢互相摩擦了  
+     
+   \( ;\`д´; \)甚至我没有动它就开始抽搐了，屁股，我的屁股
+
+8. **发言者 1**：灵机一动，我现在用医用纱布吸饱碘伏塞进空腔里是不是就有缓冲不会那么痛了
+
+9. **发言者 7**：\( ﾟ∀。\)真会给自己上刑啊
+
+10. **发言者 8**（回复第 8 条）：\[引用第 8 条\]  
+     
+   \( ﾟ∀。\)医用纱布也是粗糙的吧
+
+11. **发言者 9**：小刀拉屁眼了\( ﾟ∀。\)
+
+### 讨论 31
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Open-source PTv2 route checker/fixer  
+     
+   Hi\!  
+     
+   I’ve been building an open-source PTv2 route checker and autofixer for the last 8 years called osmptparser, It is very very fast compared to alternatives and I just recently added support to be used in javascript \(browser\) too. It’s Rust \+ WASM.  
+     
+   source code here GitHub - cualbondi/osmptparser: Open Street Map Public Transport Parser · GitHub  
+     
+   You can browse broken public transport relations checked by country at Broken PTv2 relations - Cualbondi  
+     
+   Feedback on false positives or missing checks is very welcome.
+
+2. **发言者 2**（回复第 1 条）：Please add Indonesia. There are tons of route relations there to maintain, and using Geofabrik Route Inspector is a bit hard :\)
+
+3. **发言者 3**（回复第 1 条）：Having Bulgaria would also be nice. I assume that quite a few of our relations are broken in multiple ways.
+
+### 讨论 32
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：I built an alternative DB ranking
+
+### 讨论 33
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
@@ -1208,111 +951,455 @@
      
    \[图片省略\]2026-12-01 12.34.06 - Kopie903×1618 225 KB
 
+### 讨论 34
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：User script to reveal pitch accent during reviews  
+     
+   I want to check my knowledge of pitch accent during vocab reviews, so I found myself pressing F to bring up the More Info screen during every single review, which got so tedious I decided to automate with Claude.  
+     
+   Here’s the link:  
+     
+   \[链接隐去\]  
+     
+   What it looks like:  
+     
+   \[图片省略\]image1559×784 123 KB  
+     
+   Footnote: I know most advice on the internet says it’s bad to focus on memorizing pitch accent, and it’s true that real spoken Japanese doesn’t follow pitch accents in the dictionary 100% of the time, but I still wanted to make this.
+
+### 讨论 35
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Help with Flax Sweater  
+     
+   I am working on the Flax Worsted pattern by Tin Can Knits.  I am up to the short rows section and I am confused.  Here is how it reads:  
+     
+   Marker set-up:\[knit to marker, SM\] 3 times, k 46 , place CB marker, stop  
+     
+   While working the short row section, slip all raglan markers as you come to them.  
+     
+   Short row 1 \(RS\):k 66 , turn work  
+     
+   Short row 2 \(WS\):double the stitch, purl to CB, SM, p 66 , turn work  
+     
+   I am confused by the word “stop”.  I don’t understand what happens after I knit 46 stitches, place the CB marker and stop.  Where do I pick up to knit the next 66 stitches?
+
+2. **发言者 1**（引用未收录发言）：Thanks\! I thought that was what it meant but I wasn’t sure. It was also confusing to me that the CB marker was 46 stitches in but then you do 66 stitches.
+
+3. **发言者 2**（回复第 2 条）：Have fun knitting this sweater. I’ve made a couple in different sizes and loved the results.
+
+4. **发言者 3**（回复第 2 条）：Yes, that’s a bit confusing, but then after you turn, you’ll work to 66 stitches past the CB marker, so your short row turns will be balanced.  They often go past the raglan markers and into the sleeve sections, and sometimes a bit into the fronts.  This is all to raise the back neck so the shoulders will fit properly.
+
+5. **发言者 1**（回复第 4 条）：Thank you.  That answers the other question I had\!
+
+6. **发言者 4**（回复第 1 条）：There several excellent tutorials on 某社区 for the flax sweater.  iKnits and Simply in Stitches have good videos on it.
+
+### 讨论 36
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Christmas Wreaths and Swags  
+     
+   A few years ago we made ourselves a Christmas tree out of old pallet wood and decoupage. I love it, but I miss the evergreen smell. In an effort to be \(as my daughter put it\) “aggressively jolly” and bring some of that pine smell into the house, I decided that wreaths and swags were a necessity. I took the family on a walk through a local park, where we collected numerous fallen evergreen branches. I may have attended the local Christmas parade carrying an evergreen branch large enough to resemble a small tree. At home, I made a circle base out of armature wire, and wired or tied the boughs together to make wreaths. I just tied cedar boughs at about 6 inch intervals with red ribbon to make the swags. Mission accomplished, evergreen smell and jolly decorations.  
+     
+   \[图片省略\]IMG\_20261202\_104457939\_HDR1920×2560 1.46 MB  
+     
+   \[图片省略\]IMG\_20261202\_104429224\_HDR1920×2560 1.54 MB  
+     
+   \[图片省略\]IMG\_20261202\_104445415\_HDR1920×2560 1.22 MB  
+     
+   \[图片省略\]IMG\_20261213\_134640135\_HDR1920×1440 534 KB
+
+2. **发言者 2**（回复第 1 条）：I love that evergreen smell\!\! I say jingle aaaaallll the way, my friend\!
+
+3. **发言者 3**（回复第 1 条）：They look so festive and perfect. Great job\!
+
+4. **发言者 4**（回复第 1 条）：Evergreen scented candles are a must in my house this time of year. I am not a fan of the upkeep of a natural tree, but how did I forget the wonders that a real wreath can bring? Has completely slipped my mind for years\! I think I need to start the hunt for one around my area this week. I really enjoy the one with the pinecones\!
+
+5. **发言者 1**（回复第 1 条）：发言者 2 发言者 3 发言者 4 Thank you\!  
+     
+   I like the pinecone one too, one of the fallen branches that we found helpfully had them attached.
+
+### 讨论 37
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Applications supposedly not installed, so what works  
+     
+   What type of hardware are you using: Old laptop or computer  
+     
+   What YunoHost version are you running: 12.1.44  
+     
+   How are you able to access your server: The webadmin  
+     
+   Describe your issue  
+   Hello, I have just updated Yunohost. But when I go into applications, it is specified that no application is installed. While I have access to my site hosted with webapps and nextcloud when I type their addresses on the Internet.  
+     
+   Share relevant logs or error messages  
+   \[链接隐去\]  
+     
+       
+         \[图片省略\]  
+     
+         Nextcloud  
+       
+     
+       
+       \[图片省略\]  
+     
+   webadmin.png  
+     
+     Nextcloud - a safe home for all your data
+
+2. **发言者 1**（回复第 1 条）：Après la mise à jour d’aujourd’hui des paquets php tout est revenu dans l’ordre.
+
+### 讨论 38
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：注册环境：新注册 Gmail 后秒注册 Claude，新加坡老外安卓手机，图书馆教育网。  
+     
+   支付环境：我本人实名虚拟卡（美区卡 bin），卡里仅留订阅费用，直接发给老外添加到支付方式，google play 订阅。  
+     
+   使用环境：新加坡 VPS，反代后 api 登录 claude 官方客户端，手机端放弃使用，Gmail 和 claude 账号全程没有在本机登录过；纯英文对话，opus5.5 extra，一个月全程无 kyc 无风控降智，少数任务触发敏感自动路由到 5.0。  
+     
+   虽然是新号仅仅一个月，但个人感觉还挺稳，最主要的风控点是注册和支付的环境，不给 claude 任何检测本地环境的机会。反代被封号的风险比直接登录暴露环境相比要低得多。  
+     
+   有需要的吗？我可以联系老外帮忙订阅。  
+     
+   \[链接隐去\]  
+     
+   \[链接隐去\]
+
+### 讨论 39
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Free 130\+ Blender Matcaps  
+     
+   \[图片省略\]  
+     
+         Gumroad  
+       
+     
+       
+       \[图片省略\]  
+     
+   Free 130\+ Blender Matcaps  
+     
+     This package contains 130\+ high-quality custom matcaps designed for Blender sculpting, modeling, and shading previews. Each matcap is crafted to provide...  
+     
+       
+       Price: USD 0.0  
+       
+     
+       
+     
+       
+         
+         
+       
+     
+       
+     
+   \[链接隐去\]  
+     
+   \[图片省略\]Folder\_797×765 214 KB
+
+### 讨论 40
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：某社区: Adblock Tester
+
+### 讨论 41
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Re: \[問題\] 家有一億  
+     
+   \[引用未收录发言\]  
+   : 說實話一億真的不算多 尤其如果是不動產 沒賣掉都沒用  
+   : 台北市可能你有一棟透天就遠遠超過了  
+   : 我記得在大安區看過一間透天要賣開價快四億  
+   : 然後如果繼母本來自己就有親生的小孩  
+   : 那更沒你的事 一般來說不會領養你  
+   : 不然就要等她死了 你親生的爸爸拿到配偶的那一份 然後再等你爸死了分給你  
+   : 這效率有點差  
+   : 最後你應該是唬爛的 但我認真回答你  
+     
+   有再多錢都沒用  
+     
+   老了失智也用不到  
+     
+   別說找外傭就沒事  
+     
+   外傭可能看你無子女好欺負虐待你  
+     
+   騙光你的錢  
+     
+   如果你又中風失禁  
+     
+   一億都不夠你拉在地上的尿便  
+     
+   趁還沒60歲前再爽幾年吧
+
+2. **发言者 1**（回复第 1 条）：對了，台灣平均壽命是78歲
+
+3. **发言者 2**（回复第 1 条）：我爸的外傭還可以啦 可能我釘得很
+
+4. **发言者 2**（回复第 1 条）：緊吧
+
+### 讨论 42
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：Stiletto or karmen  
+     
+   I’m planning to upgrade my lp12, first the bearing and then the plate. I looked at tangerine audio and these are the 2 options. The price gap is huge but i don’t know what are the performances gap. Are there experiences to share?
+
+2. **发言者 2**（回复第 1 条）：Stiletto or Karmen  
+     
+   Mmm two different products. :thinking:  
+     
+   Top plate on a Linn plinth or all in Stiletto  
+     
+   Standard baseboard or Trampolin :exploding\_head:
+
+3. **发言者 1**（回复第 2 条）：Btw I don’t know if karmen is still sold or not
+
+4. **发言者 2**（回复第 3 条）：I don’t know if any of it is still sold or not it’s all went very quiet.  
+     
+   I’ve always stuck to Linn for the fundamentals of LP12 I think they’ve got the best idea and probable consistency of support. :\+1:
+
+5. **发言者 1**（引用未收录发言）：I m at the beginning of the upgrade path. If I m not wrong the priority has to be:  
+     
+   Carousel  
+     
+   Radikal  
+     
+   Sub chassis …  
+     
+   The carousel is affordable, Radikal there are second hand, the keel is very high cost and I was thinking about the tangerine kom, then let see
+
+6. **发言者 2**（回复第 5 条）：What is the current setup of the deck arm cart sub etc.  
+     
+   :thinking:
+
+7. **发言者 1**（回复第 6 条）：It is an old basic lp12 with rb900 arm and Hana ml cart
+
+8. **发言者 3**（回复第 1 条）：Sub-chassis first, I would think. Some of the really, really old sub-chassis \(mine included\) won’t take the carousel.
+
+9. **发言者 4**（回复第 1 条）：It would help to know your upgrade budget. Also is this upgrade going to be an end point or a step on the way to your ultimate deck?
+
+10. **发言者 2**（回复第 7 条）：Best thing to do is get a Karousel and Kore and the deck in for a proper service. :\+1:
+
+11. **发言者 5**（回复第 1 条）：I bought my Stiletto in 2016 I also kept my plateau with the stiletto you have the Karmen already built in. So my Stiletto was assembled by the late Derek Jenkins R.I.P together with the Aro, elevator arm lift, Armeggedon and Kiseki Blue NS cartridge.  It’s very musical for me gives hours of endless pleasure.  
+     
+   Regards,  
+     
+   Martin
+
+### 讨论 43
+
+近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
+
+1. **发言者 1**：人多一 进来细说
+
+2. **发言者 1**：前略后略 不是推广单纯讨论 话说原来那些薅羊毛的群真有用啊
+
+3. **发言者 2**：谁是细  
+     
+   我是韭叶
+
+4. **发言者 1**：大概是这样   
+     
+   第一个链接领券  
+     
+   第二个凑单  
+     
+   第三个是目标商品   
+     
+   然后退掉凑单的一个就可以了   
+     
+   虽然我没有用但是算了一下价格确实是便宜了
+
+5. **发言者 3**：一细、二细还是三细？
+
 ### 讨论 44
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：1 year streak  
+1. **发言者 1**：Merkwürdige Osmand-Spurempfehlung  
      
-   This topic exists purely for bragging, and if it gets deleted I will understand.  
+   Screenshot etwa bei Node: 2584270296 \| OpenStreetMap aufgenommen, Router will an der kommenden AS Kelsterbach abfahren. Trotzdem empfiehlt mir der Fahrspurassistent ausschließlich die linke Spur.  
      
-   After getting sick last year and losing the streak I had at the time, today I have reached 1 year of uninterrupted 某社区 studying. Almost exactly a week after I took the JLPT, too.  
+   \[图片省略\]Screenshot\_20261214-103542\_OsmAnd\+1080×2400 517 KB  
      
-   I’m not going to stop, I just really wanted to tell people.
+   Das Tagging der Ways scheint mir korrekt zu sein. Bugreport an Osmand oder mach ich einen Denkfehler?
 
-2. **发言者 2**（回复第 1 条）：I’m at 350 days. 某社区 has been a huge help, getting me through the JLPT N3. Next year, the N2\!
-
-3. **发言者 3**（回复第 1 条）：Congrats you deserve to brag about it and well done bouncing back after your illness :flexed\_biceps:  
+2. **发言者 2**（引用未收录发言）：\[图片省略\] 某参与者:  
      
-   Slowly getting there myself with 236 days streak.
+   Vielleicht wieder ein Problem mit Live-Update?  
+     
+   Könnte durchaus sein, ich nutze Live Update schon lange nicht mehr.
 
-4. **发言者 4**（回复第 1 条）：I agree. Brag away\! Congrats\!
+3. **发言者 1**（回复第 1 条）：Angesichts der überwältigenden Routing-Expertise oben möchte ich den Bugreport nicht selbst abfassen, da die Fachleute das doch gleich mit ganz anderen fundierten Infos versehen können.  
+     
+   Also macht ruhig, ich sonne mich dann den Rest der Woche in der stillen Freude darüber, den Fehler entdeckt zu haben.
 
 ### 讨论 45
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：Dressing up the fireplace  
+1. **发言者 1**：Begbie Falls - Image for Spektrafilm  
      
-   When we renovated the fireplace many moons ago, we removed the mantle. It is now the shelf of swaps, stuffies, ninnis, critters and random finds in the craft room.  
+   I was working on this photo this morning while trying to figure out how to use Spektrafilm - a module that has always frustrated me.  I happened to go to 某社区 and saw the cheat sheet posting by \[某参与者\] so I gave it a try.  What a wonderful contribution - can’t thank you enough.  
      
-   But, decorating a mantleless fireplace cqn be tricky. I made the bunting years ago, and it will stay up all winter. But the holidays need a bit more.  
+   Long story short I thought this photo has all kinds of issues that can be handled by Spektrafilm so I decided to post it for others to try.  
      
-   The ivy and poinsettias were dollar store finds. Our dollar stores are, well, crappy. Very limited holiday decor. I found the fairy lights in the Halloween box and scrounged some AA batteries. I love the look. The ninja cat keeps stealing any poinsettias he can reach, but that is life with Felix.  
+   This file is licensed CC BY-NC-SA 4.0.  
      
-   \[图片省略\]10e46452-f035-4ed3-8104-5d771b559b79-1\_all\_23281920×988 459 KB
+   \[图片省略\]2019-06-12\_11-47-561919×1315 1.16 MB  
+     
+   2019-06-12\_11-47-56.NEF \(30.3 MB\)  
+     
+   2019-06-12\_11-47-56.NEF.xmp \(31.6 KB\)
 
-2. **发言者 2**（回复第 1 条）：It’s very festive and cheery\!
+2. **发言者 1**（回复第 1 条）：OK I got the images posted.  I used to be able to drag and drop but that no longer appears to work for me.
 
-3. **发言者 3**（回复第 1 条）：\[图片省略\] 发言者 1:  
+3. **发言者 2**（回复第 1 条）：I hope an edit without spektrafilm is allowed as well:  
      
-   The ninja cat keeps stealing any poinsettias he can reach  
+   \[图片省略\]2019-06-12\_11-47-562000×1386 1.03 MB  
      
-   :joy:  
+   2019-06-12\_11-47-56\_01.NEF.xmp \(23,9 KB\)
+
+4. **发言者 3**（回复第 1 条）：\[图片省略\]2019-06-12\_11-47-561564×1045 360 KB  
      
-   I’m picturing your beautiful display being slowly denuded as a sort of reverse advent countdown to Christmas. It looks great\!
-
-4. **发言者 4**（回复第 1 条）：I am a sucker for buffalo plaid. This is so successful without a mantle\!
-
-5. **发言者 1**（回复第 1 条）：发言者 3 it does wok that way, one poinsettia at a time. But he cannot reach most of them. Easy cat entertainment\!  
+   2019-06-12\_11-47-56.nef.xmp \(54.7 KB\)  
      
-   发言者 4 the buffalo plaid works so well for Christmas and for the rest of the winter.  
+   using dt 5.7 with C&amp;T and spektrafilm Fuji C200.  Thanks for the play.
+
+5. **发言者 1**（回复第 3 条）：Absolutely
+
+6. **发言者 4**（回复第 1 条）：No Spektrafilm. An edit that looks “natural” \(or digital?\) to me.  
      
-   I have spring/summer and fall bunting. And Halloween. Now the fireplace looks naked without decorations.
+   \[图片省略\]2019-06-12\_11-47-561902×1366 655 KB  
+     
+   2019-06-12\_11-47-56.NEF.xmp \(11.6 KB\)
 
-6. **发言者 5**（回复第 1 条）：So festive\!
+7. **发言者 5**（回复第 1 条）：\[图片省略\]2019-06-12\_11-47-561600×1096 1.38 MB  
+     
+   xmp  
+   Film highlights to “fix” the blown part of the waterfall, spektrafilm into film lab and into finalize to downscale and sharpen\+frame from my fork of dt.  
+     
+   2019-06-12\_11-47-56.NEF.xmp \(17.5 KB\)
 
-7. **发言者 6**（回复第 1 条）：I love the buffalo plaid\! It’s the perfect combination with the greenery and poinsettias\!
+8. **发言者 6**（回复第 1 条）：Balanced.   May not be the look folk like, but you folk know I like to push shadow details.   :slight\_smile:  
+     
+   \[图片省略\]2019-06-12\_11-47-562400×1604 2.09 MB
 
-8. **发言者 1**（回复第 7 条）：Since I  did get the tree up and lit, but not decorated, this may be our main decoration\! It has been a busy season.
+9. **发言者 7**（回复第 1 条）：Spektrafilm and many other modules :slight\_smile:  
+     
+   \[图片省略\]2019-06-12\_11-47-561920×1283 2.18 MB  
+     
+   2019-06-12\_11-47-56.NEF.xmp \(17.7 KB\)
+
+10. **发言者 8**（回复第 1 条）：Sorry, no Spectrafilm available\!  
+     
+   \[图片省略\]2019-06-12\_11-47-561920×1315 1.6 MB  
+     
+   2019-06-12\_11-47-56.NEF.xmp \(16.2 KB\)
+
+11. **发言者 1**（回复第 10 条）：\[图片省略\] 发言者 8:  
+     
+   Sorry, no Spectrafilm available\!  
+     
+   No problem
 
 ### 讨论 46
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：New joinee  
+1. **发言者 1**：\[問題\] 家有一億  
      
-   I am a new joinee over here for learning blender community. I’m trying to understand and keep searching on it from 6 to 7 months almost. I have to ask one thing that which course I buy for understanding the basics so that I won’t stuck in between the journey.  
-     
-   Please share your experience guys. Give me good resources and ideas. I have interested in 2D animation greace pencil and all.  
-     
-   Please reply on this post …  
-     
-   Thanks.
+   我繼母名下有一億三  
+   我老爸快一千？  
+   這樣是金字塔頂端嗎  
+   有我的份嗎  
+   哈哈
 
-2. **发言者 2**（回复第 1 条）：This link contains basic explanations.  
-     
-   \[图片省略\]image997×264 68.4 KB  
-     
-   \[链接隐去\]  
-     
-   This account features a collection of tutorials for Blender.  
-     
-   Kevandram - 某社区  
-     
-   stylized 2D/3D
+2. **发言者 2**（回复第 1 条）：首先 繼母要在法律上領養你才有
+
+3. **发言者 2**（回复第 1 条）：趕快去巴結繼母 請她收養你
+
+4. **发言者 3**（回复第 1 条）：沒匯到賬戶前都是假的
+
+5. **发言者 4**（回复第 1 条）：繼母有其他小孩，你爸只是搭伙
+
+6. **发言者 5**（回复第 1 条）：你爸好強 幫你找了一個好有錢的媽媽
+
+7. **发言者 5**（回复第 1 条）：==
+
+8. **发言者 6**（回复第 1 条）：頂端不是郭台銘那種的嗎
+
+9. **发言者 7**（回复第 1 条）：應該不算頂端吧...
+
+10. **发言者 8**（回复第 1 条）：頂端個頭
+
+11. **发言者 8**（回复第 1 条）：繼母一個小孩全家四人只有1.4億
 
 ### 讨论 47
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：睡不着，回想起以前被臭老九老师恶心的日子了，可偏偏我的家长还对老师很尊敬，连发泄也只能塞回去。
+1. **发言者 1**：Is there a faster way to check if an array contains any element in another array, or is it necessary to use a loop to check manually?  
+     
+   Godot Version  
+   Godot v4.8.stable - Windows 10 \(build 19044\)  
+     
+   Question  
+   Sorry if this is a simple or stupid question, but I was wondering if there was a faster way to check if Array A contains at least one element from Array B than to loop through each element of Array B and check if Array A contains that single element. If not, perhaps consider implementing this functionality? I believe it could reduce clutter in code. Of course, I’m rather new to programming so more experienced developers would know better ^^
 
-2. **发言者 1**：人老了又没有什么成就和德行的话，就不值得尊重了。
+2. **发言者 2**（回复第 1 条）：Arrays do have a arr.has\(\) function to check if an item is present in an array.  
+     
+   Like:  
+     
+   var arr1 = \{1,2,3,4,5\}  
+   var arr2 = \{3,9,15,4\}  
+     
+   if arr1.has\(arr2\[0\]\)  
+   ...  
+     
+   as a small pseudo example.  
+     
+   beside that, iterating intersections it is.
 
-3. **发言者 2**：子曰：‘幼而不孙弟，长而无述焉，老而不死是为贼！’\( \`д´\)
-
-4. **发言者 3**：就算全世界都觉得他是个好人，也不能背叛当年的自己\(\*´∀\`\)
+3. **发言者 3**（回复第 2 条）：Iterating over an array is pretty fast. Of course, doing it in a scripting language will always be slower than doing it in a lower level language. If you just want to reduce clutter, this is a single line check and does what you want:  
+     
+   if arr\_a.any\(arr\_b.has\):  
+       print\("some elem from a in b\!"\)
 
 ### 讨论 48
 
 近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
 
-1. **发言者 1**：The Jolly Snowman  
+1. **发言者 1**：Deen Castronovo RIP  
      
-   In honor of it snowing in Chicago today\! Happy December\!  
+   Anyone who is a fan of Journey will know who Deen Castronovo is as he has been their drummer for a number of years and he has tragically died age 62 during a private performance.  
      
-   \[图片省略\]snowman1080×1080 684 KB
+   He will remembered by Journey fans as not only a superb drummer but also a very good vocalist who sounded remarkably like Steve Perry on tracks like Lights and Still They Ride.  
+     
+   RIP Dean
+
+2. **发言者 2**（回复第 1 条）：Also excellent with his band Revolution Saints and more recently some good music as part of Generation Radio.  
+     
+   RIP - another one sadly gone.
+
+3. **发言者 1**（回复第 2 条）：He was also part of the excellent Bad English along with Journey band mates Johnathan Cain and Neil Schon with John Waite on vocals, I think I have a copy of their self titled debut release that I must give a spin
 
 <!-- samples:end -->
 
