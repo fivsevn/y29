@@ -83,13 +83,7 @@
 
 ### 讨论 2
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：T\+973 by p01
-
-2. **发言者 2**（回复第 1 条）：Better to setup https for \[链接隐去\] ;\)
-
-3. **发言者 3**（回复第 1 条）：Very impressive
+匿名摘要（非逐字节选）：有人贴出一个进度记录。有人提醒把访问方式弄得更稳妥，也有人单纯来道贺。
 
 ### 讨论 3
 
@@ -520,34 +514,7 @@
 
 ### 讨论 13
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Is there a faster way to check if an array contains any element in another array, or is it necessary to use a loop to check manually?  
-     
-   Godot Version  
-   Godot v4.8.stable - Windows 10 \(build 19044\)  
-     
-   Question  
-   Sorry if this is a simple or stupid question, but I was wondering if there was a faster way to check if Array A contains at least one element from Array B than to loop through each element of Array B and check if Array A contains that single element. If not, perhaps consider implementing this functionality? I believe it could reduce clutter in code. Of course, I’m rather new to programming so more experienced developers would know better ^^
-
-2. **发言者 2**（回复第 1 条）：Arrays do have a arr.has\(\) function to check if an item is present in an array.  
-     
-   Like:  
-     
-   var arr1 = \{1,2,3,4,5\}  
-   var arr2 = \{3,9,15,4\}  
-     
-   if arr1.has\(arr2\[0\]\)  
-   ...  
-     
-   as a small pseudo example.  
-     
-   beside that, iterating intersections it is.
-
-3. **发言者 3**（回复第 2 条）：Iterating over an array is pretty fast. Of course, doing it in a scripting language will always be slower than doing it in a lower level language. If you just want to reduce clutter, this is a single line check and does what you want:  
-     
-   if arr\_a.any\(arr\_b.has\):  
-       print\("some elem from a in b\!"\)
+匿名摘要（非逐字节选）：新手问怎样知道两份名单有没有任何重合，不用列出是谁。有人先举只查一项的例子，另有人建议遍历，遇到重合就停。
 
 ### 讨论 14
 
@@ -597,56 +564,7 @@
 
 ### 讨论 16
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Does rustdesk server require its own domain?  
-     
-   What app is this about, and its version: Rustdesk-server 1.1.16~ynh1  
-     
-   What YunoHost version are you running: 12.1.43  
-     
-   What type of hardware are you using: Raspberry Pi 3, 4\+  
-     
-   Describe your issue  
-   Hi there,  
-     
-   I’m about to install rustdesk server. Could someone confirm that it requires its own \(sub-\)domain?  
-     
-   I seem to remember that this requirement is typically spelt-out in the “integration” section but I’m not seeing it.  
-     
-   Thank you\!  
-     
-   Share relevant logs or error messages  
-   N/A
-
-2. **发言者 2**（回复第 1 条）：Hello 发言者 1, yes it does:  
-     
-         
-       
-         
-       File  
-       
-         
-           
-         YunoHost-Apps/rustdesk-server\_ynh  
-         
-     
-       
-       manifest.toml  
-     
-     master  
-     
-         
-           
-             \[install\]  
-     
-                 \[install.domain\]  
-     
-                 type = "domain"
-
-3. **发言者 1**（回复第 2 条）：Perfect, thank you\!  
-     
-   \(And I’ll know where to look next time\)
+匿名摘要（非逐字节选）：有人装服务前找不到域名要求，来问要不要单独留一个地址。另一个人指了配置说明的位置，发帖者道谢，说下回知道去哪里翻。
 
 ### 讨论 17
 
@@ -831,15 +749,7 @@
 
 ### 讨论 28
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Warum wird alles Mittwoch Abends hochgeladen?  
-     
-   Beim Blick auf den Uploadplan wünsche ich mir gerne etwas mehr Aufteilung auf die anderen Tage, im speziellen hier bezogen auf die Talkformate.  
-     
-   Nächsten Mittwoch sollten innerhalb einer Stunde Nerd Quiz, Kino Plus Sonderfolge und der Gametalk hochgeladen werden. Wäre doch schön wenn hier ein paar Formate mehr Spotlight an einem Montag oder Dienstag Abend \(wie früher Gametalk\) bekommen würden. So hat man als Konsument eventuell auch mehr Zeit mehreres anzuschauen. Mittwoch Abend bin ich beispielsweise gut bedient mit dem Angebot aber Montag Abend wär so ein Format doch auch schön.  
-     
-   Liebe Grüße,
+匿名摘要（非逐字节选）：有人嫌几个喜欢的节目都挤在同一晚，另一晚吃饭时反而没节目看，希望把其中一档错开。
 
 ### 讨论 29
 
@@ -925,42 +835,7 @@
 
 ### 讨论 32
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Coding agent worm on GitHub  
-     
-   AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading Through 385 Repositories, Poisoning Configuration Files Agents Load \(the article smells of AI, but the content itself is interesting / scary\).
-
-2. **发言者 2**（回复第 1 条）：So if I understand correctly, it plants files via stolen credentials, these files are read via AI agents, which then run some code.  
-     
-   But what’s the purpose? What does the code gain the operator? Everything is in a sandbox normally.
-
-3. **发言者 1**（回复第 2 条）：Collect credentials, then inject code into projects → supply chain attack.
-
-4. **发言者 3**（回复第 2 条）：\[图片省略\] 发言者 2:  
-     
-   Everything is in a sandbox normally.  
-     
-   AFAIK many AI coding tools allow reading ~/.ssh and ~/.aws to make it “powerful and easy”. E.g. the default sandbox of Kiro Crew allows that.
-
-5. **发言者 4**（回复第 2 条）：Some people don’t sandbox their agents and then you get to steal their ai service credentials.  
-     
-       
-         \[图片省略\]  
-     
-         Tech blog about the boring stuff. – 18 Nov 26  
-       
-     
-       
-       \[图片省略\]  
-     
-   How I got hacked and now treat local security with more care  
-     
-     My OpenAI key was stolen from the local machine and I had to harden my local environment.
-
-6. **发言者 5**（回复第 5 条）：Scary. I play a bit with AI \(Mistral, keep it European :wink: \) but it is locked down in its directory.
-
-7. **发言者 5**（回复第 2 条）：Sometimes it is just for fun and reputation. Or a proof of concept and worse things will follow.
+匿名摘要（非逐字节选）：有人贴来一篇讲自动化工具可能被不可信内容误导的文章，一边嫌文风生硬，一边觉得值得留意。几个人争论工具的权限边界，也有人提到自己现在会限制访问范围。
 
 ### 讨论 33
 
@@ -1335,15 +1210,6 @@
 
 ### 讨论 48
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：The AdMob plugin does not appear.  
-     
-   Godot Version  
-   4.6  
-     
-   Question  
-   I installed the Admob Cengiz pz plugin, but it doesn’t appear, so I can’t activate it.
+匿名摘要（非逐字节选）：有人装了一个扩展，装完却没在扩展列表里看见，因而没法启用。
 
 <!-- samples:end -->
-
