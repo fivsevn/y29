@@ -73,13 +73,7 @@
 
 ### 讨论 2
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：ToneField, un instrument virtuel génératif pour Mac et Windows  
-     
-   Article publié sur :			ToneField, un instrument virtuel génératif pour Mac et Windows - 某社区.fr  
-     
-   Misant sur une approche minimaliste et une prise en main à la portée des novices de la compo musicale, ToneField est un instrument virtuel génératif pour Mac et Windows. Un chouette outil pour faire des « blips » et des « bloups » sans écrire la moindre note et sans avoir besoin de connaître le solfège. Fan de TonePad Pro…
+匿名摘要（非逐字节选）：有人介绍一个不必先学乐理就能上手的发声工具，喜欢它能让人直接试出短短的声音。
 
 ### 讨论 3
 
@@ -615,27 +609,11 @@
 
 ### 讨论 22
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Oracle24Shell
-
-2. **发言者 1**（回复第 1 条）：The bug is in parsing of the username from the HTTP Authorization header.  
-     
-   Kind reminder that there can be quite terrible vulnerabilities even in \*simple\* and \*lightweight\* things.
+匿名摘要（非逐字节选）：有人把一则安全通报转到讨论里，感慨看起来再简单的小功能也可能出问题。
 
 ### 讨论 23
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：02-Knight  
-     
-   \[图片省略\]02-Knight1440×1440 2.02 MB  
-     
-   At first I had Don Quichote in mind, but it turned out a bit different. I had no cubes left for Sancho…
-
-2. **发言者 2**（回复第 1 条）：Great colors and composition. I like the subtle post processing as well.
-
-3. **发言者 3**（回复第 1 条）：Wow you got the horse in too, excellent\!
+匿名摘要（非逐字节选）：有人展示一件受旧故事启发的作品，做到一半发现材料只够主角，便舍去了原先设想的同伴。回帖有人喜欢配色，有人注意到还留下了配角以外的小细节。
 
 ### 讨论 24
 
@@ -1014,39 +992,7 @@
 
 ### 讨论 38
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：所以人下面长毛的这块也是头皮\( ﾟ∀。\)
-
-2. **发言者 2**：植发大概不会考虑从那里取头发的
-
-3. **发言者 3**：我是印第安人我要剥你的头皮了\(｀･ω･\)
-
-4. **发言者 4**：拿下面去植发的话，一半直发一半自来卷好奇怪啊\( ﾟ∀。\)
-
-5. **发言者 5**：植的发掉了还会张吗
-
-6. **发言者 1**（回复第 4 条）：\[引用第 4 条\]  
-     
-   自来卷是什么感觉，很好奇自来卷难道是下面的毛这种卷法吗\( ﾟ∀。\)！
-
-7. **发言者 1**（回复第 3 条）：\[引用第 3 条\]  
-     
-   饿啊，轻一点\(つд⊂\)
-
-8. **发言者 6**：肛毛\( ﾟ∀。\)
-
-9. **发言者 4**（回复第 6 条）：\[引用第 6 条\]  
-     
-   不是，完全不一样\( \`д´\)  
-     
-   倒不如说阴毛那个卷曲和粗细是独特的，你在路上捡到一根毛一眼就能分出它是不是阴毛
-
-10. **发言者 7**：小头皮
-
-11. **发言者 8**（回复第 9 条）：\[引用第 9 条\]  
-     
-   有一个奇怪的技巧，用指甲用力捏住头发让它在指甲里面刮擦一下就会弯弯的，控制力度还可以控制一下粗细
+匿名摘要（非逐字节选）：有人认真问起不同位置长出来的毛为什么有直有卷。几个人把话题扯到发型，也有人笑说两种拼起来准不好看。
 
 ### 讨论 39
 
@@ -1121,15 +1067,7 @@
 
 ### 讨论 43
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：M13 Reload Animation  
-     
-   hey yall\! I tried reloading again after how many years. Here’s the reload itself \(pretty short, but I had to separate the animations for the sake of my PC’s wellbeing lol\)
-
-2. **发言者 1**（回复第 1 条）：\[图片省略\]df72842939c6ad08c3a535806a9f0334405×720 13.4 KB  
-     
-   Just watching it now, I can already see things I should have done better in :melting\_face:
+匿名摘要（非逐字节选）：有人许久没做动作练习，重新试了一个小段。因电脑带不动全场，先单做主体；放出来再看，自己又发现了不满意的地方。
 
 ### 讨论 44
 
