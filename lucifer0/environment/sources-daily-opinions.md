@@ -330,45 +330,7 @@
 
 ### 讨论 12
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：How to create an .eim file for keyword spotting  
-     
-   Hi,  
-     
-   i tested "hey adruino" on Uno Q.  
-     
-   Works perfect  
-     
-   But i want to use my own keyword, better a jingle to be detected.  
-     
-   I tried several times to do it in edge impulse but I get lost in the jungle of possibilities.  
-     
-   I have a wav file with only the jingle and several wav files where the jingle is embedded in other noise.  
-     
-   I listened to 某社区 clips but no sulution matches for uno q or the clip uses cam and pictures to detect but not keywords on uno Q.  
-     
-   Please can anybody give me a step by step solution to handly my project in edge impulse?  
-     
-   Thank you in advance  
-     
-   Frank
-
-2. **发言者 2**（引用未收录发言）：\[图片省略\] 某参与者:  
-     
-   what you mean by "jingle"  
-     
-   Sounds to replace word commands.
-
-3. **发言者 1**（回复第 1 条）：Is it possible, to upload a wav or mp3?  
-     
-   Than i would upload the jingle.  
-     
-   I think, the description i found in web matches:  
-     
-   A jingle is a short, catchy melody or sequence of notes used primarily in advertising, on the radio, on television, and in podcasts for auditory recognition.  
-     
-   What i want to realize is, to set the radio to mute when the advertising jingle is detected.
+匿名摘要：有人尝试用小设备识别生活中的声音，想知道怎样整理录音和区分目标声与杂音。
 
 ### 讨论 13
 
@@ -491,17 +453,7 @@
 
 ### 讨论 18
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Europe Only Holiday Swap Gallery  
-     
-   \[图片省略\]IMG\_89621280×1707 804 KB  
-     
-   A place to share all the awesome things you received\!  
-     
-   Original swap thread
-
-2. **发言者 2**（回复第 1 条）：Can’t wait to see what everyone has made\!
+匿名摘要：手作交换结束后，有人开帖请参与者晒收到的小礼物。
 
 ### 讨论 19
 
@@ -701,37 +653,7 @@
 
 ### 讨论 30
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Capybara with Bread plush  
-     
-   \[图片省略\]IMG\_20261214\_115353458\_HDR \(1\)1542×2014 548 KB  
-     
-   I made another capybara but with a bread… Thing. The kit I bought came with two. This one turned out way better\!  
-     
-   \[图片省略\]IMG\_20261214\_115328201\_HDR \(1\)1920×2497 676 KB  
-     
-   \[图片省略\]IMG\_20261214\_115404796\_HDR \(1\)1608×2262 570 KB  
-     
-   \[图片省略\]IMG\_20261214\_115350038\_HDR \(1\)1696×2325 655 KB  
-     
-   Thanks for looking\!
-
-2. **发言者 2**（回复第 1 条）：Just too cute\! The bread thing is killing me\!:rofl:
-
-3. **发言者 3**（回复第 1 条）：STOP\!\!\! :rofl: This is beyond amusing.
-
-4. **发言者 4**（回复第 1 条）：does this make him inbred? :smiley: :smiley:  
-     
-   seriously cute\!
-
-5. **发言者 3**（回复第 4 条）：I just snorted so loud at this response :laughing:
-
-6. **发言者 5**（回复第 1 条）：So cute\! You are kicking butt at these Amigurumi\!
-
-7. **发言者 6**（回复第 1 条）：That is incredibly cute\!  
-     
-   And looking at the size of capybaras I can’t stop wondering who would bake such a massive bread.
+匿名摘要：有人分享刚做好的毛线玩偶。几位读者开玩笑说，多加的配件反而比玩偶更抢眼。
 
 ### 讨论 31
 
@@ -836,19 +758,7 @@
 
 ### 讨论 36
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：How do you study 'overloaded' grammar points?  
-     
-   What I mean with overloaded is a lesson that’s technically about a single grammar point, but then contains multiple variations where practicing one does not help you with the others.  
-     
-   The easiest example is the ～て grammar point that contains 10 rules \+ 5 exceptions. Just because you know 死\(\)ぬ→ 死んで doesn’t mean you also know 飛ぶ→飛んで. Of course, you get to practice ～て in a million other grammar points, so that might work itself out.  
-     
-   But other grammar points like 過すぎる also includes how ない will turn into なさすぎる, which is only tested 2/13 sentences so it will be pretty easy to not really learn that.  
-     
-   How do you practice those kinds of sub grammar points?
-
-2. **发言者 2**（回复第 1 条）：You can use the Cram feature \(From the top menu, Practice → Cram\) to study that single grammar point, and then activate “Complete” mode so that you are exposed to all the example sentences and variations.
+匿名摘要：学习者觉得混合题库里的某些句型不常出现，想找办法集中练习；有人建议先收窄练习范围。
 
 ### 讨论 37
 
@@ -886,15 +796,7 @@
 
 ### 讨论 38
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Water filters  
-     
-   After a number of years I have replaced a leaking amphora with a Doulton table top filter.  
-     
-   I liked the amphora, its water was very pleasant to drink, although a regular sun bathe was tedious, but it was the leaking that forced me to change: I was wasting too much water, throwing away the leakage \(also known as weeping, seepage, exudate or leachate\) as it was deemed non potable.  
-     
-   Has anyone had this experience with amphora?
+匿名摘要：有人聊起陶制滤水容器的日常维护，提到漏水会让继续使用变得麻烦。
 
 ### 讨论 39
 
@@ -1039,9 +941,7 @@
 
 ### 讨论 45
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：某社区: 34,846,916 reversible 2D Moore cellular automata, proved in Lean 4
+匿名摘要：有人分享了一项关于元胞自动机可逆性的形式化工作。
 
 ### 讨论 46
 
