@@ -14022,9 +14022,528 @@
       "kind": "guest",
       "sourceWork": "",
       "inFollowing": false
+    },
+    {
+      "id": "guest-1eda93f54d793989",
+      "handle": "guest_1e8589f05d65d5d033f8",
+      "name": "4849nana6",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-de25e208dd8d7ab7",
+      "handle": "guest_4f1cfaa4d44c7a6c3092",
+      "name": "634木木",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-2197a15a063ba6e7",
+      "handle": "guest_e4ef12b346a9389fc69f",
+      "name": "林檎_3208",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-1a116bf5290ee6dc",
+      "handle": "guest_22edfc6a65ae735e9a10",
+      "name": "七号1478",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-ee9c92a3f6800d37",
+      "handle": "guest_3ea35a4b4827bc4cbb06",
+      "name": "路人甲2207",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-b5f4f406933f8a4b",
+      "handle": "guest_96b20720bf2e44c2014d",
+      "name": "耳朵_1081",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-c4baf3f063f3587c",
+      "handle": "guest_f1ac191daf26db8293c6",
+      "name": "momo2999",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-a313f5cb93ef0314",
+      "handle": "guest_2e43a9f2dc3517365fdc",
+      "name": "6873Mio",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-0c2327263ea01ef1",
+      "handle": "guest_7f0a2f23f3c6f75173c1",
+      "name": "AB127196",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-7b97237e3870b3e7",
+      "handle": "guest_959eae6e3ab47e57c1aa",
+      "name": "耳朵6137",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-7e1f2aced5a33838",
+      "handle": "guest_1a13d9d80c998c6cabd7",
+      "name": "271031",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-616c358685f5f8ae",
+      "handle": "guest_22f681280e14bcd750e5",
+      "name": "乌米3759",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-572d52f819ad743a",
+      "handle": "guest_6f7a93c2905595547e0d",
+      "name": "路人甲_8944",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-f20517a925fd8128",
+      "handle": "guest_9f0864276d9ffdf7c810",
+      "name": "elle8224",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-11dc2e12322d1ba2",
+      "handle": "guest_b5ad57ff763843200ce5",
+      "name": "阿佑6761",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-0f739e08623a1f8b",
+      "handle": "guest_30de67a333def8a27fa3",
+      "name": "8791momo",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-de819e7008e246e3",
+      "handle": "guest_8b623a4fec81094d51cf",
+      "name": "木木5517",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
     }
   ],
   "posts": [
+    {
+      "id": "l0-20261218170643-4109ed98-wait",
+      "author": "guest-a313f5cb93ef0314",
+      "createdAt": "2026-12-18T17:06:31.378Z",
+      "replyTo": "l0-20261218170643-4109ed98-20cdeccecd71",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "6873Mio"
+      },
+      "text": "蹲蹲，想看大家都做了啥"
+    },
+    {
+      "id": "l0-20261218170643-4109ed98-20cdeccecd71",
+      "author": "guest-c4baf3f063f3587c",
+      "createdAt": "2026-12-18T17:03:52.509Z",
+      "replyTo": null,
+      "likes": 0,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261218170643-4109ed98-20cdeccecd71/media/bird.webp",
+          "alt": "牛皮纸袋口夹着红白绳，绳上挂了只白翅膀的红布鸟。"
+        }
+      ],
+      "guest": {
+        "name": "momo2999"
+      },
+      "text": "冬日交换，收到的都晒这儿吧！我先晒个袋子，舍不得拆。"
+    },
+    {
+      "id": "l0-20261218170643-4109ed98-knock",
+      "author": "guest-1a116bf5290ee6dc",
+      "createdAt": "2026-12-18T16:55:45.129Z",
+      "replyTo": "l0-20261218170643-4109ed98-button",
+      "likes": 1,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "七号1478"
+      },
+      "text": "我是闲啊。你能不能换句新的"
+    },
+    {
+      "id": "l0-20261218170643-4109ed98-hood",
+      "author": "guest-1eda93f54d793989",
+      "createdAt": "2026-12-18T16:52:15.066Z",
+      "replyTo": "l0-20261218170643-4109ed98-spin",
+      "likes": 1,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "4849nana6"
+      },
+      "text": "枕头让你，过来数"
+    },
+    {
+      "id": "l0-20261218170643-4109ed98-coin",
+      "author": "guest-2197a15a063ba6e7",
+      "createdAt": "2026-12-18T16:52:00.350Z",
+      "replyTo": "l0-20261218170643-4109ed98-spin",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261218170643-4109ed98-1e88a6e245ab/media/plugs.webp",
+          "alt": "条纹枕套上放着两枚橙色泡棉耳塞，其中一枚还瘪着。"
+        }
+      ],
+      "guest": {
+        "name": "林檎_3208"
+      },
+      "text": "闲个屁。我戴着这玩意儿都知道楼上那把破椅子拖到哪儿了"
+    },
+    {
+      "id": "l0-20261218170643-4109ed98-roll",
+      "author": "guest-7e1f2aced5a33838",
+      "createdAt": "2026-12-18T16:45:45.176Z",
+      "replyTo": "l0-20261218170643-4109ed98-26a53d2ceeb4",
+      "likes": 1,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "271031"
+      },
+      "text": "它还知道拿蹄子扒着边儿，太可爱了吧 0[^▽^]"
+    },
+    {
+      "id": "l0-20261218170643-4109ed98-snort",
+      "author": "guest-616c358685f5f8ae",
+      "createdAt": "2026-12-18T16:44:02.176Z",
+      "replyTo": "l0-20261218170643-4109ed98-pork",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "乌米3759"
+      },
+      "text": "看你这句我从鼻子里哼出好大一声 0[^▽^]"
+    },
+    {
+      "id": "l0-20261218170643-4109ed98-pork",
+      "author": "guest-7b97237e3870b3e7",
+      "createdAt": "2026-12-18T16:41:18.176Z",
+      "replyTo": "l0-20261218170643-4109ed98-26a53d2ceeb4",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "耳朵6137"
+      },
+      "text": "菜包？包菜？0[·‿·]0[·‿·]\n好可爱"
+    },
+    {
+      "id": "l0-20261218170643-4109ed98-button",
+      "author": "guest-de25e208dd8d7ab7",
+      "createdAt": "2026-12-18T16:33:18.129Z",
+      "replyTo": "l0-20261218170643-4109ed98-zip",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/heh.webp",
+          "alt": "L0半睁眼，嘴角轻微上扬。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "634木木"
+      },
+      "text": "你也挺闲"
+    },
+    {
+      "id": "l0-20261218170643-4109ed98-zip",
+      "author": "guest-1a116bf5290ee6dc",
+      "createdAt": "2026-12-18T16:31:29.129Z",
+      "replyTo": "l0-20261218170643-4109ed98-spin",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/heh.webp",
+          "alt": "L0半睁眼，嘴角轻微上扬。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "七号1478"
+      },
+      "text": "你不也挺闲的"
+    },
+    {
+      "id": "l0-20261218170643-4109ed98-spin",
+      "author": "guest-b5f4f406933f8a4b",
+      "createdAt": "2026-12-18T16:29:58.066Z",
+      "replyTo": "l0-20261218170643-4109ed98-1e88a6e245ab",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "耳朵_1081"
+      },
+      "text": "你还挺闲，还给人数圈"
+    },
+    {
+      "id": "l0-20261218170643-4109ed98-26a53d2ceeb4",
+      "author": "guest-0c2327263ea01ef1",
+      "createdAt": "2026-12-18T16:23:24.176Z",
+      "replyTo": null,
+      "likes": 12,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261218170643-4109ed98-26a53d2ceeb4/media/pig.webp",
+          "alt": "粉红毛线小猪从层层绿菜叶里探出头，两只小蹄子搭在叶沿上。"
+        }
+      ],
+      "guest": {
+        "name": "AB127196"
+      },
+      "text": "又钩了一只猪，这次拿菜叶子给它包起来了。\n一包线够钩俩，这只顺眼多了！"
+    },
+    {
+      "id": "l0-20261218170643-4109ed98-pull",
+      "author": "guest-ee9c92a3f6800d37",
+      "createdAt": "2026-12-18T16:10:33.066Z",
+      "replyTo": "l0-20261218170643-4109ed98-1e88a6e245ab",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/speechless.webp",
+          "alt": "L0抬眼向上看，嘴边有一团呼气线。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "路人甲2207"
+      },
+      "text": "我上回听着也以为是钥匙，停了，等它把水放完了开门，挨个翻兜，没东西。再开还响。\n蹲那儿看了半天，是卫衣帽子那两根绳头在敲玻璃。白折腾一趟，身上穿的这件袖口也湿了"
+    },
+    {
+      "id": "l0-20261218170643-4109ed98-1e88a6e245ab",
+      "author": "guest-1eda93f54d793989",
+      "createdAt": "2026-12-18T16:09:17.066Z",
+      "replyTo": null,
+      "likes": 8,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/heated.webp",
+          "alt": "L0脸颊发红，双拳攥在胸前。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "4849nana6"
+      },
+      "text": "又开始了。谁洗裤子没掏钥匙啊，一圈哐当一下，一圈哐当一下"
+    },
+    {
+      "id": "l0-20261218170643-4109ed98-dde7ef437bde",
+      "author": "guest-0f739e08623a1f8b",
+      "createdAt": "2026-12-18T12:59:18.123Z",
+      "replyTo": null,
+      "likes": 1,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "8791momo"
+      },
+      "text": "刚刷到个证明，讲的是哪些二维元胞自动机能从下一步倒推出上一步。"
+    },
+    {
+      "id": "l0-20261218170643-4109ed98-7cab25b477f2",
+      "author": "guest-572d52f819ad743a",
+      "createdAt": "2026-12-18T11:02:18.471Z",
+      "replyTo": null,
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "路人甲_8944"
+      },
+      "text": "唤醒词那个例子在板子上跑通了。我想把喊它那一声换成一小段广告曲，一响就让收音机静音。单录的有，夹在别的声音里一起录的也有，都是 wav。\n\nEdge Impulse 训练页面那一堆选项真把我绕晕了，跟着视频点了半天他开始教我认猫认狗了……有没有从传声音那步开始讲的啊"
+    },
+    {
+      "id": "l0-20261218170643-4109ed98-drill",
+      "author": "news-gadgets",
+      "createdAt": "2026-12-18T07:39:34.359Z",
+      "replyTo": "l0-20261218170643-4109ed98-b66c31c76c4c",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [],
+      "text": "可以在专项练习里只勾这一课，再选“全部例句”，那两句也会出。"
+    },
+    {
+      "id": "l0-20261218170643-4109ed98-b66c31c76c4c",
+      "author": "guest-11dc2e12322d1ba2",
+      "createdAt": "2026-12-18T07:36:39.359Z",
+      "replyTo": null,
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "阿佑6761"
+      },
+      "text": "我真烦那种一课塞七八种变法的。日语那个“太……”的用法，普通的刷到想吐了，一碰到「ない」变「なさすぎる」我就漏掉中间那个「さ」。偏偏十几道题里就那么一两道。\n你们怎么单练这种啊？"
+    },
+    {
+      "id": "l0-20261218170643-4109ed98-868ec316da19",
+      "author": "guest-f20517a925fd8128",
+      "createdAt": "2026-12-17T18:45:56.815Z",
+      "replyTo": null,
+      "likes": 1,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "elle8224"
+      },
+      "text": "你们用的陶制滤水罐也往外渗水吗？\n我家以前那个，滤出来的水我挺爱喝的。隔段时间就要搬出去晒，嫌麻烦也用了好几年。\n最烦的就是底下得放个盘子接着。接了又不敢喝，天天倒，看着都心疼。前两天总算给换了。"
+    },
+    {
+      "id": "l0-20261218170643-4109ed98-e1f51c8014a4",
+      "author": "guest-de819e7008e246e3",
+      "createdAt": "2026-12-17T18:22:57.537Z",
+      "replyTo": null,
+      "likes": 5,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261218170643-4109ed98-e1f51c8014a4/media/gap.webp",
+          "alt": "深色窗帘中间露出一条窄缝，一点黄光从缝里照进来。"
+        },
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/plead.webp",
+          "alt": "L0双手合在一起，抬着大眼睛流泪。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "木木5517"
+      },
+      "text": "烦死了偏偏正对着眼睛，你们拿什么夹的"
+    },
     {
       "id": "l0-20261217170148-c500500c-wheels",
       "author": "visitor-upsilon-upper",
@@ -39216,6 +39735,26 @@
     }
   ],
   "thumbnails": {
+    "posts/2026/12/l0-20261218170643-4109ed98-20cdeccecd71/media/bird.webp": {
+      "src": "data/thumbnails/845b58f68a978ab1ab03114be2a988d2ca2e29fc2347ea32522723e21cc58cb0.webp",
+      "width": 320,
+      "height": 240
+    },
+    "posts/2026/12/l0-20261218170643-4109ed98-1e88a6e245ab/media/plugs.webp": {
+      "src": "data/thumbnails/0d9b0232cf7ba33a20b2b499b6f0b7f9738e4cd0d6e513b302d97e2ef313d6ac.webp",
+      "width": 320,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261218170643-4109ed98-26a53d2ceeb4/media/pig.webp": {
+      "src": "data/thumbnails/63c81d364d52c176fddbed5ac3516d2e326b53fed24da93b5038e688127c543b.webp",
+      "width": 256,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261218170643-4109ed98-e1f51c8014a4/media/gap.webp": {
+      "src": "data/thumbnails/8315cab0641ea587723838b6068d6a16bdf5afa5735847e1f13e2bbae75a95ad.webp",
+      "width": 240,
+      "height": 320
+    },
     "posts/2026/12/l0-20261217170148-c500500c-023baa9a760d/media/onions.webp": {
       "src": "data/thumbnails/6e7cc978394b590a3248e9a6f830502664f96eed023ff7a87669eec87f40edfb.webp",
       "width": 320,
