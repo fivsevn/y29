@@ -215,27 +215,7 @@
 
 ### 讨论 8
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：\[閒聊\] 家人很煩會怎麼辦？  
-     
-   如題　如果你有個家人  
-     
-   沒事會打電話來  
-     
-   要你像回老闆一樣回話　動不動就生氣  
-     
-   還會送一些你不想要的東西  
-     
-   脾氣很大　我只是講了句好飽  
-     
-   家人就罵說　我又沒問你飽不飽  
-     
-   遇到這種很煩的家人你們會怎樣啊（兄弟姊妹
-
-2. **发言者 2**（回复第 1 条）：我都拒接
-
-3. **发言者 1**（回复第 1 条）：拒接會被罵
+匿名摘要：有人想和家人保持一点距离，讨论怎样应对频繁来电和不愉快的谈话。
 
 ### 讨论 9
 
@@ -739,44 +719,11 @@
 
 ### 讨论 26
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：What of your Journey in Japanese?  
-     
-   It’s been a long time, since the Pagodas, Temples, Shrines and Kimono’s, captivated my mind. Those days have long gone and replaced, is a much more realistic understanding of Japan and the monotony of pile driving, cram, cram, cram, Japanese until it’s no longer a matter of possibility, whether I get it right or not. I can be listening to a collative learning analysis on Kubrick and score  100%. The amount of pile driving has far outweighed the magical, narrow minded, pearly eyed place that I started out at. Perhaps that is also part of the journey, that’s what it means to grow up right?
+匿名摘要：有位语言学习者回顾起初的新鲜感，以及熟练之后和这门语言的关系。
 
 ### 讨论 27
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Applications supposedly not installed, so what works  
-     
-   What type of hardware are you using: Old laptop or computer  
-     
-   What YunoHost version are you running: 12.1.44  
-     
-   How are you able to access your server: The webadmin  
-     
-   Describe your issue  
-   Hello, I have just updated Yunohost. But when I go into applications, it is specified that no application is installed. While I have access to my site hosted with webapps and nextcloud when I type their addresses on the Internet.  
-     
-   Share relevant logs or error messages  
-   \[链接隐去\]  
-     
-       
-         \[图片省略\]  
-     
-         Nextcloud  
-       
-     
-       
-       \[图片省略\]  
-     
-   webadmin.png  
-     
-     Nextcloud - a safe home for all your data
-
-2. **发言者 1**（回复第 1 条）：Après la mise à jour d’aujourd’hui des paquets php tout est revenu dans l’ordre.
+匿名摘要：一次更新后，管理页面的列表没正常显示，原有服务却仍能访问；后续更新恢复了显示。
 
 ### 讨论 28
 
@@ -787,45 +734,7 @@
 
 ### 讨论 29
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Problem with dictionaries that references each other  
-     
-   Godot Version  
-   V 4.7.2 for windows  
-     
-   Having issues with dictionaries that reference each other  
-   I have two nodes with the script below  
-     
-   extends Node  
-   class\_name Test\_Node  
-     
-   \[某参与者\] var dict\_test : Dictionary\[Test\_Node, int\]  
-     
-   In the first node’s dictionary the key value is the second node, and veceversa.  
-     
-   When I try to change the value associated with the key on either node, I get the following error.  
-     
-   ERROR: core/variant/variant\_parser.cpp:2177 - Max recursion reached  
-     
-   ERROR: core/variant/variant\_parser.cpp:2177 - Max recursion reached  
-     
-   ERROR: core/variant/variant\_parser.cpp:2177 - Max recursion reached  
-     
-   ERROR: core/variant/variant\_parser.cpp:2304 - Max recursion reached  
-     
-   Any ideas of what is happening or how to fix it?
-
-2. **发言者 2**（回复第 1 条）：The following runs without a problem:  
-     
-     var d : Dictionary\[Dictionary, Dictionary\] = \{\}  
-     d\[d\] = d  
-     
-   So clearly recursive dictionaries by themselves work \(although I’m pretty sure my example leaks memory\).  
-     
-   How are you trying to change the value in the dictionary?
-
-3. **发言者 1**（回复第 2 条）：I’m just changing the value in the inspector
+匿名摘要：有人在编辑器里处理彼此引用的数据时遇到报错，讨论问题出现在哪一步。
 
 ### 讨论 30
 
@@ -989,21 +898,7 @@
 
 ### 讨论 35
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Confused with pattern  
-     
-   Hi, Ive started knitting Purl Soho Timberline  Cowl pattern  
-     
-   However, I’m already confused as the pattern says to repeat rounds 6-9 then rounds 1-9 but there are only 5 rounds  
-     
-   Please help  
-     
-   Thank you
-
-2. **发言者 1**（引用未收录发言）：Thank yo makes sense now :blush:
-
-3. **发言者 2**（回复第 2 条）：It’s so easy to miss the important bit, sometimes\!  I find it helpful to read the pattern out loud–it seems to make sure I actually SEE all of the words.
+匿名摘要：编织者读到图样里一段没看懂的重复说明，有人建议把步骤逐句念一遍。
 
 ### 讨论 36
 
@@ -1353,14 +1248,7 @@
 
 ### 讨论 45
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Making of 90s Summer Holidays  
-     
-   Hello everyone, we are a small team from India creating hand drawn 2d animation using Blender and Krita. This is a small behind the scenes video explaining our workflow.  
-     
-       
-       \[图片省略\]
+匿名摘要：一个独立动画团队分享了短片制作过程，展示手绘画面和后期效果如何结合。
 
 ### 讨论 46
 
