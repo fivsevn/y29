@@ -14466,9 +14466,523 @@
       "kind": "guest",
       "sourceWork": "",
       "inFollowing": false
+    },
+    {
+      "id": "guest-6ce99044faa47407",
+      "handle": "guest_058deff4fcafb43c8168",
+      "name": "3290一杯水",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-c6fbfe4c04b1b365",
+      "handle": "guest_cb75ca4431f24fc956de",
+      "name": "YY_1503",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-b0650d253d14a3fe",
+      "handle": "guest_245d255e1d7bbd96e9c8",
+      "name": "0_0_5046",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-7c0e6fa5332874d8",
+      "handle": "guest_0ddf673285f10480ef75",
+      "name": "米粒_4407",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-49da8334b030764b",
+      "handle": "guest_b19289beff1694ad303c",
+      "name": "31320_0",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-40c319a8e88cec81",
+      "handle": "guest_d28188e4405ee7748d21",
+      "name": "米粒_474",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-5a54dac86dda3bfc",
+      "handle": "guest_43ad6acf2cce44ef7541",
+      "name": "普通人966",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-150063030d58ae50",
+      "handle": "guest_489074a931aa43b48520",
+      "name": "毛豆_8659",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-b2fd62c95986f185",
+      "handle": "guest_4f09c3eaa57d973a3f1d",
+      "name": "Jun5295",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-1c1645625a530a05",
+      "handle": "guest_a71f23e8a8a8cff23ba6",
+      "name": "momo705",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-839ea67217c17136",
+      "handle": "guest_92009fd48304a14ff51e",
+      "name": "Ryo_3852",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-34469e8b689e743b",
+      "handle": "guest_634f9c47d793aa0642b6",
+      "name": "K2_834",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-59c1d08660e7dad5",
+      "handle": "guest_f6cd91207ae345eb3f15",
+      "name": "5901石头",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-acf5554029249d3f",
+      "handle": "guest_94dc344c6d075050c041",
+      "name": "278455",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-ca6893d47a1d0df8",
+      "handle": "guest_2044ff4ccf5658bdffdc",
+      "name": "ququ6265",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
     }
   ],
   "posts": [
+    {
+      "id": "l0-20261220170525-60ea47b5-happy",
+      "author": "guest-5a54dac86dda3bfc",
+      "createdAt": "2026-12-20T14:25:13.317Z",
+      "replyTo": "l0-20261220170525-60ea47b5-8f2ca5ed97f0",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "普通人966"
+      },
+      "text": "恭喜觅得良人"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-track",
+      "author": "guest-b2fd62c95986f185",
+      "createdAt": "2026-12-20T14:21:01.655Z",
+      "replyTo": "l0-20261220170525-60ea47b5-a4f3c375627a",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261220170525-60ea47b5-a4f3c375627a/media/disc.webp",
+          "alt": "银色随身听搁在被子上，液晶屏显示第17轨和00:03。"
+        }
+      ],
+      "guest": {
+        "name": "Jun5295"
+      },
+      "text": "别切。我这张的第十七轨，三秒钟，一声谢谢。\n背面还好意思印个全碟二十首。"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-a4f3c375627a",
+      "author": "news-backstage",
+      "createdAt": "2026-12-20T14:18:22.655Z",
+      "replyTo": null,
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "text": "问个剪现场录音的事。\n\n一首歌唱完，底下喊再来一遍，台上说我就知道你们没听清，接着把第一段又唱了一遍。这几句你们愿意留在歌尾，还是单切一轨？\n\n编辑部刚才试听，三个人里有两个说单切。我反对。我最烦随机播放的时候耳机里孤零零来一句“后排的朋友”，接下来就换了个人唱。"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-bf",
+      "author": "guest-40c319a8e88cec81",
+      "createdAt": "2026-12-20T14:16:44.721Z",
+      "replyTo": "l0-20261220170525-60ea47b5-still",
+      "likes": 1,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "米粒_474"
+      },
+      "text": "我是说他是我男朋友！！！什么床搭子啊你礼貌吗\n我才不敢跟人那么玩，真喜欢上了我怎么办"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-soon",
+      "author": "guest-6ce99044faa47407",
+      "createdAt": "2026-12-20T14:15:41.552Z",
+      "replyTo": "l0-20261220170525-60ea47b5-47586e17a69e",
+      "likes": 1,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "3290一杯水"
+      },
+      "text": "“这礼拜总算清静了。”\n\n我嘴真欠。"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-pins",
+      "author": "anmianyao",
+      "createdAt": "2026-12-20T13:52:40.552Z",
+      "replyTo": "l0-20261220170525-60ea47b5-47586e17a69e",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "text": "好用。再加一句，报错原文给我留着，一次只问我一个问题。"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-47586e17a69e",
+      "author": "guest-6ce99044faa47407",
+      "createdAt": "2026-12-20T13:50:17.552Z",
+      "replyTo": null,
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "3290一杯水"
+      },
+      "text": "受够了，问它拔哪根线，前面先给我来一大段工作原理。\n\n看英文说明的可以试试，叫它用简化技术英语答，我照着维修手册里那个写法试了下，一句就让你干一件事，清爽多了。\n\n这礼拜总算清静了。"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-still",
+      "author": "guest-150063030d58ae50",
+      "createdAt": "2026-12-20T13:48:17.721Z",
+      "replyTo": "l0-20261220170525-60ea47b5-nope",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "毛豆_8659"
+      },
+      "text": "哦还没固定"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-nope",
+      "author": "guest-40c319a8e88cec81",
+      "createdAt": "2026-12-20T13:43:36.721Z",
+      "replyTo": "l0-20261220170525-60ea47b5-steady",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "米粒_474"
+      },
+      "text": "才不是 0[=_=]"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-spots",
+      "author": "guest-acf5554029249d3f",
+      "createdAt": "2026-12-20T08:11:57.297Z",
+      "replyTo": "l0-20261220170525-60ea47b5-a8da946147d0",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "278455"
+      },
+      "text": "还有橘子，橘子更疼"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-mark",
+      "author": "guest-839ea67217c17136",
+      "createdAt": "2026-12-20T08:05:08.297Z",
+      "replyTo": "l0-20261220170525-60ea47b5-peel",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/speechless.webp",
+          "alt": "L0抬眼向上看，嘴边有一团呼气线。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "Ryo_3852"
+      },
+      "text": "这种破盒子那个角我也抠不开"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-box",
+      "author": "visitor-latebell",
+      "createdAt": "2026-12-20T07:56:09.297Z",
+      "replyTo": "l0-20261220170525-60ea47b5-peel",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "text": "你这小盒比我买仨都贵啊"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-shirt",
+      "author": "guest-59c1d08660e7dad5",
+      "createdAt": "2026-12-20T07:53:47.297Z",
+      "replyTo": "l0-20261220170525-60ea47b5-spoon",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261220170525-60ea47b5-a8da946147d0/media/spots.webp",
+          "alt": "白色吊柜的门上方沾着几滴红色果汁。"
+        },
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/hold-it.webp",
+          "alt": "L0闭眼抿嘴，攥紧双拳。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "5901石头"
+      },
+      "text": "照我这个高度，你得站凳子上端碗"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-peel",
+      "author": "guest-34469e8b689e743b",
+      "createdAt": "2026-12-20T07:53:42.297Z",
+      "replyTo": "l0-20261220170525-60ea47b5-a8da946147d0",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261220170525-60ea47b5-a8da946147d0/media/seeds.webp",
+          "alt": "绿长椅上放着一盒剥好的石榴籽，里面有一把白色小勺。"
+        }
+      ],
+      "guest": {
+        "name": "K2_834"
+      },
+      "text": "都卖剥好的了，还搁那儿跟它抠呢"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-spoon",
+      "author": "guyu",
+      "createdAt": "2026-12-20T07:53:00.297Z",
+      "replyTo": "l0-20261220170525-60ea47b5-a8da946147d0",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "text": "我照着视频拿勺子敲，白衣服上全是红点点。到底要把碗放多高呀？教程里那个人穿白的也没事，烦死了"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-f323b5e350c5",
+      "author": "news-backstage",
+      "createdAt": "2026-12-20T07:52:54.573Z",
+      "replyTo": null,
+      "likes": 4,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261220170525-60ea47b5-f323b5e350c5/media/night.webp",
+          "alt": "水箱里有一条巨大的鱼，两个值夜员的手电筒都照在右边的小铁门上。"
+        }
+      ],
+      "text": "左边那么大一条鱼，两个人的手电筒全照着门。\n\n去年一起玩鬼屋的阿梨和伍乔又凑到一块了。澄湾《小窗放映》今年给他俩挑的是《水族馆夜班》，已经录完了，25号放上半集，28号放下半集。\n\n（去年那扇门最后是谁开的来着）"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-a8da946147d0",
+      "author": "guest-1c1645625a530a05",
+      "createdAt": "2026-12-20T07:51:41.297Z",
+      "replyTo": null,
+      "likes": 7,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "momo705"
+      },
+      "text": "烦死了，吃个石榴怎么还有倒刺的份"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-swap",
+      "author": "guest-b0650d253d14a3fe",
+      "createdAt": "2026-12-20T06:19:40.141Z",
+      "replyTo": "l0-20261220170525-60ea47b5-62e49765372c",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "0_0_5046"
+      },
+      "text": "我我我！好爱山坡邮局"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-62e49765372c",
+      "author": "guest-c6fbfe4c04b1b365",
+      "createdAt": "2026-12-20T06:03:08.141Z",
+      "replyTo": null,
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "YY_1503"
+      },
+      "text": "有没有人想做一轮《山坡邮局》的手工交换呀\n我这两天又快看到大结局了，照例看完马上从第一集再来。特别想收一包镇上杂货店里会卖的小东西。\n\n要是有人玩我就来开，等过完节再动手吧！每人做几样凑一包怎么样"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-steady",
+      "author": "guest-150063030d58ae50",
+      "createdAt": "2026-12-20T04:53:40.756Z",
+      "replyTo": "l0-20261220170525-60ea47b5-8f2ca5ed97f0",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "毛豆_8659"
+      },
+      "text": "就说现在有固定的床搭子了呗"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-8f2ca5ed97f0",
+      "author": "guest-40c319a8e88cec81",
+      "createdAt": "2026-12-20T04:51:38.756Z",
+      "replyTo": null,
+      "likes": 12,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "米粒_474"
+      },
+      "text": "你们谈恋爱会挨个通知吗 0[^▽^]\n\n我通知了，连平时只陪我打字解闷的我都说了。省得一到周末又来问我出不出去，我是真的懒得见，有几个就适合隔着屏幕聊聊\n好吧也想显摆一下\n\n有一个居然还得我换个地方敲他才理我，什么人啊！！！"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-fc3812bd00ae",
+      "author": "guest-ca6893d47a1d0df8",
+      "createdAt": "2026-12-20T04:07:06.447Z",
+      "replyTo": null,
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "ququ6265"
+      },
+      "text": "换下来的平板打算竖着搁冰箱旁边，做个常亮的看板。天气，日历，正在放的歌，下面还有一大块。\n我一天也没那么多事要记啊。放几档电台节目预告？还有什么好往上放的"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-fixed",
+      "author": "guest-49da8334b030764b",
+      "createdAt": "2026-12-20T01:45:46.011Z",
+      "replyTo": "l0-20261220170525-60ea47b5-6660050bb069",
+      "likes": 1,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "31320_0"
+      },
+      "text": "改好了"
+    },
+    {
+      "id": "l0-20261220170525-60ea47b5-6660050bb069",
+      "author": "guest-7c0e6fa5332874d8",
+      "createdAt": "2026-12-20T01:16:23.011Z",
+      "replyTo": null,
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "米粒_4407"
+      },
+      "text": "那个自己搭的读书站，选一段话，引用旁边怎么还跟了个转发到外站？不是说好只在站里传的吗"
+    },
     {
       "id": "l0-20261219170224-c15ae4cf-c7d1a56a0254",
       "author": "guest-9c87c728feb114c1",
@@ -40466,6 +40980,26 @@
     }
   ],
   "thumbnails": {
+    "posts/2026/12/l0-20261220170525-60ea47b5-a4f3c375627a/media/disc.webp": {
+      "src": "data/thumbnails/76d4b45d250e8bf45c466c3bde8d7fdbb4d3b3c67e36d8f9c526cd32302a8d40.webp",
+      "width": 256,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261220170525-60ea47b5-a8da946147d0/media/spots.webp": {
+      "src": "data/thumbnails/743616fe14b393eceedc74e6f588f5911160bb5643c20b8ab4d213e947b3b4f9.webp",
+      "width": 240,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261220170525-60ea47b5-a8da946147d0/media/seeds.webp": {
+      "src": "data/thumbnails/21869e6d69fbe8ee6212cff0184fef99539319ca34a8914fddf5d1394f1eb57d.webp",
+      "width": 320,
+      "height": 240
+    },
+    "posts/2026/12/l0-20261220170525-60ea47b5-f323b5e350c5/media/night.webp": {
+      "src": "data/thumbnails/e989f581a61ee315484deebb64c059444b307e80d1c0a70632f1537c144f1008.webp",
+      "width": 320,
+      "height": 180
+    },
     "posts/2026/12/l0-20261219170224-c15ae4cf-c7d1a56a0254/media/frame.webp": {
       "src": "data/thumbnails/7cf3c61cb06026f9c5a0f9e8763bb83eefef641c129b3e1cf272199ad177f6fd.webp",
       "width": 320,
