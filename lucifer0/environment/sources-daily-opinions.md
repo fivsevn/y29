@@ -107,13 +107,7 @@
 
 ### 讨论 3
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Trmnl … anyone tried it?  
-     
-   I have just bought a new iPad and good old AI suggested I turn the old one into a trmnl display.  
-     
-   I rather like this idea and have begun exploring how best to do this. As I’m not so busy the display will show the weather, calendar events, music, and maybe podcast, radio and tv recommendations. Any other suggestions?
+匿名摘要：有人想把闲置的平板改成家中常亮的信息板，向其他人征集适合放上去的日常提示。
 
 ### 讨论 4
 
@@ -638,19 +632,7 @@
 
 ### 讨论 27
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：\[KHD\] Resident Evil 5 mit Colin &amp; Janina  
-     
-   Moin,  
-     
-   das diesjährige Let’s Play über die Weihnachtszeit ist Resident Evil 5. Vorab aufgenommen erscheint es am 26.12. und am 29.12.  
-     
-   Letztes Jahr hatten Colin und Janina schon zusammen Visage gezockt zu Weihnachten. Wer das nicht mitbekommen hat, kann das hier nachholen:  
-     
-                 
-     
-   \[图片省略\]Screenshot 2026-12-19 222054768×646 38.2 KB
+匿名摘要：一个节目预告了两位创作者合做的游戏录像，也提到两人曾有过合作。
 
 ### 讨论 28
 
@@ -833,21 +815,7 @@
 
 ### 讨论 35
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Any interest in a Gilmore Girls swap?  
-     
-   Hi Friends\!  
-     
-   I am getting to the end of a binge watch of Gilmore Girls and thought I would gauge interest to see if anyone would want to join in on a themed swap? This show is constantly playing for me- as soon as it ends, episode one is restarted.  
-     
-   I would love to receive some Stars Hollow goodies and I would be willing to organize. I would think we would want to start this after the holidays, just to let the craziness die down a bit and maybe have it as a swap with multiple items?  
-     
-   Let me know\!
-
-2. **发言者 2**（回复第 1 条）：\[某参与者\] - tagging you for this one\!
-
-3. **发言者 3**（回复第 1 条）：Love Gilmore Girls. And yes\!
+匿名摘要：一位观众想组织以喜爱的故事为主题的手作交换，有其他观众回应愿意参加。
 
 ### 讨论 36
 
@@ -950,23 +918,7 @@
 
 ### 讨论 40
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：ASD-STE100 for a less verbose response from A.I  
-     
-   Maybe you have known this, but, prompt your a.i., to reply in "simplified technical English" \(ASD-STE100\) to get a very-understandable, controlled English language using 900 words and 53 rules.  
-     
-   Worldwide, aircraft maintenance manuals are written in "English" but must be understood by every mechanic, so the standard was created \(late '60s\) to aid in comprehension.  
-     
-   It's been a quiet week in Lake Botbegone.
-
-2. **发言者 2**（回复第 1 条）：Good tip. For Arduino troubleshooting, I would add: keep code, pin names and error messages unchanged, give numbered steps, and ask only one question at a time.
-
-3. **发言者 1**（回复第 1 条）：\[图片省略\] 发言者 1:  
-     
-   a quiet week  
-     
-   I spoke too soon.
+匿名摘要：有人分享如何让问答助手给出更简短的说明；回复建议保留必要细节，并把询问拆开。
 
 ### 讨论 41
 
@@ -1086,52 +1038,11 @@
 
 ### 讨论 44
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Share to "X" as suggestion  
-     
-   Discuss  
-   in Forum a marked Text can be quoted or shared. share to “X” as suggestion? as far as i understand YunoHost, that is not intended, or?
-
-2. **发言者 2**（回复第 1 条）：It’s fixed
+匿名摘要：有读者发现论坛页面出现了不符合预期的操作入口，后来有人答复已处理。
 
 ### 讨论 45
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：\[閒聊\] 之前的工具人  
-     
-   如題  因為這陣子交到男朋友  
-     
-   我就去跟以前所有的純聊天工具人跟各種工具人講  
-     
-   主要是希望有的不要一北上就問我有沒有空  
-     
-   有的是完全懶的見面  只想線上聊天  
-     
-   講說有對象要擋約就很方便  
-     
-   然後也有一點想炫耀的意思  
-     
-   不過有一個tg都不回  敲了line才回  
-     
-   太扯了\!\!\!\!\!\!  
-     
-   總之大家交到對象會昭告天下嗎^○^  跟所有tool man say goodbye\!\!
-
-2. **发言者 2**（回复第 1 条）：你就說有固砲就好了
-
-3. **发言者 1**（回复第 1 条）：才不是勒==
-
-4. **发言者 2**（回复第 1 条）：原來還沒固定……
-
-5. **发言者 1**（回复第 1 条）：不是他是我男友 才不是啥固砲的
-
-6. **发言者 1**（回复第 1 条）：太沒禮貌了\!\!\!\!
-
-7. **发言者 1**（回复第 1 条）：我不約跑因為會暈船 暈船下去就完了
-
-8. **发言者 3**（回复第 1 条）：恭喜獲得如意郎君
+匿名摘要：有人聊起如何跟朋友说自己开始恋爱，以及玩笑和认真回应之间的落差。
 
 ### 讨论 46
 
