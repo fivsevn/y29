@@ -55,53 +55,11 @@
 
 ### 讨论 1
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Please delete topic 148178 \(NoEscape 2.0\)  
-     
-   Hello moderators,  
-     
-   Please delete topic 148178 in Communities → Україна \(Ukraine\): NoEscape 2.0 — публічна карта судових справ про перетинання кордону  
-     
-   I am the author \(发言者 1\). The topic has replies, so I cannot delete it myself, and the first post is past the edit window. The content is outdated and I would like the thread removed.  
-     
-   Thank you.
+匿名摘要：一位发言者想请版务撤回自己早先的帖子。帖子已有回复，不能自行删除。
 
 ### 讨论 2
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：不知道放哪里就放中医吧  
-     
-   总之这是一个记录兼分享贴，记录了什么别管\(　ﾟ 3ﾟ\)  
-     
-   61236653
-
-2. **发言者 1**：61498429
-
-3. **发言者 1**：61467240  
-     
-   还是带个图吧不然容易忘
-
-4. **发言者 1**（回复第 1 条）：\[引用第 1 条\]
-
-5. **发言者 1**（回复第 2 条）：\[引用第 2 条\]
-
-6. **发言者 1**：1060376
-
-7. **发言者 1**（回复第 6 条）：\[引用第 6 条\]  
-     
-   错了错了是61060376 ᕕ\( ﾟ∀。\)ᕗ
-
-8. **发言者 1**：61058996
-
-9. **发言者 2**：ARG？  
-     
-   总之先 jmjp
-
-10. **发言者 1**：61224492
-
-11. **发言者 3**：ᕕ\( ﾟ∀。\)ᕗ盲猜一个神秘数字
+匿名摘要：有人把论坛帖子当便签，陆续补记条目。旁观者没看懂，以为是在出谜题。
 
 ### 讨论 3
 
@@ -161,127 +119,15 @@
 
 ### 讨论 5
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Morriton Manor Watchparty 🎩  
-     
-   Zum connecten mit Bohnen in deiner Nähe für das heutige Morriton Manor Finale. :tophat:
-
-2. **发言者 1**（回复第 1 条）：Ich dachte es könnte evtl nett sein, für das heutige Morriton Manor Finale sich mit Bohnen aus der Nähe zu connecten, und dachte um das Main Thema nicht zuzuspammen mache ich ein eigenes Thema hierzu auf :slight\_smile:  
-     
-   Da ich keine Bohnen in Wien kenne, freue ich mich über neue Kontakte, vielleicht ergibt sich ja eine Watchparty :slight\_smile:
+匿名摘要：一位观众想找住得近的人一起看节目收官，另开一帖以免打断原来的讨论。
 
 ### 讨论 6
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：How does IDE choose key parameters  
-     
-   When one opens a sketch, how does the IDE choose the board, port, and 'USB CDC on Boot' values? I use several sketches a day, a mix of ESP32-C3 and ESP32-S3. So the board varies, the ports vary, and the USB CDC also varies. The IDE seems to choose those three parameters in an incomprehensible way : some sketches are always correct, some always wrong, and some a mixture. Can someone please explain?  
-     
-   And why are those values not stored per sketch so that they are always right?
-
-2. **发言者 2**（回复第 1 条）：Espressif's ESP32 board package contains the default values \(for each ESP32 based board\); that is what is used by the IDE. Once you change a setting \(e.g. the "USB CDC On Boot"\) that setting is changed for the sketch where you made the change; other sketches are not affected; so I'm not sure why your system would not remember it.
-
-3. **发言者 3**（回复第 2 条）：\[图片省略\] 发言者 2:  
-     
-   that setting is changed for the sketch where you made the change; other sketches are not affected;  
-     
-   Are you saying that these settings stored on a sketch by sketch basis ?
-
-4. **发言者 3**（引用未收录发言）：Have you any idea where they are stored ?
-
-5. **发言者 2**（回复第 4 条）：I think \(on a Windows system\) C:\\Users\\yourUsername\\AppData\\Roaming\\arduino-ide\\Local Storage\\leveldb. Check the ldb files; a text editor should do although you will see some crap.
-
-6. **发言者 2**（回复第 4 条）：The second sketch mentioned above was called test2. Using a hex editor I could find this  
-     
-   \[图片省略\]image657×416 86.7 KB  
-     
-   Note the Disabl  
-     
-   With a text-editor you could search for esp32\_settings to start your adventure :smiley:
-
-7. **发言者 1**（回复第 6 条）：Thanks for the reponses but the statement that these are stored on a sketch-by-sketch basis goes against my experience.  At the moment I'm too busy to do any proper testing but I shall try to return to this once the holidays are over.
+匿名摘要：有人轮流打开几份工程，发现设备选项不总按预想恢复。大家对设置到底由哪个层级记住有不同看法。
 
 ### 讨论 7
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：The Canal House - Fujifilm Pro 400H Film Negative  
-     
-   I’m trying to work out how to use negadoctor, but the colours seem off to me, unless it’s my monitor… Just want to see how other people will edit this.  
-     
-   \[图片省略\]img65157×5157 14.8 MB  
-     
-   img6.tif \(99.8 MB\)  
-     
-   img6.tiff.xmp \(9.7 KB\)  
-     
-   \(can’t upload TIFF file with two F’s. so hopefully renaming the extension to one works…\)  
-     
-   Shot with a Yashica Mat-124G, with Fujifilm Pro 400H film. Scanned with an Epson V600 Photo, using Epson Scan 2 \(Flatpak\).  
-     
-   This file is licensed Creative Commons, By-Attribution, Share-Alike.
-
-2. **发言者 2**（回复第 1 条）：The best I could do. negadoctor, only  
-     
-   \[图片省略\]img61980×1980 930 KB  
-     
-   img6.tif.xmp \(3.7 KB\)
-
-3. **发言者 1**（引用未收录发言）：Oh, I like that… I was doing too much, haha
-
-4. **发言者 3**（回复第 1 条）：\[图片省略\]img6 \(1\)1499×1486 367 KB  
-     
-   img6 \(1\).tif.xmp \(10.8 KB\)  
-     
-   I’m not very good with negadoctor, but I hope you like the result anyway. I used some other modules to enhance the image colors and contrast.
-
-5. **发言者 4**（回复第 1 条）：Not well-versed in negadoctor, but I tried inverting curves and white balance with greycard and came up with this:  
-     
-   \[图片省略\]img62048×2048 432 KB  
-     
-   img6.tif.gcd \(402.2 KB\) \[greycard 0.14.1\]
-
-6. **发言者 5**（回复第 1 条）：Nothing fancy. I tried to preserve the overcast conditions. I used Negadoctor and instance of Shadows and Highlights to get a touch more detail in the sky  
-     
-   edit: Oh and crop and framing modules if that wasnt obvious.  
-     
-   \[图片省略\]img61073×1080 462 KB  
-     
-   img6\_01.tif.xmp \(5.1 KB\)
-
-7. **发言者 6**（回复第 1 条）：Edited with Ansel.  
-     
-   My first attempt with Negadoctor  
-     
-   \[图片省略\]img62048×2048 2 MB  
-     
-   img6.tif.xmp \(7,8 KB\)
-
-8. **发言者 7**（回复第 1 条）：My version. Edited with Ansel. I wanted to retain that old-photo effect by leaving the grain in and keeping that low-contrast ‘feel’.  
-     
-   \[图片省略\]img61817×1800 4.26 MB  
-     
-   img6.tif.xmp \(40.5 KB\)
-
-9. **发言者 8**（回复第 1 条）：One try with negodoctor. I find easier to work with REC2020 as input profil \(maybe a little greenish\)  
-     
-   img6.tif.xmp \(12.5 KB\)  
-     
-   \[图片省略\]img6-work2250×2220 3.67 MB  
-     
-   Another with negpy, much quicker \(one click to ajust grade\)  
-     
-   \[图片省略\]img6\_negpy5254×5254 5.29 MB
-
-10. **发言者 1**（回复第 1 条）：Decided to try the new Negs version by \[某参与者\]  
-     
-   This is with “Your negative read as Fujifilm Pro 400H” and “Fujifilm Crystal Archive Type II” paper.  
-     
-   \[图片省略\]img6\_fujifilm\_pro\_400h2048×2048 1.23 MB
-
-11. **发言者 9**（回复第 4 条）：Never heard of Negadoctor, but your result came out awesome, imo.   :slight\_smile:
+匿名摘要：有人觉得扫描底片的颜色不对，请大家拿同一张照片试调。有人把颜色调得接近肉眼所见，也有人喜欢旧照片的颗粒和暗部。
 
 ### 讨论 8
 
@@ -422,21 +268,7 @@
 
 ### 讨论 16
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：喜欢看女孩子吃另一个女孩子的嘴子或者牛子
-
-2. **发言者 2**：扶她进来
-
-3. **发言者 3**：轻百
-
-4. **发言者 4**：没有扣到喷，鉴定为轻百
-
-5. **发言者 1**：喜欢开玩笑地说“我讨厌你”的女孩子  
-     
-   别的女孩子对她说这句话会很崩溃  
-     
-   为了弥补，来嗦对方的牛子吧
+匿名摘要：有人聊到虚构角色把反话当作日常玩笑，以及听见同样的话从对方嘴里说出来会是什么反应。
 
 ### 讨论 17
 
@@ -620,31 +452,7 @@
 
 ### 讨论 24
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Unity Star won't rip CDs - again\!  
-     
-   This topic was previously discussed over summer 2026 and closed after a firmware update fixed the issue - apparently\!  
-     
-   However, today I found that I once again got the ‘CD has no tracks’ error message on trying to rip. Also, as before, the attached storage drive does not accept transfers of downloaded music files. Both of these were fine about 2 weeks ago.  
-     
-   I’ve jumped back on here to see if anyone else who previously had the problem has experienced a recurrence? I have of course flagged it up to NAIM via a reply to my previous emails to them when the problem last appeared.
-
-2. **发言者 2**（回复第 1 条）：发言者 1 Msybe it’s time to replace that component?
-
-3. **发言者 2**（回复第 1 条）：发言者 1 Do you have a tech who can visit you?
-
-4. **发言者 3**（引用未收录发言）：If you send it to Naim it will have to be returned via a dealer, so either way you may need to find one. You could contact Naim support for advice to see if there’s anything you can do yourself first.
-
-5. **发言者 1**（回复第 1 条）：Good thought, but it’s a 2TB drive and not even 25% full yet\! I’ll probably try the power down / reset procedure but it didn’t do anything last time. Probably NAIM will suggest it tho\!
-
-6. **发言者 4**（回复第 5 条）：Try the power down and leave it overnight before firing it up again.  I have witnessed the benefits of letting all the components fully discharge working wonders.
-
-7. **发言者 1**（回复第 6 条）：I’ll do that, it can’t hurt to try\!
-
-8. **发言者 4**（回复第 1 条）：The other thing to try is go into the Naim app and rebuild the music database.  It’s a bit like a Naim defragmentation and this has helped with minor glitches in playback on my Uniti Core in the past.  This can take a while and might best be done just before you go to bed.
-
-9. **发言者 1**（回复第 8 条）：Overnight powering down didn’t affect anything, but definitely worth trying for elimination. I’m reluctant to rebuild the database as it looks like it might change the metadata on stored CDs, not sure it is likely to be this because I had to rebuild it from scratch after the firmware update, and that’s only September \(I think\).
+匿名摘要：一件家用设备此前修好过，后来又有功能失灵。有人建议同时排查外接设备和软件，机主不想为了试一个办法把整理过的内容全部重来。
 
 ### 讨论 25
 
@@ -718,41 +526,7 @@
 
 ### 讨论 28
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：久闻身边的肌佬一直讲鸡胸肉多难吃多难吃，今日一尝  
-     
-   我草，好几吧难吃
-
-2. **发言者 2**：难道坏几把就好吃了吗
-
-3. **发言者 3**：真难吃吗？让我尝尝好几把\|∀ﾟ
-
-4. **发言者 4**：凉拌鸡胸肉还是很可吃的
-
-5. **发言者 5**：\( ｣ﾟДﾟ\)｣＜ifT吃肌肉佬的好几把了啊！
-
-6. **发言者 6**：加入辣椒  
-     
-   加入陈醋  
-     
-   加入料酒  
-     
-   σ\( ᑒ \)
-
-7. **发言者 7**：对鸡胸肉使用破壁机，然后饮用！！！
-
-8. **发言者 8**：裹上蛋液淀粉面包糠入锅炸至金黄酥脆\( \`д´\)
-
-9. **发言者 9**（回复第 8 条）：\[引用第 8 条\]  
-     
-   \( \`д´\)这是基佬能吃的吗
-
-10. **发言者 10**：做咖喱时最喜欢用鸡胸肉
-
-11. **发言者 11**（引用未收录发言）：\[引用未收录发言\]  
-     
-   肥哥注意保护个人隐私，肚皮都露出来了⊂彡☆\)\)∀\`\)
+匿名摘要：有人尝了一口朋友总嫌难吃的东西，发现抱怨一点也没夸张。楼里很快从互相揶揄变成了交流做法。
 
 ### 讨论 29
 
@@ -1007,41 +781,11 @@
 
 ### 讨论 40
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：\(´ﾟДﾟ\`\)图转群，说是有人捡到了两盒吗啡，是不是马上能看到一院领导被开除了
-
-2. **发言者 1**：分享图片
-
-3. **发言者 2**：谁家的乌纱帽掉地上了\(　ﾟ 3ﾟ\)
-
-4. **发言者 3**：有无神族
-
-5. **发言者 4**：里面还有用过的，这下出大事了\(\`ゥ´ \)，po速速跟进，我要看后续
-
-6. **发言者 5**：会不会是药品掉了\( ﾟ∀。\)
-
-7. **发言者 6**：感觉很要命，字面意义的和引申义都是
-
-8. **发言者 7**：\(´ﾟДﾟ\`\)
-
-9. **发言者 8**：感觉有人要完几把蛋了
-
-10. **发言者 9**：盒武器
-
-11. **发言者 10**：onp\( ﾟ∀。\)这玩意还能成盒丢失的
+匿名摘要：有人转述未经核实的群聊消息，楼里有人接着猜测，也有人提醒还有其他解释。
 
 ### 讨论 41
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：比如这些  
-   \[链接隐去\]  
-   \[链接隐去\]  
-   \[链接隐去\]  
-   \[链接隐去\]  
-   \[链接隐去\]  
-   最近申请了一个美国公司，想把之前运营的平台做成 App 上架到国区 App Store
+匿名摘要：有人在考虑把自己维护的线上服务做成手机应用，发帖征询看法。
 
 ### 讨论 42
 
