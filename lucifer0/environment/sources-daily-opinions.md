@@ -314,15 +314,7 @@
 
 ### 讨论 13
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：To professional mappers who want a painstakingly hard task \(OHM\)  
-     
-   hello as in the title this is for open historical map NOT open street map. if you don’t want an OHM project don’t read further. as you may know I map for Portland and Gresham mainly my neighborhood and downtown, but I also map on OHM and ivyclaw has been helping me map Portland on OHM. but there’s a problem… she mapped all the roads with no names and off centered. so, my job for anyone reading this is to fix or at least try to fix the roads as it would help a lot. thanks. and also, no disrespect for ivyclaw there doing better at mapping now :heart:. last thing my email is temporarily not available because I got a new laptop so I will check back manually I may respond slower than I normally do.
-
-2. **发言者 2**（回复第 1 条）：You may try your luck over at \[链接隐去\]
-
-3. **发言者 3**（回复第 1 条）：A link to where/what you’re talking about would help.
+匿名摘要：有人发现协作整理的地图有几段需要校正，想找人分担。回帖者询问从哪里能看到待改的部分。
 
 ### 讨论 14
 
@@ -342,13 +334,7 @@
 
 ### 讨论 15
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Hello from Madrid, Spain  
-     
-   Hi everyone, I'm 发言者 1. I'm just one person, I love automation and video games, and I build inventions.  
-     
-   I'm new here, so I wanted to say hi. Looking forward to learning from your projects.
+匿名摘要：一位新成员来打招呼，说自己喜欢游戏和动手做东西，想先看看大家的项目。
 
 ### 讨论 16
 
@@ -439,19 +425,7 @@
 
 ### 讨论 18
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Happy Winter Salstice\! a day late. Made with Blender 5.3 Light Accumulation Node  
-     
-   \[图片省略\]Screenshot\_20261222\_160724\_VLC1080×1079 270 KB  
-     
-       
-       \[图片省略\]  
-       
-     
-   Made about a month ago - waited for the winter solstice - misted it by a day.  
-     
-   I’ve managed to combine Surface Stable Fractal Dithering with the Light Accumulation node, which makes coloured lights in this line-drawing style much easier.
+匿名摘要：有人分享一张应季制作的图，也提到自己试过不同的线条与光照处理。
 
 ### 讨论 19
 
@@ -558,27 +532,7 @@
 
 ### 讨论 23
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：How do you break down long Japanese sentences?  
-     
-   Hi everyone\! I’m studying at around N3 level, and long Japanese sentences still slow me down more than anything else.  
-     
-   My current approach is to find the main predicate at the end first, then work backwards and mark the particles — は、が、を、に、で — and split the sentence at 、 and connectors like て、けど、ので and から. That helps me see which clause modifies what, but I still get lost when there are nested relative clauses modifying a noun.  
-     
-   How do you break down a long sentence when you read? Do you read it once for the gist and then parse it piece by piece, or do you chunk it as you go? Are there any routines or checks that helped you get faster at spotting the structure?  
-     
-   I’d love to hear how others approach this, especially if you have a favourite example sentence you like to practise with.
-
-2. **发言者 2**（回复第 1 条）：\[图片省略\] 发言者 1:  
-     
-   then work backwards and mark the particles  
-     
-   Using this method will make it harder for you to advance in the language later.  
-     
-   just read each chunk of the sentence carefully \(as you said dividing by the particles\), and build the meaning as you read, as is the natural way of the language.
-
-3. **发言者 3**（回复第 1 条）：Read the whole sentence. If it wasn’t confusing, keep reading. If it was confusing, what part was confusing? try to re-parse it. If it takes more than a few seconds and you can’t think of a clear thing to parse and look up questions for just keep reading so you don’t lose time that could be spent on more input. More input is almost always the answer. Your brain will figure it out eventually.
+匿名摘要：一位日语学习者读到层层嵌套的长句会迷路。有人先找主干，有人边读边把读懂的小段连起来。
 
 ### 讨论 24
 
@@ -734,26 +688,7 @@
 
 ### 讨论 32
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：某社区: Best Book Read in 2026?  
-     
-   As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another "best book" thread :\)
-
-2. **发言者 2**（回复第 1 条）：For me its not a single book, its the practice of reading before bed on an e-ink kindle in dark mode until sleepy and the ability to just close the kindle and drift off. No blue screen, no internet, no doomscrolling. Its helpful to find books that don't have to be terribly great, don't have to pull you in but are entertaining to you in some way.
-
-3. **发言者 1**（回复第 2 条）：I have been doing this for about a decade. I rarely skip a night but notice that my sleep is worse when I do \(or at least I have a harder time falling asleep\). Definitely recommend the same :\)
-
-4. **发言者 3**（回复第 1 条）："Fate is the Hunter" by Ernest Gann. Not a new book by any means, but it was spectacular and immaculately written. Like, it was striking how good it was.
-
-5. **发言者 4**（回复第 1 条）：“Exit Party” — not even close.  
-   I recently finished reading it a second time — better than the first. I’m going to wait a few months, then do it yet again.
-
-6. **发言者 4**（回复第 2 条）：I do exactly this except not in dark mode — if I used that I’d never finish a page\!
-
-7. **发言者 5**（回复第 1 条）：I can’t recommend a single book, but I got into the Bosch detective series \(both books and the TV show\) and I like both. A bit pulpy and nothing too extraordinary, but solid and intelligent stories and writing.
-
-8. **发言者 6**（回复第 1 条）："Crone" by Keith Rosson.  A fantastic horror novel, highly recommended\!
+匿名摘要：节前有人请大家推荐读过的书。有人提起喜欢的作品，也有人说起自己睡前翻书的习惯。
 
 ### 讨论 33
 
@@ -991,9 +926,7 @@
 
 ### 讨论 43
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：某社区: AI Chess Championship Qualifier Results
+匿名摘要：有人转告一场程序对弈活动的预选结果已经公布。
 
 ### 讨论 44
 
