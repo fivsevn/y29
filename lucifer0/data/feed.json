@@ -14838,9 +14838,390 @@
       "kind": "guest",
       "sourceWork": "",
       "inFollowing": false
+    },
+    {
+      "id": "guest-bd11b046fa790b32",
+      "handle": "guest_95a79d51b1435cd7bcfb",
+      "name": "耳朵_7823",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-79589ac564ae344a",
+      "handle": "guest_9bc45b2a61083ea773ac",
+      "name": "aya__89",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-e002c7c8c9169321",
+      "handle": "guest_e196a3507a3ab87343ba",
+      "name": "人间散步9487",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-2e17e6533af9c299",
+      "handle": "guest_76b0fc6ac9d86564bbb7",
+      "name": "耳朵3535",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-f1dd003a1b0bb016",
+      "handle": "guest_de5fb7c05180f96cf23e",
+      "name": "7947林檎",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-2a16116a0b6158da",
+      "handle": "guest_c152926dc44aabd72294",
+      "name": "7511nana6",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-b9ac73b78be6242f",
+      "handle": "guest_0c32471d5dee7148d633",
+      "name": "一杯水1673",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-90e1746210965319",
+      "handle": "guest_4d44710d61102140b2b0",
+      "name": "K2_537",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-455bf8e2ea53160c",
+      "handle": "guest_9c6adb00f949ab82a14a",
+      "name": "乌米7013",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-fe959684a9f20b61",
+      "handle": "guest_42bf937884fa1f1a5e8b",
+      "name": "一一_822",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
     }
   ],
   "posts": [
+    {
+      "id": "l0-20261222170141-29dad9dc-bruise",
+      "author": "guest-79589ac564ae344a",
+      "createdAt": "2026-12-22T16:45:06.994Z",
+      "replyTo": "l0-20261222170141-29dad9dc-dot",
+      "likes": 4,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261222170141-29dad9dc-30eebbb58b49/media/quote.webp",
+          "alt": "站内回复截图，求链接的那句话里选中了“她那条”三个字。"
+        },
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/speechless.webp",
+          "alt": "L0抬眼向上看，嘴边有一团呼气线。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "aya__89"
+      },
+      "text": "我要看她怎么穿的啊大姐"
+    },
+    {
+      "id": "l0-20261222170141-29dad9dc-dot",
+      "author": "visitor-chi-upper",
+      "createdAt": "2026-12-22T16:44:44.994Z",
+      "replyTo": "l0-20261222170141-29dad9dc-spot",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261222170141-29dad9dc-30eebbb58b49/media/violets.webp",
+          "alt": "蓝床单上搭着一双米白卷边袜，紫色小花的边缘晕开了。"
+        }
+      ],
+      "text": "不给！！！\n你拿我这双去搜"
+    },
+    {
+      "id": "l0-20261222170141-29dad9dc-5ea72fe3dc42",
+      "author": "visitor-chi-upper",
+      "createdAt": "2026-12-22T16:43:55.994Z",
+      "replyTo": null,
+      "likes": 15,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261222170141-29dad9dc-5ea72fe3dc42/media/winter.webp",
+          "alt": "深蓝色的山丘上，红日落在一大一小两座网格天线旁。"
+        }
+      ],
+      "text": "我的冬至壁纸！！！\n存了好久专门等冬至换\n换完一看十二点四十了，气死我了\n\n最喜欢远处那个小锅"
+    },
+    {
+      "id": "l0-20261222170141-29dad9dc-a29654c6b378",
+      "author": "visitor-sigma-upper",
+      "createdAt": "2026-12-22T12:47:20.334Z",
+      "replyTo": null,
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "text": "发语音能离麦远点吗，风都吹我耳朵里了"
+    },
+    {
+      "id": "l0-20261222170141-29dad9dc-where",
+      "author": "guest-2e17e6533af9c299",
+      "createdAt": "2026-12-22T11:31:21.897Z",
+      "replyTo": "l0-20261222170141-29dad9dc-5fb129ba5ce2",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "耳朵3535"
+      },
+      "text": "找个本地晒老照片的群试试"
+    },
+    {
+      "id": "l0-20261222170141-29dad9dc-link",
+      "author": "guest-e002c7c8c9169321",
+      "createdAt": "2026-12-22T11:29:49.897Z",
+      "replyTo": "l0-20261222170141-29dad9dc-5fb129ba5ce2",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "人间散步9487"
+      },
+      "text": "图呢？哪座桥啊，拿什么给你认"
+    },
+    {
+      "id": "l0-20261222170141-29dad9dc-5fb129ba5ce2",
+      "author": "visitor-sigma-upper",
+      "createdAt": "2026-12-22T11:28:46.897Z",
+      "replyTo": null,
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "text": "有零友愿意帮忙认路吗？我想把以前玩板的地方都标出来。\n\n一打开地图我服了，几十张照片全扎在桥上。光我认出来的就有几个地方隔了两三站，路名也没写，挪了半天才挪掉几个。\n\n没说传照片的人啊，人家帮着扫了一晚上 0[·_·]b"
+    },
+    {
+      "id": "l0-20261222170141-29dad9dc-read",
+      "author": "guest-2a16116a0b6158da",
+      "createdAt": "2026-12-22T10:26:08.151Z",
+      "replyTo": "l0-20261222170141-29dad9dc-c2cb5fcaf18d",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "7511nana6"
+      },
+      "text": "倒回去这个毛病赶紧改，句子再长点你又得从头来一遍。碰到助词就停一下，前面能读懂一截算一截，往下接。"
+    },
+    {
+      "id": "l0-20261222170141-29dad9dc-chunk",
+      "author": "visitor-psi",
+      "createdAt": "2026-12-22T10:18:41.151Z",
+      "replyTo": "l0-20261222170141-29dad9dc-c2cb5fcaf18d",
+      "likes": 1,
+      "canon": "derivative",
+      "media": [],
+      "text": "我就从头看，哪儿不懂再倒回去，你往后看说不定人家又做了一遍呢。反复抠那一句烦都烦死了"
+    },
+    {
+      "id": "l0-20261222170141-29dad9dc-c2cb5fcaf18d",
+      "author": "visitor-sigma-upper",
+      "createdAt": "2026-12-22T10:09:35.151Z",
+      "replyTo": null,
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "text": "看日文的滑板教程我一般先瞄最后，看他到底叫我干吗，再回去找前脚后脚。\n\n最烦的是读到一个“脚”，发现前面那一大串全是说这只脚的。读完我连哪只脚都忘了。\n\n你们看长句也往回倒吗？还是顺着看一遍就懂了"
+    },
+    {
+      "id": "l0-20261222170141-29dad9dc-6bd3a73448ea",
+      "author": "guest-f1dd003a1b0bb016",
+      "createdAt": "2026-12-22T07:10:23.608Z",
+      "replyTo": null,
+      "likes": 1,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "7947林檎"
+      },
+      "text": "电脑下棋那个预选赛出成绩了"
+    },
+    {
+      "id": "l0-20261222170141-29dad9dc-second",
+      "author": "guest-fe959684a9f20b61",
+      "createdAt": "2026-12-22T01:48:33.785Z",
+      "replyTo": "l0-20261222170141-29dad9dc-eb18acfe9f63",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "一一_822"
+      },
+      "text": "《长日将尽》。看完又从头看了一遍，第二遍更好看。打算放几个月再看。"
+    },
+    {
+      "id": "l0-20261222170141-29dad9dc-novel",
+      "author": "baiyanyan",
+      "createdAt": "2026-12-22T00:28:40.785Z",
+      "replyTo": "l0-20261222170141-29dad9dc-eb18acfe9f63",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "text": "《蝴蝶梦》。我喜欢那个书名差不多占了半面封皮的版本。"
+    },
+    {
+      "id": "l0-20261222170141-29dad9dc-page",
+      "author": "guest-455bf8e2ea53160c",
+      "createdAt": "2026-12-22T00:02:25.785Z",
+      "replyTo": "l0-20261222170141-29dad9dc-bed",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "乌米7013"
+      },
+      "text": "我也睡前看，就是受不了黑底。开那个我一页都看不完"
+    },
+    {
+      "id": "l0-20261222170141-29dad9dc-bed",
+      "author": "guest-90e1746210965319",
+      "createdAt": "2026-12-22T00:00:11.785Z",
+      "replyTo": "l0-20261222170141-29dad9dc-eb18acfe9f63",
+      "likes": 8,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "K2_537"
+      },
+      "text": "一本也挑不出。我现在就爱躺下看点不怎么好看的，太好看的不行，关了还在想。\n阅读器开成黑底，看困了把盖子一合。以前刷手机，碰见个讨厌的人还要点进去看他都说过些什么，越看越气。"
+    },
+    {
+      "id": "l0-20261222170141-29dad9dc-eb18acfe9f63",
+      "author": "guest-b9ac73b78be6242f",
+      "createdAt": "2026-12-21T23:59:08.785Z",
+      "replyTo": null,
+      "likes": 7,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/wait.webp",
+          "alt": "L0蹲着，双手托住脸，尾巴向一侧弯起。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "一杯水1673"
+      },
+      "text": "今年你们最喜欢哪本书？\n放假打算去借几本"
+    },
+    {
+      "id": "l0-20261222170141-29dad9dc-spot",
+      "author": "guest-79589ac564ae344a",
+      "createdAt": "2026-12-21T23:28:22.667Z",
+      "replyTo": "l0-20261222170141-29dad9dc-30eebbb58b49",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/wait.webp",
+          "alt": "L0蹲着，双手托住脸，尾巴向一侧弯起。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "aya__89"
+      },
+      "text": "那她那条的链接呢"
+    },
+    {
+      "id": "l0-20261222170141-29dad9dc-30eebbb58b49",
+      "author": "visitor-chi-upper",
+      "createdAt": "2026-12-21T23:14:41.667Z",
+      "replyTo": null,
+      "likes": 12,
+      "canon": "derivative",
+      "media": [],
+      "text": "她穿那双袜子底下全在问链接\n我穿的时候你们问我腿上磕哪了？？"
+    },
+    {
+      "id": "l0-20261222170141-29dad9dc-2c3b867409cc",
+      "author": "guest-bd11b046fa790b32",
+      "createdAt": "2026-12-21T18:22:59.198Z",
+      "replyTo": null,
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "耳朵_7823"
+      },
+      "text": "零友们好，刚来。平时打游戏，喜欢自己捣鼓点小机关，先来看看大家都做了些什么。"
+    },
     {
       "id": "l0-20261221170504-7fc6e795-names",
       "author": "guest-ee53ebe717201de8",
@@ -41497,6 +41878,21 @@
     }
   ],
   "thumbnails": {
+    "posts/2026/12/l0-20261222170141-29dad9dc-30eebbb58b49/media/quote.webp": {
+      "src": "data/thumbnails/d22b75b7a437280671bd975dfa870c7939dfcadba2336e3ed25f4201c78ef1e6.webp",
+      "width": 320,
+      "height": 187
+    },
+    "posts/2026/12/l0-20261222170141-29dad9dc-30eebbb58b49/media/violets.webp": {
+      "src": "data/thumbnails/0072afc158762283f34cf7a31af0cacd78d0fa8bb36932c7f1b58c635d202f9a.webp",
+      "width": 240,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261222170141-29dad9dc-5ea72fe3dc42/media/winter.webp": {
+      "src": "data/thumbnails/c1c1f5c3b53a63903314d2ac2c8d5fac0d83d6210424d7790dc8e18c3004b99b.webp",
+      "width": 320,
+      "height": 320
+    },
     "posts/2026/12/l0-20261221170504-7fc6e795-ad070088fc1f/media/grey.webp": {
       "src": "data/thumbnails/1444df00b6bcb551acaf3565d075e0b12062f95fcddad37d89c3e2eb91b3e554.webp",
       "width": 320,
