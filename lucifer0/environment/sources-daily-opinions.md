@@ -61,17 +61,7 @@
 
 ### 讨论 2
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Suppressed  
-     
-   \[图片省略\]4960×1348 1.93 MB
-
-2. **发言者 2**（回复第 1 条）：this looks sick. immediately reminded me of that scene from Cyberpunk Edgerunners 2 with Capri being on top of those display stacks/tower? I don’t know what you call them, but anyhow, I really like it :ok\_hand:
-
-3. **发言者 1**（回复第 2 条）：Thanks, That’s exactly what inspired me\!
-
-4. **发言者 2**（回复第 3 条）：hahah, talk about coincidence :grinning\_face\_with\_smiling\_eyes:yeah, I saw your render and I was like “I’ve seen this before..”. great work\!
+匿名摘要：有人发了一张横幅作品，回帖的人说起自己熟悉的画面，作者也来聊创作缘由。
 
 ### 讨论 3
 
@@ -290,27 +280,7 @@
 
 ### 讨论 11
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：What is this stitch?  
-     
-   I knitted a scarf with this  
-     
-   Pattern over 50 years ago, and I want to make another one like it. I can’t find the pattern. Is there someone who can see how I did it?  It’s the front and back on the picture. Thank you\!
-
-2. **发言者 1**（回复第 1 条）：The pictures didn’t upload.  
-     
-   \[图片省略\]image3024×4032 812 KB  
-     
-   \[图片省略\]image3024×4032 1.05 MB
-
-3. **发言者 1**（引用未收录发言）：Thanks so much\! I am so glad you were able to help\! Have a blessed Christmas\!  
-     
-   Cora
-
-4. **发言者 2**（回复第 3 条）：Glad to help where I can.  
-     
-   You have a great xmas too.
+匿名摘要：有人想辨认旧织物的针法，第一次没带上图，随后补发。
 
 ### 讨论 12
 
@@ -803,19 +773,7 @@
 
 ### 讨论 30
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Glitching lights with godot 3D  
-     
-   Godot Version  
-   Version 4.8  
-     
-   Question  
-   Having troubles with 3d spotlights in godot. At first I made them in blender and modified them but they started glitching, so I deleted them and tried building them from scratch with adding many omnilight nodes. These also started glitching \(and I couldn’t figure out how to expand their radius\) Anyways, is this because I added to many lights? I feel like it shouldn’t be a limitation at this level. I’m using the compatibility renderer.  
-     
-   \[图片省略\]
-
-2. **发言者 1**（引用未收录发言）：Thank you\! Since I was mirroring the object I went past the limit of 8 even though there were only 6 per side since it counted as one mesh
+匿名摘要：有人在三维场景里遇到灯光显示异常，换过灯的种类仍没好。
 
 ### 讨论 31
 
@@ -995,17 +953,7 @@
 
 ### 讨论 39
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：以前上学时还蛮喜欢扫雷的，借参加「iuiu 48h AI Multiplayer Game Jam」的契机，做了一款多人联机的扫雷游戏「\[Babel Sweeper\]\(\[链接隐去\]  
-     
-   之所以叫这个名字，是因为它像在建造巴别塔。随着难度不断升高，整个雷区会越来越大，直到单个人难以完成的程度。  
-     
-   初衷是希望大家共同协作，一起把雷区扫光，但任何一个人的失误，也都会造成失败。协作也好，背叛也罢，一切由大家来书写。  
-     
-   如果一周内没有完成，整个游戏将会重置；如果完成了最终局，整个页面将永久保留，记住参与过这个创举的每个人。  
-     
-   希望大家喜欢。
+匿名摘要：有人分享了一个让几个人共同完成任务的游戏。
 
 ### 讨论 40
 
@@ -1069,41 +1017,7 @@
 
 ### 讨论 43
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Why a 5 V sensor can fail on a 3.3 V Arduino even if it powers up  
-     
-   A 5 V sensor that lights up on a 3.3 V board is not proof that the interface is safe or reliable.  
-     
-   These are the checks I do before I call the hookup done:  
-     
-   Supply pin. Read the sensor datasheet for VCC min/max. Some modules have a regulator and accept 5 V. The bare IC often does not.  
-     
-   Logic levels. A 5 V output can exceed the absolute maximum of a 3.3 V GPIO. A 3.3 V output may also miss VIH on a 5 V input.  
-     
-   I2C pull-ups. If SDA/SCL are pulled up to 5 V, the 3.3 V Arduino pin sees 5 V even when the sensor VCC is 3.3 V.  
-     
-   ADC range. A 5 V analog output into a 3.3 V ADC will clip, and it can damage the pin if the voltage is above the ADC abs max.  
-     
-   Shared ground. The sensor and the board need a common ground. A floating ground makes levels look random.  
-     
-   Current. Check whether the 3.3 V rail can supply the sensor peak current, especially radios and sensors with heaters.  
-     
-   If the datasheet levels do not match, use a level shifter or pick the 3.3 V version of the part. Powering the module is only the first check.  
-     
-   What mismatch do you see most often on mixed 3.3 V / 5 V projects?
-
-2. **发言者 2**（回复第 1 条）：Weird first post.
-
-3. **发言者 3**（回复第 1 条）：\[图片省略\] 发言者 1:  
-     
-   A 5 V sensor that lights up on a 3.3 V  
-     
-   Why would you connect a 5V sensor to 3.3V?  
-     
-   I would start by connecting my 5V sensor to 5V, makes more sense to me.
-
-4. **发言者 4**（回复第 2 条）：SEO gaming, apparently.
+匿名摘要：有人谈设备通电和实际使用的差别。有人质疑开场，有人疑心是推广。
 
 ### 讨论 44
 
@@ -1135,22 +1049,7 @@
 
 ### 讨论 45
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：\[問題\] 隔壁阿北的門傳出尿騷味  
-     
-   吶 可以請教一下嗎  
-     隔壁住著獨居阿北，人就中風了 還在房間抽煙。  
-     抽菸抽死自己就算了 還開門通風讓菸味飄來我這邊  
-     
-     這陣子沒菸味跑出來 但這幾天有尿騷味  
-     以為阿北死在裡面 不過我有裝人體感應器  
-     數據看起來阿北應該還活著 也有聽到他的聲音  
-     
-     不過尿騷味那麼重，大概就像是沒沖水的小便斗  
-    阿北這樣有沒有問題 鼻子是壞掉了麼？？？  
-     
-       我應該要注意什麼？？？
+匿名摘要：有人抱怨从邻居那边飘来的异味，不知道该不该过问。
 
 ### 讨论 46
 
