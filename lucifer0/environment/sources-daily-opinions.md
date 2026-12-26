@@ -89,65 +89,7 @@
 
 ### 讨论 2
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：A very ancient track that bears the witness to History  
-     
-   \[图片省略\]  
-     
-         OpenStreetMap  
-       
-     
-       
-       \[图片省略\]  
-     
-   Viewing Trace 2026\_12\_23\_18\_11\_38.gpx  
-     
-     OpenStreetMap is a map of the world, created by people like you and free to use under an open license.  
-     
-       
-     
-       
-         
-         
-       
-     
-       
-     
-   This is a very ancient track bearing witness to a lot of history.  
-     
-   Can someone please guide me how to upload it into OSM ??
-
-2. **发言者 2**（回复第 1 条）：Hey 发言者 1, first off thank you for your contributions\!  
-     
-   I am bit confused as to what you mean by “how to upload it into OSM”. Isn’t it already uploaded by the fact that there’s a resource link to said track? Or do you mean how would one map it accordingly?
-
-3. **发言者 1**（回复第 2 条）：Yes, how to upload the track on OSM database. That is to say, map it. I’m far far removed from that place now.
-
-4. **发言者 1**（回复第 2 条）：Since I do all mapping work on a small Android phone, l’m unable to have the entire view after clicking on the edit button.
-
-5. **发言者 1**（引用未收录发言）：Were you able to have an aerial view of the track ?
-
-6. **发言者 1**（引用未收录发言）：From that JOSM screenshot of yours, l can now have a better understanding of the route that l have tracked. In fact, it’s one of the most important roads of the coastal town of Puri. You can have a view of the place from the co-ordinates.
-
-7. **发言者 1**（回复第 1 条）：Mapillary belongs to 某社区, but Panoramax is certainly very interesting.:blush::blush:  
-     
-   Can you view any more interesting views of the track on the softwares that you’ve mentioned ??
-
-8. **发言者 1**（回复第 1 条）：发言者 2 this is a portion of the same route but following a slightly different track.  
-     
-       
-         \[图片省略\]  
-     
-         OpenStreetMap  
-       
-     
-       
-       \[图片省略\]  
-     
-   Viewing Trace 16\_December\_2026\_\_0849.gpx  
-     
-     OpenStreetMap is a map of the world, created by people like you and free to use under an open license.
+匿名摘要：有人想把走过的老路加入地图，回帖的人问他是想上传轨迹，还是把路画进地图。
 
 ### 讨论 3
 
@@ -251,21 +193,7 @@
 
 ### 讨论 5
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Weird squares on sprite3D pixelart  
-     
-   Godot Version  
-   4.8  
-     
-   Question  
-   on a few sprite 3d’s that are in my project there are weird miscoloured squares on the sprites, which are also visible when the project is run. all sprites have a texture filter of nearest or nearest mipmap and are not scaled. how do i fix this?  
-     
-   \[图片省略\]изображение761×486 6.27 KB  
-     
-   \[图片省略\]изображение853×534 13.6 KB
-
-2. **发言者 2**（回复第 1 条）：Disable vram compression in image’s import options.
+匿名摘要：有人问图像上的异常色块怎么消除。有人建议检查导入选项。
 
 ### 讨论 6
 
@@ -481,19 +409,7 @@
 
 ### 讨论 15
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：\[AnonymousOverflow\] StackOverflow without trackers  
-     
-   A frontend for StackOverflow and other Stack Exchange sites: question threads are fetched through the Stack Exchange API and served back as cleaned static HTML, so reading answers never sends your IP address, browser fingerprint or browsing habits to StackOverflow, and no ads or trackers load in your browser. Any Stack Exchange site is reachable through the /exchange/&lt;site&gt; path prefix, pages stay usable without JavaScript, and images are proxied server-side.  
-     
-   \[图片省略\]anonymousoverflow-home1000×750 106 KB  
-     
-   Catalog: YunoHost app store \| AnonymousOverflow  
-     
-   Package: GitHub - YunoHost-Apps/anonymousoverflow\_ynh: AnonymousOverflow package for YunoHost · GitHub  
-     
-   Upstream: GitHub - httpjamesm/AnonymousOverflow: View StackOverflow in privacy and without the clutter. · GitHub
+匿名摘要：有人介绍一个阅读问答的简洁界面，提到可以省去多余内容。
 
 ### 讨论 16
 
@@ -557,93 +473,7 @@
 
 ### 讨论 17
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Tone mappers and hightlight details  
-     
-   Here \[Spektrafilm cheatsheet / guide here - \#53 by 某参与者\] people are asking for a PlayRaw file to demonstrate how DT tone mappers flatten highlights. Below only default modules are enabled, tone mappers use their default settings.  
-     
-   No tone mapper:  
-     
-   \[图片省略\]image3840×2160 1.14 MB  
-     
-   Spektrafilm:  
-     
-   \[图片省略\]image3840×2160 1.62 MB  
-     
-   Filmic:  
-     
-   \[图片省略\]image3840×2160 1.14 MB  
-     
-   AgX:  
-     
-   \[图片省略\]image3840×2160 1.14 MB  
-     
-   Sigmoid:  
-     
-   \[图片省略\]image3840×2160 1.17 MB  
-     
-   Original file:  
-     
-   DSC02327.ARW \(37.6 MB\)  
-     
-   This file is licensed Creative Commons, By-Attribution, Share-Alike.
-
-2. **发言者 2**（回复第 1 条）：Here, one can do without a tone mapper. It’s a pure reflective scene. \(I overdid the sharpening/local contrast.\)  
-     
-   DSC02327\_01.arw.xmp \(14.3 KB\)  
-     
-   \[图片省略\]DSC02327\_011659×2048 590 KB  
-     
-   Or you can add one. Up to you.  
-     
-   DSC02327.arw.xmp \(12.9 KB\)  
-     
-   \[图片省略\]DSC023271659×2048 680 KB  
-     
-   Key element in both: drop highlights in texture and contrast.
-
-3. **发言者 3**（回复第 1 条）：With Filmic.  
-     
-   \[图片省略\]DSC023271920×1920 1020 KB  
-     
-   DSC02327.ARW.xmp \(8.5 KB\)
-
-4. **发言者 4**（回复第 1 条）：It’s also super easy with tone mapper. Here, I’m using AGX.  
-     
-   On the left without it, and on the right with it:  
-     
-   \[图片省略\]image2114×1255 726 KB  
-     
-   DSC02327.arw.xmp \(9,3 KB\)  
-     
-   I thought this topic was settled, but it keeps coming up again and again.
-
-5. **发言者 5**（回复第 4 条）：\[图片省略\] 发言者 4:  
-     
-   I thought this topic was settled, but it keeps coming up again and again.  
-     
-   Meaning: a lot of us users naturally have a lot of knowledge and skills to be gained before the discussion ends… it will never end though. :slight\_smile:
-
-6. **发言者 4**（回复第 5 条）：Can you see now, from this example, just how important it is for people to be thoroughly trained—something I talked about in another post regarding the darktable course?  
-     
-   Otherwise, you’ll just keep repeating yourself until you’re blue in the face.
-
-7. **发言者 6**（回复第 1 条）：FerrumPix and GIMP  
-     
-   \[图片省略\]DSC02327\_fx FerrumPix and GIMP3000×2000 808 KB
-
-8. **发言者 7**（回复第 1 条）：DSC02327.ARW.xmp \(14.8 KB\)  
-     
-   \[图片省略\]DSC023272048×1365 904 KB
-
-9. **发言者 8**（引用未收录发言）：\[图片省略\] 某参与者:  
-     
-   maybe its my poor monitor or  
-     
-   Yes your poor monitor…  
-     
-   The whole idea of “no tone mapper” is incorrect to me. The color space transformations are doing a mapping to your display.
+匿名摘要：几个人拿同一幅照片比较亮处能看清多少细节，对处理方法有分歧。
 
 ### 讨论 18
 
@@ -1174,29 +1004,7 @@
 
 ### 讨论 40
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：我是一个非科班程序员，今年 5 月开始报名学习 ai 编程，8 月份注册了人生中第一个域名，靠 adsterra 赚了二十刀，10 月份做 ai 视频站收到了第一笔 9.9 刀的美金，激动的同时也感觉路漫漫。不过最近做站的手感好像好很多了，这个月上的四个站每个都有上千的点击了，日 uv 都上三位数了也不容易，但是感觉传统领域的 SaaS 网站并不是靠 ai 能轻易打得动阿。我也想搞个十几万月访问的网站稳定吃点谷歌的广告费，但是试了几个老词，发现老词流量很难做起来，还是自己找词的能力差了点，努力补齐中。想请教下赚钱的兄弟们，现在新人能赚钱的产品方向都是 AI 图片、音乐、3d 模型和视频吗？海外这么大，哪个方向鱼相对多一点？兄弟们给点建议。如果有前辈大佬愿意留言两句，就感激不尽了。
-
-2. **发言者 2**：为啥投入 2 万这么多？
-
-3. **发言者 3**：“海外这么大，哪个方向鱼相对多一点？”  ai 黄图/黄片
-
-4. **发言者 4**：收手吧阿祖，越投入亏的越多
-
-5. **发言者 5**：都见到收益了，证明路还是通了嘛，就是成本有点过高
-
-6. **发言者 6**：哪个方向鱼相对多一点？你都说了，当然是野路子培训了
-
-7. **发言者 7**：发言者 3 免费的太多太多了，海量的 hantai/hentai 网站，什么类型都有，各种标签。。。
-
-8. **发言者 8**：慢慢试吧，成功了一个，一把就可以回本了。
-
-9. **发言者 9**：学费 19860，订阅 plus 140。
-
-10. **发言者 10**：收钱教别人学习 ai 编程比较赚钱
-
-11. **发言者 11**：佬支付是怎么弄得？第三方平台？
+匿名摘要：有人学着做线上产品，有了收入但开销很大，想知道要不要换方向。有人劝退，有人调侃教课更赚钱。
 
 ### 讨论 41
 
@@ -1405,13 +1213,7 @@
 
 ### 讨论 47
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Share your Arduino GIGA R1 projects here\!  
-     
-   Share your Arduino GIGA R1 projects with images here
-
-2. **发言者 2**（回复第 1 条）：Isn't that what Showcase is for?
+匿名摘要：有人想集中征集同类器材的作品图，另一人觉得已有展示的地方。
 
 ### 讨论 48
 
