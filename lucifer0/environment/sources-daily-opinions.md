@@ -79,25 +79,7 @@
 
 ### 讨论 3
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Publishing Git repos with a static site generator
-
-2. **发言者 2**（回复第 1 条）：This is so cool. I really love how the project pages just look and read like a normal page on the website. And on top of that, it’s all a static site\! Wow.
-
-3. **发言者 3**（回复第 1 条）：\[yumak\]\(\[链接隐去\] is a similar tool. It is an entirely static forge, but it implements the \[Tangled knot\]\(\[链接隐去\] interface, so it federates fully with the Tangled network. It is selfhosting already, so \[链接隐去\] is a yumak instance in itself.
-
-4. **发言者 1**（回复第 1 条）：Related: \[链接隐去\]
-
-5. **发言者 4**（引用未收录发言）：I do like the older fashioned very literal pull request workflow.
-
-6. **发言者 5**（回复第 1 条）：I made something similar not too long ago, although not as clean \+ polished: \[链接隐去\] \(某社区 ref: \[链接隐去\]
-
-7. **发言者 6**（回复第 1 条）：I think this is a great idea. It really reduces the attack surface when compared to other solutions, because there's no application to hack.  
-     
-   Of course there's still the network stack and also the HTTP server, but you can "externalise" this risk by using some sort of bucket solution like S3.
-
-8. **发言者 7**（引用未收录发言）：Also checkout \[链接隐去\] to send and receive patches over ssh and with a web ui
+匿名摘要：有人把自己的项目介绍做成普通网页。有人喜欢这种读法，也有人说自己做过类似的。
 
 ### 讨论 4
 
@@ -255,51 +237,11 @@
 
 ### 讨论 9
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：肥哥们各个平台的年度总结都差不多出了，有什么个人的年度总结吗  
-     
-   小肥的年度总结可能是贫穷焦虑但交到朋友的一年吧，失业也太痛苦了\( ´д\`\)
+匿名摘要：有人在年末回顾自己的生活和交友，想听听大家这一年过得怎么样。
 
 ### 讨论 10
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Re: \[難過\] 聖誕節交換禮物收到了無語的東西  
-     
-   \[引用未收录发言\]  
-   : 標題: \[難過\] 聖誕節交換禮物收到了無語的東西  
-   : 時間: Sun Dec 27 21:04:10 2026  
-   :  
-   : 我們當初金額定1000  
-   : 大家都是認識很久的朋友  
-   : 原本以為應該都會蠻有誠意的  
-   : 結果我直接拆到地雷馬克杯  
-   : 這根本是公認最爛禮物前三名的吧  
-   : 好看的就算了 還送這種  
-   :  
-   : \[链接隐去\]  
-   \[图片省略\]  
-     
-   \[链接隐去\]  
-   \[图片省略\]  
-     
-   盜圖?\!?\!?\!?\!  
-     
-   :  
-   : 這真的有人收到會開心嗎  
-   : 需要取暖平復一下我受傷的心靈  
-   :  
-   : --  
-   :
-
-2. **发言者 2**（回复第 1 条）：你怎知道是別人不是我？
-
-3. **发言者 2**（回复第 1 条）：你會不會管太多？太閑嗎
-
-4. **发言者 2**（回复第 1 条）：我要發幾篇是我的事
-
-5. **发言者 2**（回复第 1 条）：你的情緒控管很有問題
+匿名摘要：有人回应朋友间交换礼物引起的不快。
 
 ### 讨论 11
 
@@ -339,59 +281,15 @@
 
 ### 讨论 12
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：找到了一份香港的工作，已经 Accepted Offer，然后现在在申请专才中，跟 Team Lead 谈的是允许 Full Remote（HR 不知道），然后现在开始有点焦虑，问题如下  
-     
-   - 续签这个，看到长期不在港，会被入境处 Challenge，要求出具长期不在港解释说明，看了老半天某社区也没看明白，只看到有一两个评论说每个月过去香港留个两三天就可以不会影响续签，问 AI，Gemini 说这样可行，问 Kimi，kimi 说不行，还是会被入境处 Challenge  
-   - 租房这个，据说公司会搬过去数码港，不知道到时候租房怎么搞（如果到时候搬过去数码港要强行打卡）  
-   - 对存钱开始有点小焦虑，害怕存不到钱，想听听有真实经历的兄弟聊一下开销这个
+匿名摘要：有人担心口头约定的工作条件会变，想听听别人实际要花多少钱。
 
 ### 讨论 13
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：How does Master\+ work?  
-     
-   Hey  
-     
-   This might be a dumb question, cuz 某社区 already provides a somewhat correct explanation in the settings, but it left me wondering  :  
-     
-   After 6 months, when i go from Master to Master\+:  
-     
-   Will the review come back every 6 months?  
-     
-   Or will it be officially over \(I won’t see it ever again\)?  
-     
-   Ty for your answer  
-     
-   grammarmaster
-
-2. **发言者 1**（引用未收录发言）：got it:ok\_hand: and ty
+匿名摘要：有人不确定学习进度到顶以后还会不会安排复习。
 
 ### 讨论 14
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Spider-Man Fanart, based on concept art from the first Sam Raimi film  
-     
-   Used a metahuman basemesh to start, sculpted more prominent muscles onto it and modelled the mask, the rest of the work was entirely in the shaders \(including the webs\).  
-     
-   Since the webs were indented, i used curves in substance painter to make a mask, had to do a few edits on it to iron out some issues but at the end i had a working mask i could use in blender to make indented webbing without having to model anything  
-     
-   \[图片省略\]2648×864 103 KB  
-     
-   \[图片省略\]51920×1080 2.88 MB  
-     
-   \[图片省略\]31296×1728 3.92 MB  
-     
-   \[图片省略\]41296×1728 4.26 MB
-
-2. **发言者 1**（回复第 1 条）：Adjusted the rig a bit, refined the hanging pose and used a somewhat hacky way to eliminate the thigh/shin clipping  
-     
-   \[图片省略\]71920×1080 4.05 MB  
-     
-   \[图片省略\]8648×864 114 KB
+匿名摘要：有人贴出三维作品，谈到表面纹路的做法，后来又调整了悬挂姿势。
 
 ### 讨论 15
 
@@ -509,67 +407,7 @@
 
 ### 讨论 19
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：\[閒聊\] 沉迷AI短劇的老婆已知用火？  
-     
-   是否同意記者抄文：/NO  
-     
-   大半年來，老婆沉迷AI短劇，  
-     
-   在家做任何事，都要配著AI短劇在看：  
-     
-   洗澡、如廁、刷牙、收衣服、擦桌子、…  
-     
-   然後看到半夜\(真的半夜！每天\)才要睡。  
-     
-   我常常唸她：這些AI短劇沒什麼營養，有必要一直看著嗎？  
-     
-   結果，  
-     
-   她今天說AI短劇傳達給她很多知識點，  
-     
-   比如這兩天追的劇，  
-     
-   她看了才知道在古代，女生地位低落女權不彰，  
-     
-   然後貧下階級的生活很苦，有冤屈也無處伸冤，  
-     
-   真的很可憐 &gt;&lt;  
-     
-   我說，  
-     
-   這歷史課本就有寫吧？\(os：常識！\)  
-     
-   妳沒唸過嗎？  
-     
-   她回我說：有唸過就一定要記得嗎？  
-     
-   \*\*\*\*\*\*  
-     
-   夫妻又口角一大回合，  
-     
-   \*\*\*\*\*\*  
-     
-   我的疑惑：  
-     
-   古代階級落差、女權不彰真的不是常識嗎？
-
-2. **发言者 2**（回复第 1 条）：\[链接隐去\]
-
-3. **发言者 3**（回复第 1 条）：你可以選擇離婚,這也是常識啊~~~
-
-4. **发言者 4**（回复第 1 条）：             又來了???
-
-5. **发言者 5**（回复第 1 条）：又來秀恩愛
-
-6. **发言者 6**（回复第 1 条）：沈迷嘴老婆的老公又來曬恩愛
-
-7. **发言者 7**（回复第 1 条）：感情真好
-
-8. **发言者 8**（回复第 1 条）：老婆到底教哪個學校?你老婆知道你把她形容成智障嗎?
-
-9. **发言者 9**（回复第 1 条）：真不錯，跟老婆有這麼多話可以聊
+匿名摘要：有人抱怨伴侣看短剧花的时间太多。
 
 ### 讨论 20
 
@@ -581,49 +419,11 @@
 
 ### 讨论 21
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Darktable DNG 1.7.1 import/export without Adobe SDK  
-     
-   Thanks for the feedback on the previous darktable-dngio releases. I’ve released darktable-dngio 5.8.0-dngio.6, which builds without the Adobe DNG SDK:  
-     
-   \[链接隐去\]  
-     
-   The build uses libdngio 1.0.0, an independent library for DNG import and export that integrates with LibRaw.  
-     
-   \[链接隐去\]  
-     
-   The release includes a Linux x86\_64 AppImage tested on Ubuntu and a Windows x64 installer. macOS support is still pending.  
-     
-   \[链接隐去\]  
-     
-   I hope this work can eventually become part of an official darktable release.
+匿名摘要：有人向试用者道谢，介绍图像工具更新后可以读写哪些文件，还有一部分尚未完成。
 
 ### 讨论 22
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Verbicrucisme amateur  
-     
-   Salut la zone,  
-     
-   Ma copine étant grande consommatrice de mots fléchés, et étant souvent frustré des définitions proposées, je me suis lancé dans le verbicrucisme.  
-     
-   Pour ceux que ça intéresse :  
-     
-   Claude a été mon ami pour me monter un outil "technique" pour la création des grilles,  
-     
-   Les mots et définitions sortent uniquement de mon esprit troublé par les fêtes  
-     
-   Bref, voici ma première grille, sur un thème qui devrait plaire ici, j'attends avec impatience vos avis / commentaires \!  
-     
-   \[图片省略\]image1160×1360 114 KB
-
-2. **发言者 2**（回复第 1 条）：bonne idée\! J'ai une préférence pour les mots croisés mais c'est quand même chouette. Les définitions sont parfois trop geek pour moi, c'est chaud.  
-     
-   Sinon, c'est autorisé 2 cases "définition" à touche-touche?  
-     
-   \[图片省略\]image254×138 11.5 KB
+匿名摘要：有人第一次设计填字题，请大家试填。回帖的人夸点子好，也说有的线索难懂。
 
 ### 讨论 23
 
@@ -633,66 +433,11 @@
 
 ### 讨论 24
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：\[難過\] 聖誕節交換禮物收到了無語的東西  
-     
-   我們當初金額定1000  
-   大家都是認識很久的朋友  
-   原本以為應該都會蠻有誠意的  
-   結果我直接拆到地雷馬克杯  
-   這根本是公認最爛禮物前三名的吧  
-   好看的就算了 還送這種  
-     
-   \[链接隐去\]  
-   \[图片省略\]  
-     
-   這真的有人收到會開心嗎  
-   需要取暖平復一下我受傷的心靈
-
-2. **发言者 2**（回复第 1 条）：          廢文\!\! 還盜別人圖?\!?\!?\!
-
-3. **发言者 2**（回复第 1 条）：    \[链接隐去\]
-
-4. **发言者 1**（回复第 1 条）：那就是我發的
-
-5. **发言者 1**（回复第 1 条）：我有在用低卡還要跟你報備嗎？
-
-6. **发言者 2**（回复第 1 条）： 反串夾起來小妹 反串到成癮了是吧?
+匿名摘要：有人对一场朋友间的礼物交换感到失望。
 
 ### 讨论 25
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：今年，我做了一个对我自己来说很特别的网站。  
-     
-   起因是我很想念一位已经离世的亲人。  
-     
-   人离开了，可我们对他的感情并不会随着他的离开而消失。生活中还是会有新的事情发生，还是会有开心、委屈、想要诉说的时候。只是那个曾经愿意听你说话的人，再也不在了。  
-     
-   我想，思念里最让人难过的，或许不是想起过去，而是往后的每一天，还有那么多新的事情，再也不能和他分享。  
-     
-   我不知道该把这些无处安放的话说给谁听。后来想，既然不能真的寄出一封信，能不能至少有一个地方，让我们把想说的话好好写下来？  
-     
-   这就是 To You, From Here 的由来。  
-     
-   我把这里做成了一片夜晚的海。你可以写一封信，让小船载着它驶向星空深处。你也可以什么都不写，只是听听海浪，看看星星。  
-     
-   我知道，离开的人不会真的回来。但我依然希望，在某个很想念他的夜晚，我们可以有一个属于自己和他的地方。想念不需要被解释，也不需要急着走出来。  
-     
-   \[图片省略\]  
-     
-   为了这个网站，我还做了一部短片《七封信》。关于那些没能分享的好消息、来不及说的爱，以及我们多想让他们亲眼看到的后来的人生。  
-     
-   \[链接隐去\]  
-     
-   网站：\[链接隐去\]  
-     
-   最初想做给自己，后来也想把这片海分享给有同样感受的人。  
-     
-   2026 年就快结束了。如果你也有一个很想念、很想再见一面的人，欢迎来海边坐一坐，慢慢给他写封信。  
-     
-   愿那些我们没能说出口的爱，都能有一个温柔的去处。
+匿名摘要：有人介绍自己为纪念已故亲人做的网页。
 
 ### 讨论 26
 
@@ -916,61 +661,11 @@
 
 ### 讨论 36
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：\( ・\_ゝ・\)我真要换个地方住了，这些人好奇心怎么这么大
-
-2. **发言者 2**：jmjp
-
-3. **发言者 3**：朝他们收门票
-
-4. **发言者 4**：街上撸个管竟然盯着看
-
-5. **发言者 1**：之前经济困难找工作的时候在附近随便租了个房子，这边一条街都是那种卖杂货的老商铺，铺子后面连着民房，我租的房子在其中一家后面
-
-6. **发言者 1**：这间商铺跟我住的小院子是有一道单相门连着的，他们进来我不能过去，本来前面的闲置了一年和邻居们相安无事，但是今年我旁边的阿姨把这铺子租下来扩大店面了
-
-7. **发言者 5**：想起了伊藤润二的《无街之城市》  
-     
-   \(｀･ω･\)
-
-8. **发言者 1**：她有时候会让来她店里男人到我这里上厕所，我要上班中午也不回家，但也意识到有人进来过了，因为我出门前一个习惯是把马桶盖盖上，结果回家经常发现是掀起来的  
-     
-   有天我休假，我在上厕所呢，就听见隔壁阿姨说，你到那孩子那边上厕所去，吓得我立马把门锁上  
-     
-   那个大叔非常用力的拧门把手啊，我感觉门都要被他拎起来了
-
-9. **发言者 1**：然后前几天，我突然好奇一次拍尿量有多少上网搜大概是300-500毫升，想测试看看就用了一个空矿泉水瓶，灌满，还真是那么多  
-     
-   这时候烧的水开了，我把那瓶子放下去关水，就忘了这件事，瓶子就忘在了卫生间垃圾桶的后面，你不仔细看看不到的  
-     
-   今天我回家突然想起来这件事，结果发现这瓶子空了一半
-
-10. **发言者 6**：好味\( ´ρ\`\)
-
-11. **发言者 7**（回复第 9 条）：\[引用第 9 条\]  
-     
-   回过神来，已是豪饮
+匿名摘要：有人在闲聊区谈自己的身体状况和一次测量经历。
 
 ### 讨论 37
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：\[閒聊\] 對男朋友暈船  
-     
-   如題  我不能約跑就是這個原因  
-     
-   要有好感才會想繼續進一步  
-     
-   然後有好感進一步就會暈船  
-     
-   暈船之後就會想說  我要努力增強自己能力  
-     
-   讓自己更好之類的云云  
-     
-   暈船就會常常腦袋都是對方..  
-     
-   女孩兒們也會對男友暈船咩QmQ
+匿名摘要：有人在谈恋爱时很快投入感情，聊起自己的困惑。
 
 ### 讨论 38
 
@@ -1102,41 +797,7 @@
 
 ### 讨论 42
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Ascott Orchard, Singapore  
-     
-   Hi, i’m Seven from 发言者 1. We manage hotel listings. Our Raffles Place edit got reverted, so let me ask first this time.  
-     
-   Can we add the missing phone number to Ascott Orchard at 11 Cairnhill Road?  
-     
-       
-         \[图片省略\]  
-     
-         OpenStreetMap  
-       
-     
-       
-       \[图片省略\]  
-     
-   Way: Ascott Orchard Singapore \(525062340\)  
-     
-     OpenStreetMap is a map of the world, created by people like you and free to use under an open license.  
-     
-       
-     
-       
-         
-         
-       
-     
-       
-     
-   We’d like to check the other Ascott hotels in Singapore too. Only missing numbers and websites, straight from the hotels with permission for open reuse. We’d check each one ourselves before our software sends it through the API.  
-     
-   Is it OK to try Orchard first or should we go through import review for the whole group?
-
-2. **发言者 2**（回复第 1 条）：For some context see Permission for future AI-assisted restaurant edits in Amsterdam and Berlin and 发言者 1 \| OpenStreetMap
+匿名摘要：有人为一家旅店更新地图资料，想先弄清编辑规则。
 
 ### 讨论 43
 
@@ -1192,63 +853,7 @@
 
 ### 讨论 45
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Re: \[求助\] 如果是你/妳願意再給對方機會嗎？  
-     
-   \[引用未收录发言\]  
-   : 是否同意記者抄文：NO No  
-   : \(文長慎入\)  
-   : 跟先生交往2年、結婚10年即將邁入第11年。  
-   : 我們兩個都是41歲。  
-   : 從交往的時候，其實就發現跟這個人溝通上的落差，但總是爭吵後對方求和，我又覺得好  
-   : 像不給機會，就是太殘忍?  
-   : 因為他還是有其他優點，加上當時年紀也是適婚年齡，跟先生家人也相處不錯，於是踏入  
-   : 了婚姻。  
-     
-   1.你跟他交往兩年，應該知道他是個一無是處的爛人，  
-   你正值年輕貌美，追求者眾多，不可能選他，  
-   他至少有一個優點？ 而且能蓋掉他所有缺點，  
-   所以他應該是富二代吧！  
-   他選你當老婆，你應該是外表漂亮又聰明，學歷好，同時也強勢，  
-     
-   2.他站在富二代立塲，家裡幾十億，當然希望有小孩來繼成家業，  
-   這是人之常情，當年嚴凱泰也是想盡辦法生自己的小孩，  
-   然後你們可以找褓母來家裡照顧小孩，他出錢  
-     
-   3.富二代為了生意，假日也要喝酒應酬，最後酒精上癮，  
-   他吵架吵不過你，只好拿你的薪水來吵，  
-   假設你一個月賺五萬，他給你十萬當零用錢，  
-   隨便你花，家用也他出，他能力應該不錯，  
-   工作也努力以赴  
-     
-   4.你生理上排斥他，他只好去外面解決，你也輕鬆不是嗎？  
-   他對你還有愛，也很愛孩子求你原諒，他知道這家需要你，  
-   所以低頭，  
-     
-   5.總體而言，他是有能力的富二代，41歲是男人最精華的時候，  
-   再娶個三十歲美女很容易，再生兩個來繼承家業，  
-   你一個月五萬租房養兩個孩子，要想清楚
-
-2. **发言者 2**（回复第 1 条）：腦補過頭
-
-3. **发言者 2**（回复第 1 条）：我太太嫁給我快20年，都是我媽媽煮飯，我婚前就買
-
-4. **发言者 2**（回复第 1 条）：好房子，婚後我太太即使有上班，收入也都是全留著
-
-5. **发言者 2**（回复第 1 条）：你猜猜看我是不是富二代。
-
-6. **发言者 2**（回复第 1 条）：家用還要拿單據出來核銷，是能有多富啦，我給太太
-
-7. **发言者 2**（回复第 1 条）：家用從來沒要求看明細，用完的話講一聲我就直接補
-
-8. **发言者 2**（回复第 1 条）：而且聽起來原PO丈夫只給家用，沒有另外給零用錢?
-
-9. **发言者 2**（回复第 1 条）：家用=用在家人身上的開銷。零用錢=可完全自由支配
-
-10. **发言者 3**（回复第 1 条）：富二代還要拿單據核銷 自己去ktv叫小姐，蛋雕啦
-
-11. **发言者 4**（回复第 1 条）：這篇也是我覺得比較該擔心的
+匿名摘要：有人回顾长期相处中的沟通分歧，犹豫是否继续这段婚姻。
 
 ### 讨论 46
 
