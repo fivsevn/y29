@@ -427,9 +427,7 @@
 
 ### 讨论 23
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：ojk的串请求
+匿名摘要：一位发言者发了条简短的求帖请求。
 
 ### 讨论 24
 
@@ -507,15 +505,7 @@
 
 ### 讨论 29
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Mapeamento de faixa de pedestre e calçadas  
-     
-   Olá meu nome é Eduardo e sou de Campinas, São Paulo \! Gostaria de saber o que vocês acham em mapear às calçadas e as faixas de pedestre usando imagem de satélite e inteligência artificial supervisionada na cidade de Campinas- SP? Já apliquei em alguns bairros e melhorou muito os detalhes do mapa. Recebi orientação de vir descurtir aqui se posso aplicar isso em outros bairros .  
-     
-   Eu não tinha conhecimento desse fórum antes de aplicar a ideia nos seguintes bairro = Vila Mimosa, Jardim Campos Elíseos, Jardim Paulicéia, Jardim das Bandeiras, Centro, Cambuí, Nova Campinas, Guanabara, Bosque, Taquaral, Santa Genebra, Mansões Santo Antônio, Alphaville, Barão Geraldo, Sousas, Joaquim Egídio, Vila Brandina, Jardim Conceição, Jardim do Lago, Parque Prado, Jardim Ipaussurama, Vila Industrial e Jardim Ouro Verde.  
-     
-   Qual é a opinião de vocês?
+匿名摘要：一位地图贡献者在部分街区试着补充人行道和过街设施，询问社区是否适合扩大范围。
 
 ### 讨论 30
 
