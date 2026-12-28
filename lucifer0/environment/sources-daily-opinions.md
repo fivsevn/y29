@@ -237,35 +237,7 @@
 
 ### 讨论 10
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：I made a game where you surf hills by stacking verb endings  
-     
-   Hey everyone\! I help build 发言者 1, and I made a silly conjugation game called Norinori. You’re a rice ball surfing on a sheet of nori. When a hill throws you into the air, you stack endings onto a verb, and you need to land on a finished word or you wobble.  
-     
-   One jump can go like this:  
-     
-   笑わせ  
-     
-   笑わせて  
-     
-   笑わせてみ  
-     
-   笑わせてみたかった \(I wanted to try making them laugh\)  
-     
-   On 某社区 you’d meet those as separate grammar points. Here you’re stacking them while the ground comes up at you.  
-     
-   If you want to drill one specific form, Kaijugation is the better pick. This is more for messing around after your reviews.  
-     
-   It’s free in the browser, on phone or computer, no account: \[链接隐去\]  
-     
-   Normal rides start with a few endings and add more as you land words. “Today’s hills” has all of them from the start, and everyone gets the same ride.  
-     
-   The voices are synthesized. If it builds a word that sounds off to you, please tell me. And what’s the longest one you landed?
-
-2. **发言者 1**（回复第 1 条）：Here is mine for the day :slight\_smile:  
-     
-   \[图片省略\]norinori-2026-12-231080×1350 112 KB
+匿名摘要：有人做了个在移动中练习动词变化的小游戏，把分开学过的词尾接成一个完整的词。帖子介绍了不同玩法。
 
 ### 讨论 11
 
@@ -389,39 +361,7 @@
 
 ### 讨论 17
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Braccio plus plus  
-     
-   How can i prolong or increase the buffer size so that the Recording time can be extended,  
-     
-   I found that Statement in my documents:  
-     
-   The sample\_buf\[SAMPLE\_BUF\_SIZE\] buffer stores the robot positions.  
-     
-   It will be able to save 400 registers of the six angles of Braccio \+\+ joints.  
-     
-   The program as it is can only Store for about 20 seconds thanks for any suggestion.
-
-2. **发言者 2**（回复第 1 条）：What different values have you tried?
-
-3. **发言者 1**（回复第 2 条）：The main problem is, i have no idea how or where i can alter appropriate values/numbers
-
-4. **发言者 2**（回复第 1 条）：\[图片省略\] 发言者 1:  
-     
-   The sample\_buf\[SAMPLE\_BUF\_SIZE\] buffer stores the robot positions.  
-     
-   Begin by finding all the places "sample\_buf" is used in the program. Only one place will be exactly as the document says.  That is the one to change.
-
-5. **发言者 1**（回复第 4 条）：Ok thanks shall try
-
-6. **发言者 1**（引用未收录发言）：Very interesting, thanks
-
-7. **发言者 1**（回复第 1 条）：In AppStae.cpp I changed the values from:  
-     
-   static int const SAMPLE\_BUF\_SIZE = 6\*200\*2 to  
-     
-   static int const SAMPLE\_BUF\_SIZE = 6\*800\*2; Ending with about 80 seconds to work with. Perfect.
+匿名摘要：有人想让机械臂一次录下更长的动作，知道存储有上限，却不知道该改哪里。回帖建议先查代码里实际读写这段存储的地方。
 
 ### 讨论 18
 
@@ -509,23 +449,7 @@
 
 ### 讨论 22
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：肥哥们，小肥在看到有人炫耀自己摆出价值几十万元的谷阵后内心生成了一丝疑惑。这种疑惑在小肥看到一些描述维多利亚时代贵族子女可怜底层人，但却不付出切实劳动后更加加深。  
-     
-   小肥在思考几天后，终于略有所悟地模糊清楚了是什么在困惑小肥。但却不知道应该如何让这个问题不再困惑阿肥。  
-     
-   小肥的问题是：一个人能够凭借家庭的余荫，轻易花费平常人几年的薪水来购买一件自己喜欢的物品、或者一次昂贵的旅行。其他大多数人却不可以，并且被教导是“嫉妒有钱人”“祖辈不努力”“自己不争气”。那么在这个人继承了父辈带来的福利时，他是否应该继承父辈的罪孽？或者说，一个人当下的幸福是否能够建立在上一代不义的基础上？并且把自己视作无辜？  
-     
-   小肥目前的思考结果是：一个人不能享受历史不公带来的优势，却把这种优势当作自己天然优越的证明。如果一个人取得的成果高度依赖于别人不具备的个人条件时，不应该将自己的优势作为个人功劳。并且这个人如果不想放弃自己的优渥条件，那么就算按照继承遗产时也要继承债务的原则去承担起自己祖先造过的孽。  
-     
-   但是阿肥觉得这个结论有些不对劲。和“像俄国末代沙皇的子女一样的，无辜既得利益者的孩子是否应该被杀”这个问题产生了bug。卡死了阿肥。  
-     
-   所以想上岛询问诸位肥哥有没有讨论过类似问题的著作和文章，以及诸位肥哥怎样看待这个问题和阿肥的结论  
-     
-   jp
-
-2. **发言者 2**：问题和谷阵的关系是？
+匿名摘要：有人由高价收藏引出一个问题：继承家族带来的利益，是否也要承担过去不公带来的责任？回帖先问两个话题是怎么连起来的。
 
 ### 讨论 23
 
@@ -605,23 +529,7 @@
 
 ### 讨论 28
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：平时啃英文技术书和论文合集，市面上的电子书翻译要么按月收订阅费再加价卖 token，要么把 EPUB 3 里的 MathML 公式、\`\` 代码块和脚注全部翻碎。  
-     
-   自己撸了一个纯本地运行的开源工具 \*\*Immersive EPUB Studio\*\*，直接用自己的 API Key（DeepSeek / OpenAI / Gemini / OpenRouter / 本地 Ollama，密钥只留在内存里不经过任何中转服务器）：  
-     
-   \#\#\# 核心特性  
-   - \*\*严格保留排版与技术元素\*\*：通过可逆 \`⟦n⟧\` 占位符校验，自动拦截丢标签或破坏 XML 的模型输出，完整保留 EPUB 2/3 CSS、插图、公式、代码块和脚注  
-   - \*\*对照/纯译双输出\*\*：一键生成段间双语对照 EPUB 或纯目标语 EPUB，Kindle / Apple Books / 某社区读书都能直接看  
-   - \*\*SQLite 断点续传（\`--resume\`）\*\*：几百页的书半路遇到 API 限流或断网，重跑从当前批次无缝续上，不浪费已花掉的 token  
-   - \*\*CLI \+ 本地 Web UI\*\*：自带 \`iep-studio\` 命令行和 \`iep-studio serve\` 浏览器界面  
-     
-   \#\#\# 开源仓库 &amp; 试用  
-   - GitHub（含 \`v0.1.0\` wheel 安装包）：\[链接隐去\]  
-   - 免费模式免注册可完整体验前 2 章（15,000 字），确认排版和译文质量满意后再决定；重度全书翻译（全书术语一致性 \+ 8 并发加速）做了个 $19 一次性离线 Ed25519 授权（无订阅、无云端账号）：\[链接隐去\]  
-     
-   欢迎 网友试用拍砖，如果遇到排版奇葩的 EPUB 3 样本翻车了，直接提 Issue 我来修！
+匿名摘要：有人做了个在本地运行的电子书翻译工具，希望翻译后还能保留公式、脚注和原来的排版。帖子介绍了阅读效果和试用方式。
 
 ### 讨论 29
 
@@ -835,11 +743,7 @@
 
 ### 讨论 38
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：某社区: Doom Scroller for 某社区  
-     
-   Tired of doom scrolling 某社区? Looking for an actually good HN mobile app?Same here, so my friend astra made me a 某社区-style interface for HN and a few iterations later it feels smooth enough to share.A few other notes about it:1. Open source \(repo: \[链接隐去\] Zero backend of its own3. Free4. Parsed reader view for each post5. Automatic paywall avoidance \(to a degree, don't wanna get sued\)iPhone: \[链接隐去\] \(closed test, help wanted\):1. Join the tester group: \[链接隐去\] Opt in to the test: \[链接隐去\] Install Scroller from the Google Play link on that pageCheers
+匿名摘要：有人分享一个朋友做的移动阅读界面，翻帖时可以切到简洁的正文视图，也想找人试用。
 
 ### 讨论 39
 
@@ -986,35 +890,6 @@
 
 ### 讨论 48
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：我从头设计了给 AI 使用的游戏引擎  
-   Godot MCP 写游戏不香吗？  
-   简单游戏没问题，但遇到 bug 就麻爪。  
-     
-   EVEngine 通过 MCP，向 AI 暴露了一系列 debug 接口，内置断点、监控渲染流程等高级功能  
-   提供所有的组件都能纯用脚本调用，AI 修改调试无压力，复杂效果都能轻松跑出来  
-   还有高质量渲染库，ECS 系统，各种常用游戏组件。  
-     
-   项目主页：\[链接隐去\]  
-     
-   欢迎来 B 站看看效果视频：  
-     
-   \[链接隐去\]   
-   \[链接隐去\]  
-   \[链接隐去\]  
-   \[链接隐去\]  
-   \[链接隐去\]  
-     
-   直接 VibeCoding 一款游戏发 B 站上：  
-   \[链接隐去\]  
-     
-   宣传 PPT：  
-   \[链接隐去\]  
-     
-   最后，喜欢的朋友别忘了来 Github 点个 star 啊，项目全开源的：  
-   \[链接隐去\]  
-     
-   欢迎多多给以批评建议，谢谢
+匿名摘要：有人展示一款面向 AI 辅助开发的游戏引擎，想让助手不只写脚本，也能用内置工具检查场景和定位出错的地方。
 
 <!-- samples:end -->
