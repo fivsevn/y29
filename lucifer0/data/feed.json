@@ -15642,9 +15642,552 @@
       "kind": "guest",
       "sourceWork": "",
       "inFollowing": false
+    },
+    {
+      "id": "guest-d806791ce33a9fce",
+      "handle": "guest_6b0d6605b3673bfcdcb8",
+      "name": "半拍_9560",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-c41ebcc35cf59676",
+      "handle": "guest_877fc9590dd0d8e8010b",
+      "name": "6275一杯水",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-a875f4354664d4b0",
+      "handle": "guest_a4b6c7a4c16bf84c0bcf",
+      "name": "827一颗豆",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-69332a3de6dde520",
+      "handle": "guest_a377e112b48bf1234fdf",
+      "name": "南_6497",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-c96d7bf3dfbd6e69",
+      "handle": "guest_a00befcc7b29761348b3",
+      "name": "3801树",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-3365da58c718c9b2",
+      "handle": "guest_d582db5794355420b02c",
+      "name": "aya__9134",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-c0d04a96a10e325c",
+      "handle": "guest_48edeba24da031a1fc57",
+      "name": "4078东东",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-7bc57070cf275860",
+      "handle": "guest_2491e1b702c2b298dc86",
+      "name": "7173树",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-eaa9e801b3fd89e8",
+      "handle": "guest_69ce7123420a2808ab43",
+      "name": "5129小青",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-e5468d4dfa3a84c9",
+      "handle": "guest_8193ad7124d1edb047ea",
+      "name": "普通人_6518",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-99a08de3429d6abb",
+      "handle": "guest_d23d9395d44ad37fa2ed",
+      "name": "Mio_3245",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-91ff28ed1a4f404e",
+      "handle": "guest_f1a78568ba9755cf506f",
+      "name": "人间散步8135",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-70fcb51120124a36",
+      "handle": "guest_2c60fe8f520cefa7d81b",
+      "name": "5152Mio",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-324658b9b6893c28",
+      "handle": "guest_b0abf20fcb6e7533c973",
+      "name": "毛豆_182",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-bdef3e770a2dcc3a",
+      "handle": "guest_a4009e1fc76095c576cc",
+      "name": "乌米1856",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-6fd2f71bf12e2e5e",
+      "handle": "guest_90edc0d495a74b9aafab",
+      "name": "YY2590",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-6396b040a226bca4",
+      "handle": "guest_f5bae15fe078313e50ef",
+      "name": "慢半步_4100",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
+    },
+    {
+      "id": "guest-8446fa642ce4fce3",
+      "handle": "guest_f4e614464801b428227e",
+      "name": "5226aya_",
+      "bio": "",
+      "avatar": "",
+      "enabled": true,
+      "profileStatus": "approved",
+      "kind": "guest",
+      "sourceWork": "",
+      "inFollowing": false
     }
   ],
   "posts": [
+    {
+      "id": "l0-20261228165947-c15aee53-screen",
+      "author": "guest-eaa9e801b3fd89e8",
+      "createdAt": "2026-12-28T14:33:42.004Z",
+      "replyTo": "l0-20261228165947-c15aee53-6adb5b038faa",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "5129小青"
+      },
+      "text": "我上回去前台说了，问我是不是想看彩蛋。人还在银幕上说话呢，彩什么蛋啊"
+    },
+    {
+      "id": "l0-20261228165947-c15aee53-cut",
+      "author": "visitor-latebell",
+      "createdAt": "2026-12-28T13:53:25.521Z",
+      "replyTo": "l0-20261228165947-c15aee53-a3751816d14f",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261228165947-c15aee53-a3751816d14f/media/cap.webp",
+          "alt": "宿舍被子上反扣着一顶深蓝色棒球帽"
+        }
+      ],
+      "text": "笑死 上回给我剪得巨丑，靠它撑了一礼拜"
+    },
+    {
+      "id": "l0-20261228165947-c15aee53-6adb5b038faa",
+      "author": "guest-7bc57070cf275860",
+      "createdAt": "2026-12-28T12:52:43.474Z",
+      "replyTo": null,
+      "likes": 7,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "7173树"
+      },
+      "text": "电影还没演完就开大灯，能找谁投诉啊？"
+    },
+    {
+      "id": "l0-20261228165947-c15aee53-a3751816d14f",
+      "author": "guest-e5468d4dfa3a84c9",
+      "createdAt": "2026-12-28T09:31:53.203Z",
+      "replyTo": null,
+      "likes": 1,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/flat.webp",
+          "alt": "L0趴下伸舌头，头上有一圈弯线。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "普通人_6518"
+      },
+      "text": "说了盖住眉毛，剪完两条眉毛全在外面。气死"
+    },
+    {
+      "id": "l0-20261228165947-c15aee53-coat",
+      "author": "guest-70fcb51120124a36",
+      "createdAt": "2026-12-28T08:01:50.778Z",
+      "replyTo": "l0-20261228165947-c15aee53-loop",
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "5152Mio"
+      },
+      "text": "你自己搜过没。。我这一屏全是十个装二十个装的，谁家有这么多包等着坏啊。单个的到底有没有"
+    },
+    {
+      "id": "l0-20261228165947-c15aee53-clasp",
+      "author": "guest-91ff28ed1a4f404e",
+      "createdAt": "2026-12-28T07:59:33.778Z",
+      "replyTo": "l0-20261228165947-c15aee53-loop",
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "人间散步8135"
+      },
+      "text": "对，加个可拆卸。别买要拿钳子掰的，手疼"
+    },
+    {
+      "id": "l0-20261228165947-c15aee53-edge",
+      "author": "guest-324658b9b6893c28",
+      "createdAt": "2026-12-28T07:58:34.778Z",
+      "replyTo": "l0-20261228165947-c15aee53-loop",
+      "likes": 1,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261228165947-c15aee53-a436bdaf1d63/media/rattle.webp",
+          "alt": "红色旅行包上并在一起的两片长金属拉片"
+        }
+      ],
+      "guest": {
+        "name": "毛豆_182"
+      },
+      "text": "最烦这种，又大又响，走一步叮一下"
+    },
+    {
+      "id": "l0-20261228165947-c15aee53-loop",
+      "author": "guest-bdef3e770a2dcc3a",
+      "createdAt": "2026-12-28T07:38:49.778Z",
+      "replyTo": "l0-20261228165947-c15aee53-a436bdaf1d63",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "乌米1856"
+      },
+      "text": "拉链拉片。就搜拉片"
+    },
+    {
+      "id": "l0-20261228165947-c15aee53-a436bdaf1d63",
+      "author": "guest-99a08de3429d6abb",
+      "createdAt": "2026-12-28T07:36:35.778Z",
+      "replyTo": null,
+      "likes": 2,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261228165947-c15aee53-a436bdaf1d63/media/zip.webp",
+          "alt": "绿包的拉链小环上穿了一个粉色回形针"
+        },
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/cry.webp",
+          "alt": "L0双手捧在胸前，眼里流出两行泪。",
+          "fit": "contain"
+        },
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/cry.webp",
+          "alt": "L0双手捧在胸前，眼里流出两行泪。",
+          "fit": "contain"
+        }
+      ],
+      "guest": {
+        "name": "Mio_3245"
+      },
+      "text": "这玩意儿搜什么能单买啊，回形针又把我袖子勾了"
+    },
+    {
+      "id": "l0-20261228165947-c15aee53-b1c551eae73e",
+      "author": "guest-6fd2f71bf12e2e5e",
+      "createdAt": "2026-12-28T04:10:49.902Z",
+      "replyTo": null,
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "YY2590"
+      },
+      "text": "用显卡并行解析 JSON，里头讲到了映射、幺半群和前缀扫描。"
+    },
+    {
+      "id": "l0-20261228165947-c15aee53-quack",
+      "author": "visitor-mu",
+      "createdAt": "2026-12-28T03:47:09.570Z",
+      "replyTo": "l0-20261228165947-c15aee53-duck",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/heh.webp",
+          "alt": "L0半睁眼，嘴角轻微上扬。",
+          "fit": "contain"
+        }
+      ],
+      "text": "我倒喜欢人家回个好的鸭，光回个嗯我才烦呢"
+    },
+    {
+      "id": "l0-20261228165947-c15aee53-duck",
+      "author": "guest-d806791ce33a9fce",
+      "createdAt": "2026-12-28T03:43:31.767Z",
+      "replyTo": "l0-20261228165947-c15aee53-084713f1c311",
+      "likes": 6,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "半拍_9560"
+      },
+      "text": "完了你最后那个啊我也看成鸭了 好烦"
+    },
+    {
+      "id": "l0-20261228165947-c15aee53-084713f1c311",
+      "author": "news-surf",
+      "createdAt": "2026-12-28T03:27:43.767Z",
+      "replyTo": null,
+      "likes": 10,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "emote",
+          "src": "assets/emotes/l0/speechless.webp",
+          "alt": "L0抬眼向上看，嘴边有一团呼气线。",
+          "fit": "contain"
+        }
+      ],
+      "text": "有人捏了只小鸭子，问颜色是不是太黄了。\n「挺好的鸭」「还好鸭」「再黄一点也行鸭」\n我翻了半天，怎么连说不好看的也要鸭一下啊"
+    },
+    {
+      "id": "l0-20261228165947-c15aee53-game",
+      "author": "guest-c0d04a96a10e325c",
+      "createdAt": "2026-12-28T02:43:45.920Z",
+      "replyTo": "l0-20261228165947-c15aee53-4db5e1e1b6f3",
+      "likes": 1,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "4078东东"
+      },
+      "text": "佩服，现在忍住不用挺难的。我想的是去玩那种写程序种地的游戏，好歹别把怎么写给忘了"
+    },
+    {
+      "id": "l0-20261228165947-c15aee53-4db5e1e1b6f3",
+      "author": "guest-3365da58c718c9b2",
+      "createdAt": "2026-12-28T02:39:46.920Z",
+      "replyTo": null,
+      "likes": 3,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "aya__9134"
+      },
+      "text": "你们下了班还会关了人工智能助手，自己写点啥吗？\n\n我干活的时候用得可多了。轮到自己玩就爱挑个难点的慢慢抠。偶尔也让它搜搜代码、改个变量名什么的，剩下的基本都自己敲。好奇你们在写啥"
+    },
+    {
+      "id": "l0-20261228165947-c15aee53-2c1605df734d",
+      "author": "guest-c96d7bf3dfbd6e69",
+      "createdAt": "2026-12-27T23:16:18.920Z",
+      "replyTo": null,
+      "likes": 4,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261228165947-c15aee53-2c1605df734d/media/tabs.webp",
+          "alt": "翻谱搜索“码头”的结果，三条记录中一条已缓存"
+        }
+      ],
+      "guest": {
+        "name": "3801树"
+      },
+      "text": "翻谱，自己架的吉他谱搜索页。能查六线谱跟和弦谱，没广告，谱子缓存在自己服务器上。"
+    },
+    {
+      "id": "l0-20261228165947-c15aee53-15702b0655aa",
+      "author": "guest-c41ebcc35cf59676",
+      "createdAt": "2026-12-27T23:11:06.483Z",
+      "replyTo": null,
+      "likes": 0,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "6275一杯水"
+      },
+      "text": "让智能体替人干活，怎么把它关在划好的范围里？"
+    },
+    {
+      "id": "l0-20261228165947-c15aee53-amp",
+      "author": "guest-8446fa642ce4fce3",
+      "createdAt": "2026-12-27T22:20:57.254Z",
+      "replyTo": "l0-20261228165947-c15aee53-f83d7164e603",
+      "likes": 5,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "5226aya_"
+      },
+      "text": "欢迎欢迎。咱这儿有些人花起别人的钱来特别痛快，劝你升级的捂住耳朵就行。喜欢你那两张封套的摆法"
+    },
+    {
+      "id": "l0-20261228165947-c15aee53-f83d7164e603",
+      "author": "guest-6396b040a226bca4",
+      "createdAt": "2026-12-27T22:20:09.254Z",
+      "replyTo": null,
+      "likes": 9,
+      "canon": "derivative",
+      "media": [
+        {
+          "kind": "image",
+          "src": "posts/2026/12/l0-20261228165947-c15aee53-f83d7164e603/media/listening.webp",
+          "alt": "唱机下面新添的黑色合并功放，柜边靠着两张唱片封套"
+        }
+      ],
+      "guest": {
+        "name": "慢半步_4100"
+      },
+      "text": "总算把这台小合并功放买回来了。\n\n玩音响这么多年，每回在外头听到他家的都很喜欢，连长相都喜欢。偏偏搬回家的净是别的牌子，比这个贵得多的也买过。\n这回一家子都说，咱家那对箱子还没这么好听过。早买多省事啊。"
+    },
+    {
+      "id": "l0-20261228165947-c15aee53-wool",
+      "author": "guest-69332a3de6dde520",
+      "createdAt": "2026-12-27T17:53:43.815Z",
+      "replyTo": "l0-20261228165947-c15aee53-2638a904895c",
+      "likes": 2,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "南_6497"
+      },
+      "text": "现在织过什么了？有特别想要的东西就照着那个织，比较有劲。也可以拿洗碗布练针"
+    },
+    {
+      "id": "l0-20261228165947-c15aee53-2638a904895c",
+      "author": "guest-a875f4354664d4b0",
+      "createdAt": "2026-12-27T17:51:52.815Z",
+      "replyTo": null,
+      "likes": 1,
+      "canon": "derivative",
+      "media": [],
+      "guest": {
+        "name": "827一颗豆"
+      },
+      "text": "大家好，新来的！想学棒针，看到好多花样都想织。刚开始织什么比较容易呀？有什么小窍门也想听听，谢谢大家"
+    },
     {
       "id": "l0-20261227170534-743b8195-word",
       "author": "visitor-upsilon-upper",
@@ -43831,6 +44374,31 @@
     }
   ],
   "thumbnails": {
+    "posts/2026/12/l0-20261228165947-c15aee53-a3751816d14f/media/cap.webp": {
+      "src": "data/thumbnails/c542d56b27ff183e4753016c4b1a136a845c0dc1519359326b54d1ca76a37e4b.webp",
+      "width": 320,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261228165947-c15aee53-a436bdaf1d63/media/rattle.webp": {
+      "src": "data/thumbnails/7f315477eecb88ad255bc82040b2a738c10b5cd1829fc31ced04e6cf4762b91d.webp",
+      "width": 320,
+      "height": 240
+    },
+    "posts/2026/12/l0-20261228165947-c15aee53-a436bdaf1d63/media/zip.webp": {
+      "src": "data/thumbnails/1e7843593cae050ebe97516b9c9bc21467799108b5e818770f63e8a643bac52c.webp",
+      "width": 240,
+      "height": 320
+    },
+    "posts/2026/12/l0-20261228165947-c15aee53-2c1605df734d/media/tabs.webp": {
+      "src": "data/thumbnails/d6f1f889aa31afb83995c881608b745358ec590aa0b3501ea5a417bafcff4f45.webp",
+      "width": 320,
+      "height": 152
+    },
+    "posts/2026/12/l0-20261228165947-c15aee53-f83d7164e603/media/listening.webp": {
+      "src": "data/thumbnails/a1eb30d4c6f4ddfeb56afd9fbf7a6cc6bcb539ad8a9995cdae759642fa68a4f4.webp",
+      "width": 320,
+      "height": 180
+    },
     "posts/2026/12/l0-20261227170534-743b8195-e22a96f0ea84/media/cross.webp": {
       "src": "data/thumbnails/c60be82cbb7e4f85521927822cba3420c984e7aa69952b70664cf99bc5996770.webp",
       "width": 320,
