@@ -55,81 +55,15 @@
 
 ### 讨论 1
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：割牛肉。三百米外，卡车上的牛的尾巴还在晃，这边一沓子塑料袋已经握在了手里。
-
-2. **发言者 1**：对不起搞错了，不是这只。  
-     
-   是另外一个村的另外一只。  
-     
-   到的时候已经是散着白气的红肉了。  
-     
-   塑料板和羊皮边的议论听不清楚，门边的小狗耸动着鼻子。  
-     
-   挂钩挂在铲车上，勾着牛盆骨。退得过快的铲车差点把肋骨拖到尘土里。  
-     
-   秤边的人三五站立，等待刀与斧剁下的红与白，账本和笔即将把斤两变成金银。  
-     
-   直到人和鲜肉把把内脏抛给了板子和羊皮，聚向了负责粗加工的三轮车，秤才终于忙起来。  
-     
-   又有一位回到内脏边，放出牛粪，分出心脏。  
-     
-   牛粪像稻草一样摊在地上，一大摊，不是坨。  
-     
-   回了村。最开始那只牛被勾在挂钩上。
-
-3. **发言者 2**：牛肉放着我来\(\*´∀\`\)
-
-4. **发言者 3**：不敢想铜锅涮肉有多香\( ´ρ\`\)
+匿名摘要：一位参与者记录了买卖鲜肉时看到的场面，回帖有人聊起怎么吃。
 
 ### 讨论 2
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：其实 MITNC-1.0 和 MITNC-1.1 都不是我想要的，我想要的如下：  
-     
-   No license is granted to any entity \(or its affiliates\) to use, copy, crawl,  
-   index, train, fine-tune, or evaluate any commercial AI or machine-learning model  
-   using this Work while restricting access to the corresponding public model or  
-   service based on a user's country, territory, or geographic region.  
-     
-   For clarity, this condition does not restrict independent individuals or  
-   organizations from using this Work with third-party tools or services of their  
-   own choice.  
-     
-   两个问题：  
-   1、之前合入的 PR 没让签 CLA，还得声明哪些还是 MIT。  
-   2、会影响一些发行版分发渠道，导致那些渠道无法升级。
-
-2. **发言者 2**：想加就加，这还要问呢。Claude 封号时问过你吗？
-
-3. **发言者 3**：这属于伤害自己人，对敌人未伤分毫的东西  
-   你觉得 A\\ 都能说出 '我只会限制你，我自己没有任何限制' 这种话、不择手段毫无顾忌去收集数据的情况  
-   搞个 License 它会在意吗？
-
-4. **发言者 4**：你这是 NO AI 吧，也不只是 No Claude
-
-5. **发言者 5**：君子协定，对 Claude 无效
-
-6. **发言者 6**：众所周知，这个协议只能：  
-   1. 表明自己的态度  
-   2. 拦截其他 Claude 的用户  
-   3. 对 A\\ 以及他的内部模型没有任何作用
-
-7. **发言者 7**：改完了就不叫开源协议了，只能叫协议
-
-8. **发言者 8**：a/又没有原则,加不加都一样
+匿名摘要：有人讨论开源许可中能否限制特定的商业人工智能使用方式，回帖讨论条款的适用范围。
 
 ### 讨论 3
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**："Who's leading the investment?" \[blurred\]  
-     
-   \[链接隐去\] by a vc smokes and mirrors post, I tried to figure out how easy it is to make ai’s recover hidden information.Now i have a bit of knowledge into this so could guide it somewhat - but the ease and speed of it is staggering.
-
-2. **发言者 1**（回复第 1 条）：Direct link to proof of concept: \[链接隐去\]
+匿名摘要：有人用公开示例讨论遮挡后的信息是否仍可能被推断出来，并分享了演示。
 
 ### 讨论 4
 
@@ -175,37 +109,7 @@
 
 ### 讨论 9
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Windows based music server  
-     
-   Haven’t been around for a while, I wrote this over Xmas to solve a problem, linking it here in case it’s useful to someone else.  
-     
-   It’s a Roon like server, organizes a library of local music, plays to squeeze, UPNP/DLNA players. Unlike Roon it’s interface is web based. I have 3 or 4 different UPNP streamers here, so I consider that tested, I can only really test squeeze on my WiiM and sqeezeplay, it works there.  
-     
-   More details on the linked page. Most of the features are focused on what I use to organize my music, so YMMV.  
-     
-   Since it’s just a server and a webpage, I can probably build a Linux version if there is demand.  
-     
-   If you have an llm api account, there is an embedded llm chat, to play or organize the library, it also has an mcp server, if you want to control it through Claude Code or similar.  
-     
-         
-       
-         
-       Repository  
-       
-         
-           
-         发言者 1/music-player-releases  
-         
-     
-       
-         
-     \[图片省略\]  
-     
-     GitHub - 发言者 1/music-player-releases: Plays your own music around the house: browser,...  
-     
-       Plays your own music around the house: browser, UPnP/DLNA and Squeezebox players. Windows download.
+匿名摘要：一位开发者介绍自己为家中听音乐做的小工具，想知道其他人是否用得上。
 
 ### 讨论 10
 
@@ -372,21 +276,7 @@
 
 ### 讨论 20
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Verleso \(Clair Obscur: Expedition 33\)  
-     
-   \[图片省略\]Verleso4800×2700 2.45 MB  
-     
-   \[图片省略\]Verleso-Alpha4096×2304 317 KB  
-     
-   \[图片省略\]Verleso-Detail3000×2000 1.31 MB
-
-2. **发言者 2**（回复第 1 条）：GOAT Game  
-     
-   Clean renders :fire:
-
-3. **发言者 1**（回复第 2 条）：thank you so much \!\! :heart:
+匿名摘要：有人晒出一件受游戏启发的三维作品，几位回帖夸赞渲染效果。
 
 ### 讨论 21
 
@@ -506,29 +396,7 @@
 
 ### 讨论 28
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Fan is not running, and no sensors can be found  
-     
-   The first week or two of running the Ventuno Q, the fan would sporadically spin at very low RPM. I wrote a power virus to see what the box could do, and the fan still didn't kick in. Ran the same test on an EVK and got this:  
-     
-     \|                             │      EVK       │ Arduino, fan stopped │  
-     │ CPU FMA                     │  0.135 TFLOP/s │        0.132 TFLOP/s │  
-     │ CPU memory streaming        │       8.9 GB/s │             8.3 GB/s │  
-     │ GPU                         │  0.334 TFLOP/s │        0.149 TFLOP/s │  
-     │ NPU                         │   4.03 TFLOP/s │         3.99 TFLOP/s │  
-     │ Peak temperature \(NPU\)      │        65.6 °C │             106.6 °C │  
-     │ Peak temperature, CPU / GPU │ 60.2 / 61.7 °C │      101.5 / 99.6 °C  
-     
-   I installed a sensor app to try to troubleshoot this, but the sensor app can't find any sensors, so no cpu temperature or fan speed.  
-     
-   How do I determine if my fan is busted or I am just not getting the fan modes to cool the SoC?
-
-2. **发言者 1**（引用未收录发言）：发言者 2 Wow, fancy repo you got there. Need to do some reading to understand the how-to, but that is a lot of cool functionality. I am very jealous that you understand this board well enough to rearchitect the firmware. Anything that makes RPCs faster by thinking through the system is worth investing time in. Has QC made you an offer yet, :slight\_smile:
-
-3. **发言者 2**（引用未收录发言）：The one I have does spin pretty freely \(at least a few RPM\) if I blow on the fan, so it may be the fan.  
-     
-   I think you may have an early fan failure that should be under the hardware warranty.
+匿名摘要：有人发现开发板散热风扇行为异常，比较另一块设备后贴出测试现象，请教大家。
 
 ### 讨论 29
 
@@ -570,43 +438,7 @@
 
 ### 讨论 36
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Removing a failed my\_webapp install purged coolwsd \(Collabora\)  
-     
-   What app is this about, and its version: Collabora, 26.04.6~ynh1  
-     
-   What YunoHost version are you running: 12.1.46 \(stable\)  
-     
-   What type of hardware are you using: Old laptop or computer  
-     
-   Describe your issue  
-   Hello,  
-     
-   On 2026-12-24, after a failed my\_webapp install, Collabora went down \(502 on /hosting/discovery\). According to /var/log/apt/history.log, at 12:15:38:  
-     
-   apt-get ... autoremove --purge my-webapp--3-ynh-deps  
-     
-   purged not only that app’s PHP 8.6 packages, but also coolwsd \(26.04.7.1\), code-brand, the collaboraoffice\* packages and other Collabora dependencies.  
-     
-   collabora-ynh-deps \(26.04.6-1~ynh1\) stayed installed, although it depends on coolwsd and code-brand \(with no version constraint\).  
-     
-   Fix:  
-     
-   yunohost app upgrade collabora --force --no-safety-backup  
-     
-   \(the safety backup failed because /etc/coolwsd/coolwsd.xml was gone\)  
-     
-   After the fix, “apt-get -s autoremove” did not propose removing Collabora. I still marked its packages with “apt-mark manual”.  
-     
-   Any idea what caused this?  
-     
-   Thanks\!  
-     
-   Share relevant logs or error messages  
-   \[链接隐去\]
-
-2. **发言者 2**（回复第 1 条）：did you try remove collabora and resintall it ? I have to do this also a week ago…
+匿名摘要：有人遇到安装失败后原有服务一起失效的问题，恢复后仍想弄清原因。
 
 ### 讨论 37
 
@@ -614,33 +446,7 @@
 
 ### 讨论 38
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：\*\*标题\*\*  
-     
-   给 too many lemons 做了个攻略站，街上堆了 10 亿个柠檬，第一步是攒 3 美元买榨汁器  
-     
-   \*\*正文\*\*  
-     
-   一辆卡车把整条街埋在了柠檬堆里。怎么办？支个摊，卖柠檬水。  
-     
-   《Too Many Lemons》开局只能徒手捡两个柠檬，走到案板前切开、榨汁、装杯，再端去摊位卖。每杯 1 美元，跑完第一趟刚好赚 2 美元，离买一台手动榨汁器还差 1 美元。  
-     
-   我给这款游戏做了个中文玩家也能照着玩的攻略站，把第一笔生意怎么做、后面买什么设备、怎么跟朋友联机分工都整理了一遍。站里也能直接玩，电脑和手机浏览器都行。  
-     
-   我觉得最有意思的是，买完榨汁器之后，下一笔钱该花在哪儿？要是案板上总没柠檬，花 9 美元买个桶，一趟多拎几个，可能比花 12 美元换台更快的榨汁机划算。  
-     
-   想试一局可以选 \*\*Quick play\*\*，刷新或关掉页面就会结束这局。想下次接着玩，记得选 \*\*Play with saves\*\*。  
-     
-   \[Too Many Lemons\]\(\[链接隐去\]  
-     
-   有玩过的朋友吗？你们是先买桶还是先升级榨汁机？也想听听联机时谁最容易忙不过来。
-
-2. **发言者 2**：AI 写的文案？
-
-3. **发言者 1**：发言者 2 啊哈？这不尴尬了🥲
-
-4. **发言者 3**：发言者 2 百分百的，最后一句我懂，因为我也曾经让 AI 写过。
+匿名摘要：一位玩家分享自己做的经营游戏攻略，回帖有人怀疑介绍文字是人工智能写的。
 
 ### 讨论 39
 
@@ -660,67 +466,11 @@
 
 ### 讨论 41
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：A Pooh Bear Memory 🍯  
-     
-   \[图片省略\]Winnie\_the\_Pooh\_BlenderArtist\_Q933840×1800 4.72 MB  
-     
-   Some stories never leave your heart. :honey\_pot::deciduous\_tree:  
-     
-   Winnie the Pooh was one of my childhood favourites, and it will always hold a special place in my heart. Inspired by those beautiful childhood memories, I decided to recreate a little piece of that magical world in Blender.  
-     
-   A small tribute to a story that made childhood feel a little more magical. :heart:  
-     
-   Inspired by Winnie the Pooh  
-     
-   Created In Blender 5.3  
-     
-   Graded in photoshop  
-     
-   Assets are from sketchfab  
-     
-   \[图片省略\]Screenshot 2026-12-29 2104401132×529 615 KB  
-     
-   Viewport display
-
-2. **发言者 2**（回复第 1 条）：That’s very nice :grinning\_face\_with\_smiling\_eyes:
-
-3. **发言者 1**（回复第 2 条）：Thank you so much\! I really admire your work and have learned a lot from you :heart::heart:
-
-4. **发言者 3**（回复第 1 条）：nice work \!
-
-5. **发言者 4**（回复第 1 条）：It looks like CR’s feet are being clipped by that rock.
+匿名摘要：有人用三维软件重现童年喜欢的故事场景，分享制作成果。
 
 ### 讨论 42
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：3D Retro Character  
-     
-   What if the C64 never died? I made a real-time 3D character engine in its 16 colors  
-     
-   Hi everyone\!  
-     
-   I kept wondering what home computers would look like today if the golden age had never ended. So I made C64 3D Engine.  
-     
-   To be clear: it runs on a Windows PC, not on a real C64, and it’s not an emulator. It’s a love letter to the look of the machine.  
-     
-   What it does:  
-     
-   Loads 3D models and animations \(Mixamo works\) and renders them in real time  
-     
-   A Strict mode with the 16-color palette and big chunky pixels, and an Enhanced mode that takes more liberties  
-     
-   25 rendering styles: Gouraud, Phong, wireframe, CGA, VHS, point cloud, rotozoom…  
-     
-   Characters that feel alive: they look at you, blink, breathe, and can lip-sync to an audio file  
-     
-   The character in the video is called Echo, and she presents the demo herself. Her voice is synthetic, and I built the engine with the help of AI.  
-     
-   Video: \[链接隐去\]  
-     
-   Which rendering style feels the most “C64” to you? And what’s missing? Honest feedback welcome\!
+匿名摘要：一位开发者尝试把老式电脑的配色用于现代三维引擎，介绍这个实验。
 
 ### 讨论 43
 
