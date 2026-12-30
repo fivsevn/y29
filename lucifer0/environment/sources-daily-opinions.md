@@ -155,102 +155,7 @@
 
 ### 讨论 5
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Re: \[求助\] 如果是你/妳願意再給對方機會嗎？  
-     
-   哎，我真的覺得老公沒有很差欸  
-   但妳的困境我大概能了解  
-   我幫妳分析一下  
-     
-   —  
-     
-   首先  
-   一：老公家境不錯，薪水家用也給的可以；這個條件是好的。  
-   （但每次拿出來說嘴和情勒Bad）  
-     
-   二：老公看起來會去運動，在那方面的事情上也對妳是渴望的；功能ok  
-   （但運動頻率太常加上結束又跑去鬼混\+要的時候不看妳狀態意願Bad）  
-     
-   三：老公看起來在照顧家庭和對孩子的渴望上是有的  
-     
-   四：這點我覺得也最重要，我覺得他是會認錯的人；但有沒有改變？這個我不知道只有你  
-   知道。  
-   我覺得會認錯已經贏80%的人了，剩下就是看看有沒有辦法真的改變；只要能改變，就有  
-   機會。  
-   而且他現在弱勢下風，籌碼跟談判權在你手上，大可以利用這次機會好好溝通教育和約法  
-   三章。  
-     
-   —  
-     
-   綜合以上  
-   要不要給機會  
-   我覺得可以從兩個面向出發思考  
-   那就是「理性」與「感性」  
-     
-   —  
-     
-   先說我自己，我是理性派  
-   看起來先生在經濟、生理上ok、也有育兒和認錯這些都沒有大錯，要知道有一堆是連最基  
-   本的經濟和性功能都有問題的另一半；我自己會選擇對小孩跟對現況最好的方式就是維持  
-   著，然後自己也慢慢在經濟上心理上做準備。  
-     
-   但我會明確告訴對方，現在這個時間點就當作「觀察起始日」；能不能繼續婚姻我們一起  
-   努力，你要改掉你那些壞毛病，我也會好好調整自己的心情盡力去Sup你。  
-   約法三章  
-   你興趣去做但家務孩子也要顧  
-   爭執只對事情不要講有的沒的  
-   把我心靈狀態顧好我也會給你你需要的心理與生理的情緒價值。  
-   去嘗試看看，真不行就止損。  
-     
-   看看有沒有緣分當終身的隊友，越來越愛；如果不行，女兒長大我們責任告一個段落就各  
-   走各的。  
-     
-   我自己看過類似的通常繼續有6-7成都還是走不久，但因為大部分都是有一方真的很爛；  
-   但我覺得你們兩個都還可以感覺不至於不行？  
-     
-   —  
-     
-   再來就是「感性」派  
-   感性就非常簡單  
-   你問看看你自己還有沒有「愛」他？  
-     
-   有，那你願不願意給他機會？  
-   沒有，那你願不願意試著重新愛上他？  
-   就這麼簡單。  
-     
-   感覺妳目前就是情緒上很不開心，所以很想趕快抽身不要再管這些有的沒的了；但感性用  
-   事是真的蠻容易後悔或是沒想清楚的，建議冷靜後再想想。  
-     
-   —  
-     
-   選那個都沒有錯，因為變數太多沒人能預知結果。  
-   他會不會變好、妳會不會幸福、他會不會過更好、亦或是一蹶不振，Who knows ？  
-     
-   我自己會理性給機會，再觀察。  
-     
-   如果要直接感性硬幹到底，妳要想歐；現在是對方\+家長都還保持一個和平在挽留妳，是  
-   妳籌碼最多最能喊的時候；一旦真的撕破臉要法院見，不但小孩未必是妳的；搞不好連離  
-   婚條件都很差。  
-   妳先生跟婆婆這種人其實我看過蠻多蠻典型的，就是他們認錯一定是很真誠很努力的挽留  
-   你求你原諒；因為還把妳當「自己人」，但只要撕破臉一定也是最狠的不會讓那種。  
-   對妳真的好嗎？姐妳要想清楚...
-
-2. **发言者 2**（回复第 1 条）：這篇我蠻認同的,觀察期可以拉長,或是加簽協議
-
-3. **发言者 3**（回复第 1 条）：所以我覺得離婚也不錯， 不離不知道， 離了可能就會
-
-4. **发言者 3**（回复第 1 条）：發現， 從住免錢變成租房， 從拿了家用還有錢存變成
-
-5. **发言者 3**（回复第 1 条）：自己要掏出生活費和一子的養育費，還想當主顧會是
-
-6. **发言者 3**（回复第 1 条）：什麼情境。
-
-7. **发言者 1**（回复第 1 条）：確實。我比較不懂原Po那兩篇一堆人推文說這個男人世
-
-8. **发言者 1**（回复第 1 条）：界爛趕快離開，真的有這麼爛嗎？
-
-9. **发言者 4**（回复第 1 条）：網友覺得都不重要啊 重點是她自己想離
+匿名摘要：一位参与者谈起一段伴侣关系中要不要再给彼此机会，回帖认为更要紧的是当事人自己如何选择。
 
 ### 讨论 6
 
@@ -262,93 +167,11 @@
 
 ### 讨论 7
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Speakers/Streamers/DAC to pair with Nait 50  
-     
-   I just bought a Nait 50 - at a highly discounted price from a dealer in Noo York.  
-     
-   Currently hooked up with a Schiit Mimir and Triangle speakers.  
-     
-   Curious as to which steamers/dac, speakers - nait 50 owners pair the amp with.
-
-2. **发言者 2**（回复第 1 条）：Do a search
-
-3. **发言者 3**（回复第 1 条）：There are 2 groups, one focussing on the look, buying streamers with the same size of the box, and black. The second focusing on sound quality first.  
-     
-   So Eversolo, Cyrus, Wim….and Nd5xs2, Ndx2 and Nd555.
-
-4. **发言者 4**（回复第 1 条）：\[图片省略\]10000740361920×2560 847 KB  
-     
-   \[图片省略\]10000740351920×1440 446 KB
-
-5. **发言者 5**（回复第 1 条）：I use Harbeth P3ESR and a Naim Atom HE. :slightly\_smiling\_face: :grinning\_face: :grinning\_face: with Witch Hat Phantom speaker cable, Naim Full Fat Power Line \(for each of them \) .  
-     
-   As a short-term , Nain RCA to DIN cable \(coming this week\) and in the long-term the plan is for Naim HiLine or Chord Epic interconnect
-
-6. **发言者 6**（回复第 1 条）：\[图片省略\] 发言者 1:  
-     
-   Currently hooked up with a Schiit Mimir and Triangle speakers.  
-     
-   There’s nothing wrong with Schiit DACs \(I have several as I’m a fan of their time and frequency domain optimized filters\). However, the Nait 50 deserves a better DAC than the Mimir. At least a Bifrost in the Schiit world.
-
-7. **发言者 7**（回复第 1 条）：ND5XS2 with Ndac and XPSDR. Listening to that combo now and it’s wonderful.
-
-8. **发言者 8**（引用未收录发言）：I can recommend a node icon. I use it in my 2nd system upstairs  
-     
-   ICON—NN50–ATC SCM11  
-     
-   Nice pairing and not bad aesthetics
-
-9. **发言者 3**（回复第 1 条）：\[图片省略\]8d2b42fc0454b60cb000eeccbb218abc9497efa3fd7517f2824161e082a15b98.0900×900 56.3 KB  
-     
-   1k.  Qobuz Tidal Amazon streaming and local storage.
-
-10. **发言者 9**（引用未收录发言）：I’ve not tried the Cambridge streamer but I do \(still\) have a DAC Magic 100.  Performance was crippled by the off-board SMPS and replacing it was a real game changer.  My concern with the MNX10 would be that the PS is now on board and may be limiting the SQ that could otherwise be achieved.  
-     
-   I’ve been pleased with ifi Zen Stream \(off board PS\) but it needs a DAC.
-
-11. **发言者 10**（回复第 1 条）：For $1,000 I would recommend a wiim ultra for versatility, neutral sound and looks which would leave around $700 for speakers to suit your room. Mxn10 is apparently slightly more musical but limited inputs. The speakers are the biggest variable, need to match your room and taste
+匿名摘要：有人买到心仪的音响器材，想看其他人的配套设备。回帖有的让他自己搜，有的直接发照片，也有人聊外观和音质的取舍。
 
 ### 讨论 8
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Instelling voor "Horses" field op cycle path  
-     
-   Rond zoetermeer vond ik een hoop fietspaden met tag “horses:unknown”. Er lopen hier regelmatig paarden op het fietspad, persoonlijk regelmatig gezien en ook de vele paardenpoep op de paden bewijst dat.  Ik dacht dat “no” hier de juiste instelling is.  
-     
-   某参与者 wees me erop dat dit nu aangeeft dat paarden ook niet in de berm mogen. En dat is natuurlijk ook niet de bedoeling. Al is het op sommige plaatsen de berm wel te smal, dat is dan aan de ruiter zelf om te beoordelen.  
-     
-   Waarop moet ik dan “horses” tag zetten? Of had die nooit moeten worden toegevoegd? Als ik op NL:Tagging van Nederlandse wegen - OpenStreetMap Wiki kijk zou je denken dat die tag hier eigenlijk helemaal niet hoort
-
-2. **发言者 2**（回复第 1 条）：Ik dacht eigelijk altijd dat horse=no default is.  
-     
-   Je hoeft dat inderdaad niet toe te voegen.  
-     
-   Fietspaden routeren niet voor ruiters. Dat is wettelijk niet toegestaan.  
-     
-   Wanneer een ruiterroute een stukje over een fietspad loopt tag ik de uitzondering horse=permissive .. er van uitgaande dat de ruiter dan zoveel mogelijk de berm volgt.
-
-3. **发言者 1**（引用未收录发言）：Ik heb even geprobeerd of ik de “horses” tag weg kan halen.  
-     
-   In de “allowed access” tabel lukt me dat niet.  
-     
-   In de “tags” tabel kan ik “horse” \(nu zonder s\) wel weg halen  
-     
-   maar in “allowed access” tabel wordt “horses” dan niet verwijderd.  
-     
-   Het is me niet duidelijk hoe dit werkt in de editor
-
-4. **发言者 1**（引用未收录发言）：Inderdaad, no is default voor cycle way. Dan is al die tags weghalen \(ik heb ze al op ‘no’ gezet\) alleen maar extra werk.  
-     
-   Maar iets is dan toch wel raar. Klopt de suggestie van 某参与者 dat paarden met “horses=no” niet in de berm mogen? En mogen paarden in de berm van het fietspad?
-
-5. **发言者 1**（引用未收录发言）：Ja ik kan de “horse” tag verwijderen. Maar “horses” staat ook in “allowed access” en hoe verwijder je die dan? Ik gebruik de standaard openstreetmap editor.
-
-6. **发言者 2**（回复第 4 条）：De regel horse=no kan ook weg. Maar het ligt natuurlijk aan de kaartenmaker \(router\) wat hij er mee doet.  
-     
-   Een ruiterkaart zou de default  kunnen negeren en dan kan er beter geen horse=no staan net als we geen motor\_vehicle=no op een paaltje zetten, want dan loopt het verkeerd met de bromfietskaart.
+匿名摘要：地图编辑者问自行车道上的骑马通行信息应怎样填写，回复谈到现实使用情况和当地规则。
 
 ### 讨论 9
 
@@ -386,31 +209,11 @@
 
 ### 讨论 10
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Stop right hand finger pain  
-     
-   I have been knitting for decades but recently I get finger pain in right hand.  It is arthritis I think, maybe it’s due to having fingers bent, holding yarn between thumb and forefinger, other fingers curled.  I have tried to modify yarn grip, so my fingers were out straight, curled around my pinky finger, under next two and over index, but it’s so slow and clumsy.  I don’t think I’m in the best pattern to start to try to continental knit as I’m doing a k2P2 pattern.  Any ideas?
-
-2. **发言者 2**（回复第 1 条）：Oddly enough I find handwashing dishes in hot water helps a lot with my hands.  The moist heat with hands moving is what does the trick I think.  For knitting I do all I can to minimize hand and finger movement and never ‘grip’ the needles or yarn. I hope you find your solution soon.
-
-3. **发言者 1**（回复第 1 条）：Thanks for all those tips.  I have found Cotswold lavender muscle rub nice too use on the hands to relieve the aches a bit.  I also make myself stop for a bit.  The shoulder pain did stop when I changed to short interchangeables.  It’s just finger pain and base of thumb mostly.  I decided it was arthritis as my mum got it too.  I haven’t got any deformity like she had though.
+匿名摘要：一位编织爱好者最近手指疼，向有类似经历的人打听。
 
 ### 讨论 11
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Hilfe?\!?  
-     
-   Hallöchen, Its Bean a While.  
-     
-   Kurze Frage, ich habe am 17.12 etwas im RBTV Shop bestellt. Dort stand die Sachen sind Vorrätig, nun steht es allerdings immer noch nur auf „Bestätigt“ und es passiert nichts weiter. Bezahlt ist die Bestellung ebenfalls direkt am 17. Das ist leider sehr ärgerlich da es eigentlich morgen nachträglich als Weihnachtsgeschenk verschenkt werden sollte.  
-     
-   An wen kann ich mich nun wenden, die Bohnen? Oder shopify? um zu fragen wie es denn jetzt ausschaut und wie der Stand der Lage ist.  
-     
-   LG  
-     
-   Davio
+匿名摘要：给人准备的节日礼物付款后迟迟没发出，下单的人不清楚该联系哪一方。
 
 ### 讨论 12
 
@@ -424,11 +227,7 @@
 
 ### 讨论 13
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：靠，本来在外面边玩边找工作，突然发现明天的旅馆价格翻了一倍还不好订到，一查发现不少小情侣专门去订旅馆跨年，现充都去给我爆炸吧
-
-2. **发言者 2**：那确实很爆炸了，边上学校是吧
+匿名摘要：出门在外的人临时发现跨年住宿难订又涨价，发帖抱怨。
 
 ### 讨论 14
 
@@ -513,12 +312,7 @@
 
 ### 讨论 16
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：某社区: How do I get back into an IT job after a 3-year hiatus?  
-     
-   Hi HN, around 3 years ago, I went through a really rough patch. I ended up quitting everything, and went back to my family in the countryside.I acknowledge that I quit right at the beginning of the big AI boom so I assume a lot of things have changed since then.How much has the industry changed during that time, and what should I focus on to get back into a stable IT job? Or is it even a good idea at all, as of now?  
-   For reference, I used to work as a somewhat semi-experienced Java developer.
+匿名摘要：一位做过开发的人在离开行业一段时间后，想知道现在该怎样重新求职。
 
 ### 讨论 17
 
@@ -574,75 +368,7 @@
 
 ### 讨论 19
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：\[閒聊\] 2026年總結  
-     
-   是否同意記者抄文：NO  
-     
-   上面討論頻率的回文，板友rnwk寫的是真的好  
-     
-   我們家也的確差不多是這樣，平常沒事也是要抱要親  
-     
-   時間到了自然會約，上班、出遊太累了，健身房太認真了就補隔天  
-     
-   上週下了班一堆鳥事心情很差，老婆坐在對面吃飯，我說:老婆妳可以對我笑一下嗎  
-     
-   她歪著頭對我笑說怎了啦? 我說看妳笑，我心情會好一點 PS:女兒這時已在旁邊翻白眼  
-     
-   當天晚上就約睡前了  
-     
-   頻率的話也是在網路看到有人分享app可以記錄下來，而且他的次數超高  
-     
-   2025年時就開始有紀錄，但都沒有很確實  
-     
-   今年覺得好像應該確實記下來，轉成圖表之後看滿有趣的  
-     
-   常常還會被老婆提醒紀錄了沒\!  
-     
-   \[链接隐去\]  
-   \[图片省略\]  
-     
-   用的App是一個隨便找的免費軟體\(Sex Tracker\)，單個月看介面還行  
-     
-   但是要總結時就沒有很完整，Partners 可以儲存多人，可是我選項只有1人\(XD\)  
-     
-   \[链接隐去\]  
-   \[图片省略\]  
-     
-   把數據丟給AI做了這圖，老婆說55次平均一周一次算及格了。 我:今年KPI達標\!  
-     
-   如果沒有出差分開、感冒、帶小孩出國10天，感覺可以再往上增加?  
-     
-   \[链接隐去\]  
-   \[图片省略\]  
-     
-   在一起第17年，還是每天想黏在一起，明年邁向第18年\!  
-     
-   補一張昨天的日常對話  
-     
-   \[链接隐去\]  
-   \[图片省略\]
-
-2. **发言者 2**（回复第 1 条）：這不是閒聊，是放閃吧......
-
-3. **发言者 2**（回复第 1 条）：啊板上分類是閃光XD
-
-4. **发言者 3**（回复第 1 条）：好閃好閃
-
-5. **发言者 4**（回复第 1 条）：很棒，我覺得女生跟情緒價值真的很重要；男生真的會
-
-6. **发言者 4**（回复第 1 条）：很開心，可惜好像真的蠻難的。
-
-7. **发言者 3**（回复第 1 条）：  我也覺得男生跟情緒價值很重要，女生會很開心，可
-
-8. **发言者 3**（回复第 1 条）：可惜好像蠻難的。畢竟有些人會精進自己，有些人先檢
-
-9. **发言者 3**（回复第 1 条）：討伴侶
-
-10. **发言者 5**（回复第 1 条）：重點是夫妻"兩個人都覺得可以，就是正常"啊
-
-11. **发言者 6**（回复第 1 条）：婚姻版也在發年報？？
+匿名摘要：有人回顾今年和伴侣相处的日常，回帖打趣连这里也有年报。
 
 ### 讨论 20
 
@@ -772,91 +498,11 @@
 
 ### 讨论 26
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Quarter-zip Sweater and Puffer Jacket Thank You Cards  
-     
-   I am lucky enough to have some thank you cards to write nowadays. I decided to put these fun\(ny\) zipper dies to use which lead to using both a knit and a quilted embossing folder.  
-     
-   \[图片省略\]2026XmasTY-01440×576 102 KB  
-     
-   \[图片省略\]2026XmasTY-02576×344 77.6 KB  
-     
-   I felt like the zipper pull needed a little pizzaz so I cut snowflakes to keep it wintery.  
-     
-   I thought I should have some sheen to the papers for the puffer-look cards which was fun. Because I decided to make these cards horizontal, I found a smaller snowflake die.  
-     
-   \[图片省略\]2026XmasTY-03576×483 89.1 KB  
-     
-   \[图片省略\]2026XmasTY-04429×576 81.3 KB  
-     
-   I also had a good time finding garment-ish prints among my papers to put behind the open zipper.  
-     
-   I stamped a “thanks a bunch” sentiment inside.  
-     
-   \[图片省略\]2026XmasTY-05576×424 34 KB
-
-2. **发言者 2**（回复第 1 条）：Honestly, you could make a living selling your creations \(but that would potentially snuff the fun out of them for you so I’m glad you don’t\).  
-     
-   These are both fun and really well made. Love them\!
-
-3. **发言者 3**（回复第 1 条）：So pro looking, really impressive. Something like this would be perfect for hiking, camping, ice fishing theme. Or cocoa, sweaters, varsity… so many ideas. Really cool.
-
-4. **发言者 4**（回复第 1 条）：Those are great\! I love the snowflake detail. I also spent yeaterday making cards, but can’t share them just yet alas.
-
-5. **发言者 1**（回复第 1 条）：Thanks so much, y’all\! I appreciate you kind words so much\!  You all know how it is - these things can take a couple hours each and that’s one expensive card\!  
-     
-   发言者 4 I hope you enjoyed your card-making time as much as I did\!
-
-6. **发言者 5**（回复第 1 条）：You did a stellar job with the color combos, the background paper choices, all of it.   As much as I enjoy quilting, the knit ones are my fave\!  That texture with the snowflake pull resting on top - I just love it\!  What a great use for those dies and embossing folders\!
-
-7. **发言者 6**（回复第 1 条）：I love these\! They are soooo cute\!
-
-8. **发言者 1**（回复第 1 条）：Aw, thank you, pals\! I loved how my various supplies came together serendipitously on this\!
-
-9. **发言者 7**（回复第 1 条）：Wow, amazing. I love these\!
-
-10. **发言者 1**（回复第 9 条）：Thank you\! And welcome to 某社区\!
+匿名摘要：有人用压纹和拉链造型做成衣服样式的感谢卡，几位回帖者聊起细节和其他可以套用的主题。
 
 ### 讨论 27
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：看到有一个妈妈追赶自己家乱跑的小孩，感觉好像回到了童年。  
-     
-   当时我妈也是这么追我的，一边追，一边叫我别跑。  
-     
-   我当时在前面跑，还觉得我妈傻，她拿着菜刀追我竟然还叫我停下来。
-
-2. **发言者 2**：\( ﾟ∀。\)7
-
-3. **发言者 1**：最后我跑到楼上天台，威胁她再过来我就跳下去了。  
-     
-   她当时只是想砍我，并不想让我死，所以收手了。
-
-4. **发言者 3**：？
-
-5. **发言者 4**：刚来，什么时候开始烧大便
-
-6. **发言者 5**：居然是综1\( ☉д⊙\)
-
-7. **发言者 6**：9xl预备
-
-8. **发言者 7**：\(　д \) ﾟ ﾟ是错版了还是真事
-
-9. **发言者 1**（回复第 8 条）：\[引用第 8 条\]  
-     
-   \( ﾟ∀。\)感觉或多或少都有些吧这种情况，我隔壁栋的朋友还会因为吃饭没吃完被直接拿碗砸脑袋  
-     
-   当时我在他家做客，看到后感觉我爸妈叫我把嚼不烂吐了出来掉地上的食物再捡起来吃回去也不算什么了
-
-10. **发言者 8**（回复第 9 条）：\[引用第 9 条\]  
-     
-   正常是没有这种情况的  
-     
-   这下真是允许dAM逃离原生家庭了\( ﾟ∀。\)
-
-11. **发言者 1**：想砍这事儿我记得是因为那天我周末作业没写完
+匿名摘要：看到孩子在前面跑，家长在后面追，楼主想起自己小时候挨罚的事。
 
 ### 讨论 28
 
@@ -886,237 +532,27 @@
 
 ### 讨论 29
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：所有人 \[跨年欢聚学习邀约\]  
-   各位同事：  
-             岁末收官，聚力迎新。诚邀办公室全体成员及管理层，于 2026 年 12 月 31 日（周四）晚上 20:00，齐聚会议室共同观看跨年演讲。  
-   一场年末思想盛宴，搭配零食饮品，在松弛的氛围里一起学习、互通想法，告别过往，奔赴新一年。  
-   期待大家准时到场，共度这场有收获、有温度的跨年时光  
-          
-          
-           
-   去年哥们提前溜了，跑去人挤人的地方跨了个年，虽说不咋地，也比这强  
-   员工福利越来越穷酸不说，你还支配上了。。
-
-2. **发言者 2**：“思想盛宴” 真够招笑的，这领导还真把自己当葱了...
-
-3. **发言者 3**：老登还跨个鸡儿的年，找到安静的角落打胶，打游戏，刷视频不比这个强
-
-4. **发言者 4**："你就框框吃，连吃带拿"
-
-5. **发言者 5**：煞笔老登老板  
-   我老板也让我们看过，那个傻叉罗振宇的跨年演讲，不过我们是节后来看的。正常上班时间看，能忍。你这个就太过分了！！！
-
-6. **发言者 6**：哈哈哈，比我当年呆过的傻 x 外包公司的年会还傻 x
-
-7. **发言者 1**：发言者 2   
-   可能是老登打开豆包输入：“给我一段让员工参与跨年直播的通知词”  
-   才来的这么破绷的词
-
-8. **发言者 1**：发言者 3 还真是，打个胶至少还能从今年爽到明年
-
-9. **发言者 1**：发言者 4 这么点零食，不带搭理他的。我一直以为怎么也得去餐馆聚个餐再回来“学习”
-
-10. **发言者 1**：发言者 5 要是你公司这样的方式来，我还不至于发这条帖子。跨年夜我陪着老登看这些，这不闹呢？
-
-11. **发言者 7**：厉害了这老板
+匿名摘要：一份占用节日晚间时间的集体活动通知引起吐槽，回帖也在议论组织者。
 
 ### 讨论 30
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：某社区: Openloss – Benchmarking 172 open-weight base LLMs by compression  
-     
-   Hey HN\! I scored various open-weight LLMs with perplexity-like scoring \(bits per byte\), similarly to the Anthropic and OpenAI postsOnly base models are scored \(non-instruct\), ideally pure next-token predictors although recently even base models undergo some chat / instruction training before post-training \(more on that on the website\).The scoring is subdivided into code, math, and blogsBlogs is particularly interesting, as you can see how the public intuition that Gemma 31B and OG Llama 70B models are the most "tasteful" writers seems to emerge here tooLet me know what you think\!
+匿名摘要：有人分不同文体比较语言模型压缩文本的效果，发现其中一类的结果和日常阅读印象有点吻合。
 
 ### 讨论 31
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Excurio Pirates  
-     
-   Game-ready assets created for a VR project as part of the Deep3dstudio team  
-     
-   All models except the Captain are under 15k tris.  
-     
-   The faces are 3D scans. All sculpting was done entirely in Blender, though the sculpt renders were made in ZBrush.  
-     
-   ArtStation  -  \[链接隐去\]  
-     
-   \[图片省略\]Chara2PirateSmugglerShane \(4\)2720×3840 3.81 MB  
-     
-   \[图片省略\]Chara2PirateSmugglerShane \(1\)6000×5975 4.98 MB  
-     
-   \[图片省略\]Barbe\_Noir \(1\)6000×5975 4.55 MB  
-     
-   \[图片省略\]Chara2MerchantCaptainCraig \(1\)6000×5975 4.42 MB  
-     
-   \[图片省略\]Chara2MerchantCaptainCraig \(4\)2160×3840 2.57 MB  
-     
-   \[图片省略\]Chara2Vane \(1\)6000×5975 4.18 MB  
-     
-   \[图片省略\]Chara3BuccaneerBuck \(1\)6000×5975 4.57 MB  
-     
-   \[图片省略\]Chara3MerchantSailorBillyMeso \(1\)6000×5975 4.9 MB  
-     
-   \[图片省略\]Chara3MerchantSailorBillyMeso \(4\)2160×3840 2.13 MB  
-     
-   \[图片省略\]Chara3NassauProstitutePriscilla \(1\)3000×2988 526 KB  
-     
-   \[图片省略\]Chara3PressGangGaspard \(1\)3000×2988 485 KB  
-     
-   \[图片省略\]Chara3PressGangGaspard \(4\)2840×3840 2.54 MB  
-     
-   \[图片省略\]Chara3SettlerSebastian \(1\)6000×5975 4.44 MB  
-     
-   \[图片省略\]Chara3SettlerSebastian \(4\)2720×3840 2.7 MB
-
-2. **发言者 2**（回复第 1 条）：The guy in blue looks very much like someone I know, lol.  
-     
-   \(A very wonderful man, actually, not piratical in the least.\)
+匿名摘要：参与制作虚拟现实场景的人分享了几个人物模型，介绍了面部和服装的制作过程。
 
 ### 讨论 32
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Urika &gt; 552 interconnect options?  
-     
-   Hi all  
-     
-   Question if I may to people using LP12s and Urika I, what interconnects are you using to your naim amp? If only Linn made a silver rca to din I would simply stick with that, as it is in keeping with what Linn are intending to put out as a source sound, but I am told that best to avoid using Naim rca inputs - any thoughts on that?? And any recommendations on a neutral cable that will just let the LP12-goodness through as intended? :slightly\_smiling\_face:  
-     
-   I need to make a decision before my newly ordered LP12 is made up, difficult choice as I don’t have ready access to try out different cables… I am using Chord Music for ND555 but somehow doesn’t feel the right choice for the LP12 \(although I am still trying to figure out why I am feeling that, aside from the cost\!\)
-
-2. **发言者 2**（回复第 1 条）：Standard Linn silvers rca-rca for me. Into 332, but used the same into 222 and 272 before that. Perhaps a bit unadventurous but never really thought anything was lacking. I’ll be interested in what you.
-
-3. **发言者 3**（回复第 1 条）：I have LP12 Klimax, Urika I. I use Linn Silvers RCA. They sound good to me.  
-     
-   Nothing wromg with using RCA inputs on 552DR.  
-     
-   Good luck\!
-
-4. **发言者 1**（引用未收录发言）：Thanks - I do remember preferring lavender to the hi-line when I was using an nds into the 552. Had more life to it in my system. I am nervous about installing say the lavender and then being stuck with it \(not easy to access Urika to swop cables ?\) I guess superlumina could be an option, but not seeing \(yet\) any people using this with the lp12…
-
-5. **发言者 1**（引用未收录发言）：Thanks 某参与者. That could be an option. Although whilst I love what Music does to the steamer, it is a big sounding cable and I am not sure the LP12 needs that adding into the mix :thinking:  
-     
-   Do you recall how Music sounded vs the silver - as silver is my only reference point at this moment. Do you feel it added more warmth ? \(I don’t want anything warmer than the silvers\)  
-     
-   Thank you\! :folded\_hands:
-
-6. **发言者 4**（引用未收录发言）：\[图片省略\] 发言者 5:  
-     
-   I’m changing to a different amplifier.  
-     
-   \[图片省略\]Spill632×447 316 KB
-
-7. **发言者 5**（回复第 6 条）：You might be the first to know, 发言者 4, once I’ve made the mains supply adjustments which we’ve been discussing. :\+1:t3:
-
-8. **发言者 5**（引用未收录发言）：Sarum T does have a mind if its own, but Peter at \[某参与者\] installed mine.
-
-9. **发言者 1**（回复第 8 条）：lol
+匿名摘要：有人想给唱机换连接线，问用相近设备的人听感如何。回帖聊到各自装过的线和接口。
 
 ### 讨论 33
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Frogging with yarn held double  
-     
-   Hi all,  
-     
-   I have just about decided to frog the Aran Cardi I’ve been working on for a few months. I was finally able to try it on, and the dolman/batwing sleeve is just so bulky I won’t find it comfortable. I’m working in a thinner yarn held double…is there an easy way to frog and roll it back up separately, or is this just going to be one of those really annoying things?
-
-2. **发言者 2**（回复第 1 条）：It could be a annoying thing if you doing it alone. It could be a fun if you can make it a family thing :grin: one person to frog it and two to roll it, at least asier if frogged yarn got twisted so you can stop often and untwist it.  
-     
-   Go girl … You can do it \!\!\!
-
-3. **发言者 3**（引用未收录发言）：This is a really nice design. Great if you can work straight from the sweater\!\!
-
-4. **发言者 4**（引用未收录发言）：Stunning poncho. I’m interested in how the crocheting is working out without washing the yarn to relax it. Let us know how it’s going please.
-
-5. **发言者 1**（回复第 3 条）：It makes it a bit bulky to carry around, but I can work on my smaller projects when I go off to one of my knitting groups.
-
-6. **发言者 1**（回复第 4 条）：I plan to start on it today or tomorrow, so should know soon\!
-
-7. **发言者 1**（回复第 1 条）：I did half this swatch with yarn I frogged and wound onto the ball, which straightened it a lot, and half straight from the sweater. I don’t see enough difference to matter, do you?  
-     
-   \[图片省略\]10000182701920×1920 915 KB
-
-8. **发言者 4**（回复第 7 条）：Looking very nice. The crochet fabric takes away any difference in the yarns that stockinette stitch might show. It’s a beautiful combination of colors which shows up so well in crochet.
-
-9. **发言者 3**（回复第 7 条）：Looks great.  
-     
-   I’ve never washed frogged yarn before reusing it, I’m such a rebel \(lazy\)\!
-
-10. **发言者 1**（回复第 9 条）：I haven’t either\! But sometimes, just winding it into a ball straightens it some. Doesn’t seem to matter with this yarn, which is already textured. Fibra Natura Cobblestone.
-
-11. **发言者 1**（回复第 1 条）：And that was working up to be entirely too stiff and thick.  Rethinking yet again. I may end up frogging it back into balls after all, so it doesn’t sit any longer and get even more curly.
+匿名摘要：一件双股线织的外套试穿后袖子不合适，楼主问如何方便地拆开绕回两团，有人建议拆着直接织。
 
 ### 讨论 34
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Eure Top Spiele des Jahres 2026  
-     
-   Hier ein thread dazu welches eure liebsten spiele des Jahres waren. Am besten getrennt zwischen Spiele die dieses Jahr erschienen sind und welche die ihr erstmals 2026 gespielt habt aber die schon länger verfügbar sind.  
-     
-   Erst wollte ich top 3 machen aber vermutlich besser ohne harte Einschränkung.
-
-2. **发言者 2**（回复第 1 条）：Gelten Spiele, die dieses Jahr den Early Access verlassen haben, auch als „dieses Jahr erschienen“?
-
-3. **发言者 3**（回复第 2 条）：Nein :eddy:
-
-4. **发言者 2**（回复第 3 条）：Nooooooo :beanfeels:
-
-5. **发言者 3**（回复第 4 条）：Nur Spaß :beanhug:
-
-6. **发言者 1**（回复第 2 条）：würde sagen ja
-
-7. **发言者 4**（回复第 1 条）：Von 2026 erschienen Games habe ich auch nur drei bislang gespielt:  
-     
-   Resident Evil: Reqium  
-     
-   007 - First Light  
-     
-   WWE - 2K26  
-     
-   Würde ich auch alle drei zu meinen diesjährigen Top-Games zählen. Hinzu kommt noch:  
-     
-   House of Ashes
-
-8. **发言者 5**（回复第 1 条）：Zelda - OOT remake  
-     
-   Queens Domain  
-     
-   Syberia - The World Before
-
-9. **发言者 2**（回复第 5 条）：Uff, Glück gehabt :beancomfy: :beanhug:
-
-10. **发言者 3**（回复第 9 条）：Na dann hau raus\!
-
-11. **发言者 2**（回复第 1 条）：Hm, gar nicht so einfach :thinking:  
-     
-   Meine Top-Spiele, die 2026 erschienen sind:  
-     
-   Enshrouded  
-     
-   Meccha Chameleon  
-     
-   Crimson Desert  
-     
-   Meine Top-Spiele, die ich 2026 begonnen habe:  
-     
-   Tropico 4  
-     
-   Warhammer 40K: Mechanicus  
-     
-   Honorable mentions:  
-     
-   Playtest: Soulframe  
-     
-   Playtest: Wardens of Avalon  
-     
-   Falls ich was vergessen habe, ergänze ich das noch. :beanlurk:
+匿名摘要：楼主邀大家说说年度游戏，有人问从体验版转为正式发行算哪类，另一人先说不算，后来又说是玩笑。
 
 ### 讨论 35
 
@@ -1174,51 +610,7 @@
 
 ### 讨论 37
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：2027跨年祝福短信邮箱电话串来ﾟ∀ﾟ\)σ  
-     
-   本串将会在2027年1月3日0点删掉\(　ﾟ 3ﾟ\)  
-     
-   肥卿们可以在这串留下自己的号码和邮箱（毕竟是大晚上，如果需要不打电话或其他特殊请求也要写清楚噢\(\`ε´ \)），然后期待被肥哥们的祝福塞爆吧₍₍\(ง\`ᝫ´ \)ว⁾  
-     
-   我先来\(　ﾟ 3ﾟ\)  
-     
-   \[联系方式隐去\]
-
-2. **发言者 1**：之前给很多肥哥写过很多很多信，现在有将近5GB的信件了  
-     
-   有些肥哥的可能被拦截到垃圾信箱里了。记得打开来看  
-     
-   如果发现某一个时段之后就没收到过信了，大概率是肥哥的邮箱把我的ban了导致的\( ´\_ゝ\`\)
-
-3. **发言者 2**：\[联系方式隐去\]
-
-4. **发言者 2**：今年一直被一个叫tsaiyunjui的肥哥发祝福，辛苦了\|∀\` \)
-
-5. **发言者 2**（回复第 4 条）：\[引用第 4 条\]  
-     
-   哎呀，好像就是po\( ﾟ∀。\)777
-
-6. **发言者 3**：\[联系方式隐去\]  
-     
-   期待ing  
-     
-   \[数字标识隐去\]
-
-7. **发言者 1**（回复第 4 条）：\[引用第 4 条\]  
-     
-   就是我\( ﾟ∀。\)
-
-8. **发言者 4**：\[联系方式隐去\]\( ﾟ∀。\)
-
-9. **发言者 5**：\[联系方式隐去\]\(｀･ω･\)爱你老肥
-
-10. **发言者 6**：\[联系方式隐去\]  
-     
-   提前，新年快乐！
-
-11. **发言者 7**：\[联系方式隐去\]\(=ﾟωﾟ\)=
+匿名摘要：有人开串约大家跨年互送祝福，并讨论接收方式。
 
 ### 讨论 38
 
@@ -1252,16 +644,7 @@
 
 ### 讨论 39
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：某社区: How has your attention span changed in 2026?  
-     
-   Hi HN,  
-   As the year winds down, time for a little introspection.I've personally found that my ability to sit down and focus on a task is vastly diminished. Maybe due to heavy reliance on the async agentic coding loop; maybe it's the easy distractions on my phone or workstation; maybe it's the lack of dopamine hits when coding. Getting things done is ironically harder with all of this "help" from AI.What about you?
-
-2. **发言者 2**（回复第 1 条）：... what was the question?
-
-3. **发言者 3**（回复第 1 条）：The requirement to "to sit down and focus on a task" has vanished. Instead, we now throw prompts at AI, wait xx minutes, repeat. Normally with 4 or 5 different sessions working on different tasks/projects because of the dead time between the agent replying.My brain is fried.
+匿名摘要：有人觉得自己越来越难坐下来专心做完一件事，问其他人今年有没有类似体验。
 
 ### 讨论 40
 
@@ -1341,242 +724,26 @@
 
 ### 讨论 43
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Calling Mains Power Cable Believers  
-     
-   I’m just curious. Has anyone who had positive experiences with power cables considered used cables which cost about twice the original budget and reaped the benefits thereafter? I’m referring to rather costly power cables, used prices starting from say £3k/€3.5k/$3.8k.  
-     
-   If the power cable exceeded your expectations new or used, may I ask what is it? I would appreciate any experiences.
-
-2. **发言者 2**（回复第 1 条）：发言者 1 Yes. As an example. I’ve bought Shunyata cables that were more expensive than the ones I had without any auditions and it’s been fine
-
-3. **发言者 2**（引用未收录发言）：发言者 1 I think you’d be better off with a Sigma- X XC. If only because you understand the Shunyata sound., Siltech is great stuff, but you’re taking an expensive gamble. If you want why not consider a Shunyata Omega-X XC ?
-
-4. **发言者 3**（引用未收录发言）：Surely a £15,000 amplifier should be brilliant, without the need for a £3,000 mains cable to make it sound ok. If it doesn’t work for you, get rid of it, rather than throwing good money after bad.
-
-5. **发言者 4**（引用未收录发言）：This is the bit I just don’t get. Why on earth spend all that money on a cable to go from the wall to the piece of kit when the rest of the house wiring is simple twin and earth.
-
-6. **发言者 5**（引用未收录发言）：Ah right, yes not a magic fix for a bad product for sure. For a great product like a 52 though it’s taken it to the next level in what it can resolve.  
-     
-   Also working brilliantly is a Powerline on a nd5xs2, some would say that’s over investment on the power side.
-
-7. **发言者 6**（回复第 6 条）：I still can’t believe I paid £320 for a Powerline for my Nova  :scream:
-
-8. **发言者 7**（引用未收录发言）：\[图片省略\] 发言者 5:  
-     
-   It’s a bit like buying an expensive wine and drinking it from a beer glass the moment it arrives.  
-     
-   I disagree,  it’s about drinking said wine from a 50p ASDA wine glass or a £300 Baccarat wine glass. The wine tastes the same but it’s presented differently. If the wine glasses were switched out the likelihood is no one would notice the difference.
-
-9. **发言者 8**（回复第 1 条）：Talking of dedicated mains supply does anybody in Norfolk UK know a reliable electrician who can do this. I’ve spoken to three different electricians and then three no shows.
-
-10. **发言者 9**（引用未收录发言）：Just drink beer instead.
-
-11. **发言者 10**（回复第 9 条）：Same experience in Germany. All of the ones i spoke to about this kind of said I am nuts :grinning\_face:
+匿名摘要：有人犹豫要不要买昂贵的二手音响电源线。有人列自己的购买经历，有人觉得没试听就买太冒险。
 
 ### 讨论 44
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Tag for underground parking "streets"?  
-     
-   I came across an underground parking that has its “streets” mapped as highway=service \+ indoor=yes.  
-     
-   It’s causing quite a lot of clutter since the map shows streets that only exist underground but aren’t used to connect any points in the city, at least not in any realistic way. They really should have been mapped according to indoor mapping rather than street mapping.  
-     
-   I want to take away the highway tag but I don’t know what to replace it with. Perhaps indoor=highway? What tags should I use?
-
-2. **发言者 2**（回复第 1 条）：If it’s underground, I would have thought that adding layer=-1 \(&amp; increasing -2 etc if it keeps going down\) would have been better then “indoor”?
-
-3. **发言者 1**（回复第 1 条）：I now see that there isn’t an easy solution for this problem and current tags don’t clarify ambiguity enough. Data consumers probably aren’t ready no matter what is done.
-
-4. **发言者 3**（回复第 3 条）：well, location=underground leaves very little room for ambiguity, does it?
-
-5. **发言者 1**（回复第 4 条）：For where it is? Yes. For if it’s useful for connecting two points on map or if it’s part of a semi-closed system? No.
+匿名摘要：地图编辑者嫌地下停车通道和地面路网叠在一起，询问如何标记。有人建议标出层级，后面又讨论能否区分通行用途。
 
 ### 讨论 45
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Trouble following a pattern.  
-     
-   Cast on 27 &amp; work 11 rows rib. Problem row: rib 3 \(3:2:2:3\), \(M 1, rib 1 \(1:2:2:2\), m 1, rib 2\) 7 times, \(m1\) 0 \(1:0:1;1\) times, rib 1 \(3:1:3:4\). 39 \(42:45:48:50\) sts.  
-     
-   I end up with 36 sts.
-
-2. **发言者 2**（回复第 1 条）：Can you give us the name of your pattern and designer, please?  And which size are you making?  
-     
-   Assuming the smallest size and removing the other sizes, I get:  
-     
-   rib 3, \(M 1, rib 1, m 1, rib 2\) 7 times, rib 1. 39 sts.  
-     
-   3 \+ \(5 x 7\) \+ 1  
-     
-   3 \+ 35 \+ 1 = 39  
-     
-   So it should work. Maybe you’re not getting all of the M1s?
-
-3. **发言者 3**（回复第 1 条）：Welcome to 某社区\!  
-     
-   The numbers work out for all the sizes. The problem may be with the cast on of 27sts.  
-     
-   A cast on of 25sts would work for the first size assuming you are making the increases between sts \(not using a kfb for example\).  
-     
-   For size 2 a cast on of 27sts works and the increases give you 42sts  
-     
-   Knowing the pattern name and designer and the size you’re making will help.
+匿名摘要：看多尺码图解织到加针那行，针数总对不上。两位回帖者分别问尺码、核算每组加针和起针数。
 
 ### 讨论 46
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Frohe Weihnachten. Ostern und co  
-     
-   Ka ob es keinen Thread gibt, oder ich zu blöd bin ihn zu finden.:smiling\_face\_with\_tear:  
-     
-   Aber wünsche euch allen frohe Weihnachten und eine besinnliche Zeit, egal ob mit Familie, Freunden oder alleine.  
-     
-   War dieses Jahr wieder etwas mehr  im Forum aktiv, wenn auch auf einzelne Threads beschränkt und fand den Umgang hier sehr schön und entspannt :slight\_smile:
-
-2. **发言者 2**（回复第 1 条）：Ich wünsche euch ebenfalls frohe Weihnachten und einige geruhsame Tage. :slight\_smile: :christmas\_tree:
-
-3. **发言者 3**（回复第 1 条）：Von mir auch frohe Weihnachten ans Forum. Ihr wart wirklich sehr brav dieses Jahr. :beancute: :christmas\_tree: :herz:
-
-4. **发言者 4**（回复第 1 条）：Frohe Weihnachten\!
-
-5. **发言者 5**（回复第 1 条）：Ich wünsche euch allen frohe Weihnachten :christmas\_tree: :partying\_face: :gift:
-
-6. **发言者 6**（回复第 1 条）：Eine Flasche Wein intus. Also wünsche ich euch frohe Weihnachten
-
-7. **发言者 7**（回复第 1 条）：Bohnige Weihnachten…weihnige Bohnnachten…ach ihr wisst schon :beanderp: :christmas\_tree: :xmas\_budi:
-
-8. **发言者 5**（回复第 1 条）：Meine Geschenke heute :smiley:  
-     
-   \[图片省略\]IMG\_20261224\_2059571920×1440 183 KB
-
-9. **发言者 8**（回复第 1 条）：Frohe Weihnachten, ihr Süßis\! :christmas\_tree: :beanhug:
-
-10. **发言者 9**（回复第 1 条）：Frohe Weihnachten allen :christmas\_tree::santa:.  
-     
-   Viel Liebe und Gesundheit an alle :beankiss:
-
-11. **发言者 10**（回复第 1 条）：Frohe Weihnachten, ihr Lieben\! Ich hoffe, ihr habt entspannte Feiertage. :beancomfy::heart:
+匿名摘要：大家在节日串里互道祝福，夹着玩笑和礼物照片。
 
 ### 讨论 47
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：看到小众xp被莫名其妙转出来嘲感觉好尴尬，人家只是想导个管子抠个b，一群人非要扯大旗说辱这个辱那个这主义那主义，本来就是小范围享受的东西了又没到处乱发\(;´ヮ\`\)7
-
-2. **发言者 2**：指的是哪一个
-
-3. **发言者 3**：好奇什么xp
-
-4. **发言者 1**（回复第 2 条）：\[引用第 2 条\]  
-     
-   其实想嘲什么都能嘲吧，就凌辱ntr这种比较大众的也经常被拉出来骂，我是觉得对导管子的东西就不要太在意了\( ﾟ∀。\)
-
-5. **发言者 4**：有牛啊\(´ﾟДﾟ\`\)
-
-6. **发言者 5**：没办法\( ´ー\`\)现在一边是体量越来越大内部越来越混乱的主流互联网，一边是用户下沉引来的总想把阴暗角落拉到聚光灯底下的傻之逼，可以说小圈子的微妙平衡被打破几乎是不可避免的结局。我也想解释不是每个足控都喜欢冒臭气的雷霆大脚丫子怼屏幕上，奈何真信的人能有多少。大众接受度相对高的都尚且如此，更别提更小众的xp了，还是提前做好准备保存尽量完善的本地备份吧，起码不怕日后没素材用
-
-7. **发言者 6**（回复第 3 条）：\[引用第 3 条\]  
-     
-   异性恋
-
-8. **发言者 7**：xp岂是如此不便之物？干脆把嘲的人一起当素材撸了
-
-9. **发言者 8**：都不用小众，看辣仙和乙小妹互相嘲讽简直是互联网上最闹麻的一件事，一帮性压抑异性恋嘲笑另一帮性压抑异性恋性压抑，然后在互联网上制造出大量性别对立垃圾
-
-10. **发言者 9**（回复第 9 条）：\[引用第 9 条\]  
-     
-   而我的xp是磕这对宿敌异性恋99
-
-11. **发言者 10**（回复第 10 条）：\[引用第 10 条\]  
-     
-   我也是\(\`ヮ´ \)
+匿名摘要：有人反感小圈子里的偏好被转出去嘲弄。有人追问究竟是什么，有人接话开起玩笑。
 
 ### 讨论 48
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Flagging b-words  
-     
-   Is there a limit on flags given?  
-     
-   If so, what is it?  
-     
-   If not, I assume I have flagged inaccuratly.  
-     
-   My request: Bots are configuring profiles as hidden. Please make "hidden" also be tied to trust level, duration and "likes" given, until it learns to "like," then exploit another of their weaknesses.
-
-2. **发言者 2**（回复第 1 条）：\[图片省略\] 发言者 1:  
-     
-   If not, I assume I have flagged inaccuratly.  
-     
-   I don't understand this comment, please explain.  
-     
-   Thank you
-
-3. **发言者 1**（回复第 2 条）：\[图片省略\] 发言者 2:  
-     
-   please explain  
-     
-   Is my accuracy of flagging b-words and slop dumpers inaccurate to the point of blocking me from flagging?  
-     
-   \[图片省略\]Screenshot\_20261228\_124734\_Chrome1080×519 45.1 KB
-
-4. **发言者 3**（回复第 3 条）：\[图片省略\] 发言者 1:  
-     
-   Is there a limit on flags given?  
-     
-   "too many times" seems to imply a limit.
-
-5. **发言者 1**（回复第 4 条）：\[图片省略\] 发言者 3:  
-     
-   a limit.  
-     
-   Many times Discourse tells me I can't post because I posted too many times... on the first post in a day.  
-     
-   As far as "limit," that was my first post of the day... and a "limit" would mean "never can I flag again," because of the "limit" notification.  Perhaps a "rate" could be made known.
-
-6. **发言者 3**（回复第 5 条）：\[图片省略\] 发言者 1:  
-     
-   and a "limit" would mean "never can I flag again," because of the "limit" notification.  
-     
-   And "Wait 14 hours before trying again" would mean it was all a cruel joke. :rofl:
-
-7. **发言者 1**（回复第 6 条）：\[图片省略\] 发言者 3:  
-     
-   "Wait 14 hours  
-     
-   ... only one flag allowed every 14 hours from here on out... when the b-words and slop dumps are more than ten a day.  
-     
-   Looking for clarification of the terms... and restricting "hidden" profiles... or if it is a Discourse issue.
-
-8. **发言者 1**（引用未收录发言）：\[图片省略\] 某参与者:  
-     
-   additional suspicious activity detector system is completely transparent to normal users  
-     
-   It really needs intense training for the new bots.  How can I help?
-
-9. **发言者 1**（引用未收录发言）：Thank you for all you do for the Forum, which includes the other admin.  
-     
-   p.s. Have I reached my "flag" limit?  Is it a discrete number or a rate?  
-     
-   \[图片省略\] 某参与者:  
-     
-   welcome any ideas  
-     
-   p.p.s make "profile hidden" be tied to trust level, duration of account and "likes" given... until bots learns to "like"
-
-10. **发言者 1**（引用未收录发言）：I was able to flag an hour ago. I did not think to post the ability.
-
-11. **发言者 1**（引用未收录发言）：\[图片省略\] 某参与者:  
-     
-   Yes.  
-     
-   Ah, I was using my phone when I asked about \(and not seeing\) the .md... on the laptop, the .md works.
+匿名摘要：一位用户想知道连续举报有没有上限。几个人看过提示后讨论需要等多久，以及新账号隐藏资料的问题。
 
 <!-- samples:end -->
