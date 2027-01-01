@@ -1,6 +1,6 @@
 import {REPLIES,ENDINGS,fresh,step,available,restoreSave} from './engine.js?v=tube-20';
 import {glassBlur,glassSurface,pulseCursor,portrait,portraitScale,channelTrace} from './display.js?v=tube-19';
-import {cueSamples} from './cues.js?v=tube-22';
+import {cueSamples} from './cues.js?v=tube-23';
 const $=id=>document.getElementById(id), SAVE='y29.arashi.session.v1', ARCHIVE='y29.arashi.archive.v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let storageOK=true;
@@ -18,15 +18,9 @@ if(!restored)newRun();
 let audio=null,soundOn=false;
 function soundLabel(state=soundOn?'ON':'OFF'){$('sound').textContent=`SND ${state}`;$('sound').setAttribute('aria-label',state==='ON'?'声音：开':state==='OFF'?'声音：关':'声音不可用');}
 // A single radio. A new command interrupts the sweep rather than mixing over it.
-let playing=null,motor=null;
+let playing=null;
 const buffers=new Map();
-function printMotor(active){
- if(!active){
-  if(motor){try{motor.stop();}catch{/* Already stopped. */}motor=null;}
- }else if(!motor&&soundOn&&!panel.open)beep('print');
-}
 function stopSound(){
- printMotor(false);
  if(playing){
   try{playing.stop();}catch{/* Already finished. */}
   playing=null;
@@ -37,7 +31,7 @@ function beep(name='key'){
  try{
   audio??=new (window.AudioContext||window.webkitAudioContext)();
   if(audio.state!=='running')audio.resume().catch(()=>{});
-  if(name!=='print'&&playing){playing.stop();playing=null;}
+  stopSound();
   if(!buffers.has(name)){
    const rate=24000,samples=cueSamples(name,rate);
    const buffer=audio.createBuffer(1,samples.length,rate);
@@ -47,18 +41,13 @@ function beep(name='key'){
   const node=audio.createBufferSource();
   node.buffer=buffers.get(name);node.connect(audio.destination);
   node.onended=()=>{if(playing===node)playing=null;};
-  if(name==='print'){motor=node;node.loop=true;}
-  else playing=node;
-  node.start();
+  playing=node;node.start();
  }catch{soundOn=false;stopSound();soundLabel('N/A');$('sound').setAttribute('aria-pressed','false');}
 }
 document.addEventListener('visibilitychange',()=>{if(document.hidden)stopSound();});
 function actionCue(action,previous){
- if(action==='status')return 'boot';
- if(action==='connect')return 'connect';
+ if(s.phase==='ended')return 'end';
  if(action.startsWith('scan:'))return previous.current?'retune':'receive';
- if(action==='lock'||action==='verify'||action==='discard')return action;
- if(action==='clean'||action==='protect')return 'verify';
  return 'key';
 }
 function persist(){write(SAVE,{version:s.version,seed:s.seed,actions});if(s.ending&&!discovered.includes(s.ending)){discovered.push(s.ending);write(ARCHIVE,discovered);}}
@@ -128,7 +117,7 @@ function updateKeys(){
  $('down').disabled=view.scrollTop>=end-1;
 }
 function turnPage(direction){
- beep('page');
+ beep();
  finishRows();
  const view=currentPage();
  const distance=2*parseFloat(getComputedStyle(view).lineHeight);
@@ -204,16 +193,14 @@ async function output(entries,myEpoch){
    if(typed){
     div.className+=' printing';
     let tick=0,printed='';
-    printMotor(true);
     for(const char of text.match(/\[杂音\]|./gu)||[]){
      if(myEpoch!==epoch)return;
      printed+=char;writeText(div,printed);
      scrollOutput();
-     if(char==='[杂音]'){printMotor(false);if(!panel.open)beep('static');await pause(380);if(myEpoch===epoch)printMotor(true);continue;}
+     if(char==='[杂音]'){if(!panel.open)beep('static');await pause(380);continue;}
      const delay=voice||deliberate?68:[45,75,40,90,55,60][tick++%6];
      await pause(/[，。！？]/.test(char)?delay+115:delay);
     }
-    printMotor(false);
     div.className=div.className.replace(' printing','');
    }
    await pause(voice||deliberate?820:entry.kind==='boot'?290:460);
@@ -239,8 +226,6 @@ async function present(entries,echo,alert=false){
  busy=false;$('log').setAttribute('data-output','idle');render();scrollOutput();$('announcement').textContent=entries.at(-1)?.text||'';
  if(panel.open)return;
  if(s.phase==='round'&&!s.current)beep('scan');
- else if(s.phase==='ended')beep('end');
- else if(s.phase==='event'||s.phase==='final'||s.phase==='greeting')beep('request');
 }
 async function perform(action){
  if(busy||!available(s).includes(action))return;
@@ -284,8 +269,7 @@ function showRows(menu){
 // directly from an ending has no intervening menu (null, distinct from 0).
 let menuOffset=null;
 function show(title,body='',restore=null){
- printMotor(false);
- beep('menu');
+ beep();
  finishRows();
  const menu=title==='SYS';
  menuOffset=panel.open&&!$('functions').hidden?reader.scrollTop:null;
@@ -308,7 +292,7 @@ function back(){
  else resume();
 }
 function resume(){
- beep('menu');
+ beep();
  finishRows();
  menuOffset=null;
  panel.open=false;
@@ -330,9 +314,8 @@ function restart(){
  show('RESET','<p>重新连接会清除本局进度。<br>已发现的结局会保留。</p><div class="actions"><button data-command="cancel">继续本局</button><button data-command="confirm-restart" class="danger">重新连接</button></div>');
 }
 function reset(){
- printMotor(false);
  if(panel.open)resume();
- beep('boot');
+ beep();
  epoch++;busy=false;newRun();follow=true;
  $('lines').replaceChildren();persist();present(s.logs);
 }
@@ -347,7 +330,7 @@ document.addEventListener('click',e=>{
   case 'confirm-restart':reset();break;
  }
 });
-$('dialogBody').addEventListener?.('click',e=>{if(e.target.closest('summary'))beep('page');});
+$('dialogBody').addEventListener?.('click',e=>{if(e.target.closest('summary'))beep();});
 document.addEventListener('keydown',e=>{
  if(e.key==='Escape'&&panel.open){
   e.preventDefault();
@@ -385,7 +368,7 @@ function helpPage(section){
  for(const id of Object.keys(helpSections))$(id).setAttribute('aria-pressed',String(id===section));
  const body=helpSections[section]();
  if(!panel.open||$('dialogTitle').textContent!=='HELP')return show('HELP',body);
- beep('page');
+ beep();
  // Switching sections stays at the same menu depth.
  finishRows();
  $('dialogBody').innerHTML=body;
@@ -398,7 +381,7 @@ for(const id of Object.keys(helpSections))$(id).onclick=()=>helpPage(id);
 $('archive').onclick=archive;
 $('restart').onclick=restart;
 $('closeDialog').onclick=back;
-$('sound').onclick=()=>{soundOn=!soundOn;soundLabel();$('sound').setAttribute('aria-pressed',String(soundOn));if(soundOn)beep('boot');else stopSound();};
+$('sound').onclick=()=>{soundOn=!soundOn;soundLabel();$('sound').setAttribute('aria-pressed',String(soundOn));if(soundOn)beep();else stopSound();};
 // Keep a single clock for all visible choices. Typing, scrolling and the
 // cursor itself never update the optics or start a new CSS animation.
 function watchChoices(){

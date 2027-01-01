@@ -318,7 +318,7 @@ test('the receiver is silent by default and a channel interrupts its tuning swee
    return {duration:length/rate,getChannelData:()=>samples};
   }
   createBufferSource(){
-   return {connect(){},start(){if(!this.loop)playback.push(this.buffer.duration);},stop(){if(!this.loop)playback.push('stop');}};
+   return {connect(){},start(){playback.push(this.buffer.duration);},stop(){playback.push('stop');}};
   }
  };
  await import('../signallock/app.js?receiver');await h.settle();
@@ -335,4 +335,16 @@ test('the receiver is silent by default and a channel interrupts its tuning swee
  const muted=playback.length;tap('closeDialog');
  await h.click('lock');await h.settle();
  assert.equal(playback.length,muted);
+});
+
+test('the receiver keeps the original sine click before any radio effects',async()=>{
+ const {cueSamples}=await import('../signallock/cues.js');
+ const click=cueSamples('key');
+ assert.equal(click.length,1920);
+ for(const channel of ['receive','retune'])assert.deepEqual(cueSamples(channel).slice(0,click.length),click);
+ for(let i=0;i<click.length;i++){
+  const t=i/24000;
+  const original=.025*Math.pow(.04,Math.min(1,t/.075))*Math.sin(2*Math.PI*760*t);
+  assert.ok(Math.abs(click[i]-original)<1e-8);
+ }
 });
