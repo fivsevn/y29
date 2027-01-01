@@ -1,14 +1,14 @@
 // All hosts place this one portrait face. Only the outside of the glass
 // can be moved or scaled. Text and scroll offsets stay in these units.
 export const portrait=Object.freeze({
- w:326,h:382,em:14.4,head:11.5,foot:12,
- pad:21.5,headerTop:18,bottom:7,bleed:.012,
+ w:326,h:362,em:14.4,head:11.5,foot:12,
+ pad:21.5,textPad:18,headerTop:18,bottom:7,bleed:.012,
  keyHeight:42,keyWidth:48,menuHeight:39
 });
 
 export function portraitScale(width,height,freeWidth=width,freeHeight=height){
  const {w,h}=portrait;
- return Math.max(0,Math.min(360/w,.87*width/w,.91*height/h,freeWidth/w,freeHeight/h));
+ return Math.max(0,Math.min(360/w,.87*width/w,.86*height/h,freeWidth/w,freeHeight/h));
 }
 
 // On low-density panels a sub-pixel blur can round to an unfiltered glyph.

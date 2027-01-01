@@ -1,5 +1,5 @@
 import {VERSION,REPLIES,ENDINGS,fresh,step,available,restoreSave} from './engine.js?v=tube-8';
-import {glassBlur,glassSurface,pulseCursor,portrait,portraitScale} from './display.js?v=tube-13';
+import {glassBlur,glassSurface,pulseCursor,portrait,portraitScale} from './display.js?v=tube-14';
 const $=id=>document.getElementById(id), SAVE='y29.arashi.session.v1', ARCHIVE='y29.arashi.archive.v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let storageOK=true;

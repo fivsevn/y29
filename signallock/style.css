@@ -103,6 +103,7 @@ h2, h3, b { font-weight: normal }
 
 /* Switching pages leaves the receiving buffer in place under the command page. */
 .display {
+  margin-inline: calc(var(--textPad) - var(--pad));
   display: grid;
   flex: 1;
   min-height: 0;
