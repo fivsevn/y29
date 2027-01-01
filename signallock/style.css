@@ -195,6 +195,31 @@ h2::before { content: ">\00a0"; color: var(--dim) }
   filter: drop-shadow(0 0 2px #66caff) drop-shadow(0 0 4px #409fffab);
 }
 button.danger:enabled::before { border-left-color: var(--warning); filter: drop-shadow(0 0 3px currentColor) }
+/* Reverse the cursor cell in a single step. The triangle stays visible. */
+@keyframes input-cursor {
+  55% {
+    background-color: transparent;
+    border-left-color: var(--phosphor);
+    box-shadow: none;
+    filter: drop-shadow(0 0 2px var(--phosphor));
+  }
+}
+@media (forced-colors: none) {
+  #controls, #dialogBody .actions { --phosphor: #c5ecff }
+  button.danger { --phosphor: var(--warning) }
+  #session:not([inert]) #log[data-output="idle"] #controls button:enabled::before,
+  #dialog[open] #dialogBody .actions:not(.pending) button:enabled::before {
+    margin-inline: .14em .5em;
+    background-color: var(--phosphor);
+    border-left-color: #061522;
+    box-shadow: 0 0 0 .14em var(--phosphor), 0 0 .45em .07em currentColor;
+    filter: none;
+    animation: input-cursor 1s steps(1, end) var(--cursor-cycles, infinite);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #screen { --cursor-cycles: 3 }
+}
 .actions button + button, .channels button + button { margin-left: 1.05em }
 .actions button:not(.danger) { color: var(--bright) }
 .actions button:only-child { text-align: left; font-size: 1.04em; min-width: 7em }
@@ -209,7 +234,7 @@ button.danger:enabled::before { border-left-color: var(--warning); filter: drop-
   margin: 0;
 }
 .actions small { color: var(--dim); margin-left: auto; font-size: .86em }
-.channels button:disabled { padding-left: .98em } /* Reserve the pointer's width. */
+.channels button:disabled { padding-left: 1.15em } /* Match the cursor and its margins. */
 .channels button:disabled[aria-pressed="false"] { color: #747980; text-shadow: 0 0 1px currentColor }
 .channels button[aria-pressed="true"] { text-decoration: underline; text-underline-offset: .25em }
 .corner {
