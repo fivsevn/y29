@@ -1,5 +1,6 @@
 /* Pure deterministic game model. No network, storage or UI dependencies. */
 export const VERSION = 1;
+export const REPLIES = {reply:'？',identify:'是我',deny:'不是'};
 export const ENDINGS = [
   ['稳定恢复','STABLE RESTORE','记忆已完整。意识结构稳定。','终端没有再要求你证明什么。光标仍在下一行等待。'],
   ['残缺自我','PARTIAL SELF','部分记忆缺失。进程仍在运行。','留下的不是全部。但这一次，没有人替空白补上答案。'],
@@ -77,6 +78,7 @@ function risk(s,back){if(s.trace>=6){s.trace=6;s.resume=back;s.phase='risk';log(
 export function available(s){
  if(s.phase==='boot')return ['status'];if(s.phase==='status')return ['connect'];
  if(s.phase==='greeting')return ['reply'];
+ if(s.phase==='identity')return ['identify','deny'];
  if(s.phase==='risk')return ['cut','force'];
  if(s.phase==='review')return ['next'];
  if(s.phase==='event')return ['protect','clean','bypass'];
@@ -99,6 +101,11 @@ export function result(s,choice){
  if(s.recovered.length>=12&&s.errors<=1)return 1;
  return 2;
 }
+function beginTutorial(s){
+ s.phase='round';
+ log(s,'Y. > 终端好像登记的是黎星。\nY. > 算了，先用。这里改名字需要本人到场。','voice');
+ log(s,'Y. > 试一下，先扫 A。换了信道就不能切回了。','voice');
+}
 export function step(state,action){
  if(!available(state).includes(action))return state;
  const s=JSON.parse(JSON.stringify(state));
@@ -112,11 +119,14 @@ export function step(state,action){
  }
  else if(action==='connect'){s.phase='greeting';roundLog(s);}
  else if(action==='reply'){
-  s.phase='round';
-  log(s,'> ？','voice');
+  s.phase='identity';
+  log(s,'> '+REPLIES[action],'voice');
   log(s,'Y. > ...是黎星吗？','voice');
-  log(s,'Y. > 终端好像登记的是黎星。\nY. > 算了，先用。这里改名字需要本人到场。','voice');
-  log(s,'Y. > 试一下，先扫 A。换了信道就不能切回了。','voice');
+ }
+ else if(action==='identify'||action==='deny'){
+  log(s,'> '+REPLIES[action],'voice');
+  log(s,action==='identify'?'Y. > 嗯。上次你也只回了这两个字。':'Y. > ……那上次回我的是谁？','voice');
+  beginTutorial(s);
  }
  else if(action.startsWith('scan:')){const id=action.slice(5),p=channels(s.seed,s.round).find(p=>p.id===id);s.scans++;s.scanned.push(id);s.current=id;if(s.scanned.length>1)s.trace++;log(s,`> CH.${id}\nRSSI ${p.rssi} dBm / SNR +${p.snr} dB\nHOPS ${p.hops} / CRC ${p.crc}`,'accent');log(s,`${describe(p)}\n${p.type==='spoof'?'所有缺失部分都已自动补齐。':p.type==='noise'?'…… / 未识别载波 / ……':p.text}`);if(p.key)log(s,`ID  ${p.key}`,'muted');if(s.round===1)log(s,'Y. > 记得不要什么都接收噢。\nY. > 这次可以试一下锁定。','voice');risk(s,'round');}
  else if(action==='cut')end(s,7);
@@ -174,4 +184,17 @@ export function step(state,action){
 }
 export function describe(p){return ({remote:'SRC  REMOTE',local:'SRC  LOCAL',relay:'SRC  RELAY',unknown:'SRC  UNKNOWN',damaged:'RECOVERABLE',spoof:'路径异常',noise:'LOW SNR'})[p.type];}
 // Replay a saved transcript instead of trusting arbitrary persisted counters.
-export function restoreSave(value){if(!value||value.version!==VERSION||!Number.isInteger(value.seed)||!Array.isArray(value.actions)||value.actions.length>300)return null;let s=fresh(value.seed);for(const action of value.actions){if(s.phase==='greeting'&&action==='scan:A')s=step(s,'reply');if(typeof action!=='string'||!available(s).includes(action))return null;s=step(s,action);}return s;}
+export function restoreSave(value){
+ if(!value||value.version!==VERSION||!Number.isInteger(value.seed)||!Array.isArray(value.actions)||value.actions.length>300)return null;
+ let s=fresh(value.seed);
+ for(const action of value.actions){
+  // Older saves can reach the first scan without an identity answer. Don't invent one.
+  if(action==='scan:A'){
+   if(s.phase==='greeting')s=step(s,'reply');
+   if(s.phase==='identity')beginTutorial(s);
+  }
+  if(typeof action!=='string'||!available(s).includes(action))return null;
+  s=step(s,action);
+ }
+ return s;
+}

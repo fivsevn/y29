@@ -17,16 +17,16 @@ function harness(initial={},fail=false){
 test('controller starts, handles tutorial, stores transcript and ignores repeat lock',async t=>{
  t.mock.method(globalThis,'setTimeout',callback=>{queueMicrotask(callback);return 0;});
  const h=harness();await import('../signallock/app.js?controller1');await h.settle();assert.match(h.elements.get('controls').innerHTML,/查看系统状态/);
- for(const a of ['status','connect','reply','scan:A','lock']){await h.click(a);await h.settle();}
+ for(const a of ['status','connect','reply','identify','scan:A','lock']){await h.click(a);await h.settle();}
  assert.match(h.elements.get('shards').innerHTML,/1<span>/);assert.match(h.elements.get('controls').innerHTML,/下一段信号/);
- await h.click('lock');assert.equal(JSON.parse(h.memory.get('y29.arashi.session.v1')).actions.length,5);
+ await h.click('lock');assert.equal(JSON.parse(h.memory.get('y29.arashi.session.v1')).actions.length,6);
 });
 test('tutorial shows all three channels but only A can be scanned until round two',async t=>{
  t.mock.method(globalThis,'setTimeout',fn=>{queueMicrotask(fn);return 0;});
  const h=harness();await import('../signallock/app.js?tutorial-channels');await h.settle();
  const buttons=()=>Array.from(h.elements.get('controls').innerHTML.matchAll(/<button\b[^>]*data-action="scan:([ABC])"[^>]*>CH\.\1<\/button>/g),
   ([tag,id])=>[id,!/\sdisabled\b/.test(tag)]);
- const opening=['status','connect','reply'];
+ const opening=['status','connect','reply','deny'];
  for(const action of opening){await h.click(action);await h.settle();}
  assert.deepEqual(buttons(),[['A',true],['B',false],['C',false]]);
  for(const action of ['scan:B','scan:C']){await h.click(action);await h.settle();}
@@ -59,7 +59,7 @@ test('reaching an ending unlocks the archive and reconnect preserves it',async t
  const archive=h.elements.get('archive');
  assert.equal(archive.hidden,true);
  // With seed 42, locking C, C, B after the tutorial yields three errors.
- for(const a of ['status','connect','reply','scan:A','lock','next','scan:C','lock','next','scan:C','lock','next','scan:B','lock']){
+ for(const a of ['status','connect','reply','identify','scan:A','lock','next','scan:C','lock','next','scan:C','lock','next','scan:B','lock']){
   await h.click(a);await h.settle();
  }
  assert.equal(archive.hidden,false);
@@ -72,7 +72,7 @@ test('reaching an ending unlocks the archive and reconnect preserves it',async t
 });
 test('blocked browser storage never prevents playing',async t=>{
  t.mock.method(globalThis,'setTimeout',callback=>{queueMicrotask(callback);return 0;});
- const h=harness({},true);await import('../signallock/app.js?controller2');await h.settle();for(const a of ['status','connect','reply','scan:A','verify']){await h.click(a);await h.settle();}
+ const h=harness({},true);await import('../signallock/app.js?controller2');await h.settle();for(const a of ['status','connect','reply','deny','scan:A','verify']){await h.click(a);await h.settle();}
  assert.match(h.elements.get('saveStatus').textContent,/存储不可用/);assert.match(h.elements.get('shards').innerHTML,/1<span>/);
 });
 test('corrupt save resets safely; archive strings cannot inject markup',async t=>{
@@ -126,7 +126,14 @@ test('terminal prints lines and selected characters, blocks overlapping actions 
   await h.click('connect');await drain();
   assert.match(h.elements.get('controls').innerHTML,/REPLY/);
   assert.doesNotMatch(h.elements.get('controls').innerHTML,/data-action="scan:/);
-  await h.click('reply');await drain();
+  await h.click('reply');
+  await h.click('identify');await drain();
+  assert.equal(lines.children.at(-1).textContent,'Y. > ...是黎星吗？');
+  assert.match(h.elements.get('controls').innerHTML,/是我.*不是/);
+  assert.doesNotMatch(h.elements.get('controls').innerHTML,/data-action="scan:/);
+  await h.click('deny');await h.click('identify');await drain();
+  const answers=lines.children.map(x=>x.textContent).filter(x=>x==='> 是我'||x==='> 不是');
+  assert.deepEqual(answers,['> 不是']);
   assert.match(lines.children.at(-1).textContent,/不能切回/);
  }finally{globalThis.setTimeout=originalTimeout;}
 });

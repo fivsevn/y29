@@ -1,4 +1,4 @@
-import {VERSION,ENDINGS,fresh,step,available,restoreSave} from './engine.js?v=tube-7';
+import {VERSION,REPLIES,ENDINGS,fresh,step,available,restoreSave} from './engine.js?v=tube-8';
 const $=id=>document.getElementById(id), SAVE='y29.arashi.session.v1', ARCHIVE='y29.arashi.archive.v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let storageOK=true;
@@ -13,7 +13,7 @@ function soundLabel(state=soundOn?'ON':'OFF'){$('sound').textContent=`SND ${stat
 function beep(){if(!soundOn)return;try{audio??=new (window.AudioContext||window.webkitAudioContext)();audio.resume().catch(()=>{});const o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.value=s.phase==='ended'?420:760;g.gain.setValueAtTime(.025,audio.currentTime);g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+.075);o.connect(g).connect(audio.destination);o.start();o.stop(audio.currentTime+.08);}catch{soundOn=false;soundLabel('N/A');$('sound').setAttribute('aria-pressed','false');}}
 function persist(){write(SAVE,{version:VERSION,seed:s.seed,actions});if(s.ending&&!discovered.includes(s.ending)){discovered.push(s.ending);write(ARCHIVE,discovered);}}
 const labels={
- status:'查看系统状态',connect:'接入信号',reply:'？',
+ status:'查看系统状态',connect:'接入信号',...REPLIES,
  lock:'锁定',verify:'验证并恢复',discard:'丢弃',next:'下一段信号',
  cut:'切断并封存',force:'强行继续',protect:'保护中继',clean:'清理缓存',
  bypass:'放行未知节点',seal:'封存结构',release:'保持无载体运行',handshake:'回应 Y.0529'
@@ -149,8 +149,8 @@ async function perform(action){
  follow=true;
  const before=s.logs.length;
  s=step(s,action);actions.push(action);persist();beep();
- // Channel choices and the first reply already have their own authored echo.
- await present(s.logs.slice(before),action==='reply'?null:labels[action]);
+ // Spoken replies are already in the transcript, including after a reload.
+ await present(s.logs.slice(before),REPLIES[action]?null:labels[action]);
 }
 
 // Reveal only the visible rows. Paging, closing, or switching commands

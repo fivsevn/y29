@@ -49,8 +49,16 @@ try {
   await page.locator('[data-action="status"]').click({ timeout: 90000 });
   await page.locator('[data-action="connect"]').click({ timeout: 90000 });
   await page.locator('[data-action="reply"]').click({ timeout: 90000 });
+  const identify = page.locator('[data-action="identify"]:enabled');
+  await identify.waitFor({ timeout: 90000 });
+  check(await identify.textContent() === '是我' && await page.locator('[data-action="deny"]:enabled').textContent() === '不是', 'both answers are available');
+  check((await page.locator('#lines').innerText()).trimEnd().endsWith('...是黎星吗？'), 'the question pauses before the registration line');
+  check(await page.locator('[data-action="scan:A"]').count() === 0, 'the identity question precedes scanning');
+  await identify.click();
+  await page.locator('[data-action="scan:A"]:enabled').waitFor({ timeout: 90000 });
+  check((await page.locator('#lines').innerText()).includes('终端好像登记的是黎星。'), 'the reply returns to the tutorial');
   await page.locator('[data-action="scan:A"]').click({ timeout: 90000 });
-  await page.locator('[data-action="lock"]').waitFor({ timeout: 90000 });
+  await page.locator('[data-action="lock"]:enabled').waitFor({ timeout: 90000 });
   check(await page.locator('#lines').innerText().then(text => text.length > 100), 'terminal contains an actual scanned signal');
   const log=page.locator('#log');
   const end=await log.evaluate(el=>el.scrollTop);
