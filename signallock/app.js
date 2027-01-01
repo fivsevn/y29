@@ -1,4 +1,4 @@
-import {REPLIES,ENDINGS,fresh,step,available,restoreSave} from './engine.js?v=tube-17';
+import {REPLIES,ENDINGS,fresh,step,available,restoreSave} from './engine.js?v=tube-18';
 import {glassBlur,glassSurface,pulseCursor,portrait,portraitScale} from './display.js?v=tube-14';
 const $=id=>document.getElementById(id), SAVE='y29.arashi.session.v1', ARCHIVE='y29.arashi.archive.v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -277,32 +277,32 @@ document.addEventListener('keydown',e=>{
  const delta={ArrowUp:-1,PageUp:-1,ArrowDown:1,PageDown:1}[e.key];
  if(delta){e.preventDefault();turnPage(delta);}
 });
-const initialHelp=()=>`<p>15 轮内收齐 12 段信号，每轮最多留一段。</p>
+const flowHelp=`<p>15 轮内收齐 12 段信号，每轮最多保留一段。</p>
 <dl>
- <dt>盲选</dt><dd>A、B、C，凭运气选一个。接收后才能看到内容。</dd>
- <dt>判断</dt><dd>看四项读数，决定保留或丢弃。</dd>
- <dt>支援</dt><dd>「验证并恢复」会调用内置的安全干预模块。它会修复受损信号，保留有效信号，拦截噪声和伪造信号。</dd>
-</dl>
-<dl>
- <dt>FRAG</dt><dd>收满 12 段提前结算。第 15 轮结束时，没收齐也会结算。</dd>
- <dt>换台</dt><dd>每轮可换一次。换台后，上一条信号作废。</dd>
- <dt>TRACE</dt><dd>换台、拦截信号或放行未知节点，追踪加 1。丢弃或保护中继，追踪减 1。满 6 时被定位。你可以断开，或强行继续。</dd>
- <dt>ERR</dt><dd>误留噪声、伪造或受损信号，错误加 1。强行继续也会增加 1 次错误，并将追踪降至 2。错误满 3 立即断线。</dd>
- <dt>请求</dt><dd>第 4、8、12 轮后，若仍在接收，可选保护中继、清理缓存或放行未知节点。清理缓存能消除 1 次错误。</dd>
- <dt>干预</dt><dd>每次验证或清理缓存，算一次终端干预。累计 9 次后仍能验证，结算时可能触发「过度控制」。<br>本局干预次数　${s.verifies}</dd>
- <dt>SYNC</dt><dd>连续成功接收的次数。丢弃、拦截、收错或强行继续时归零。</dd>
+ <dt>盲选</dt><dd>A、B、C，凭运气选择一个信道。接收后才能看到内容。</dd>
+ <dt>判断</dt><dd>根据四项读数，决定保留或丢弃这段信号。也可以换台，每轮限一次，换台后上一段作废。</dd>
+ <dt>支援</dt><dd>安全模块恢复后，可以选择「验证并恢复」。模块会修复受损信号，保留有效信号，拦截噪声和伪造信号。</dd>
+ <dt>请求</dt><dd>第 4、8、12 轮后，如果还要继续接收，可以选择保护中继、清理缓存或放行未知节点。</dd>
 </dl>
 <p class="muted">进度只保存在当前浏览器。</p>`;
+const parameterHelp=()=>`<dl>
+ <dt>FRAG</dt><dd>已保留的信号段数。收齐 12 段提前结算。第 15 轮结束时，未收齐也会结算。</dd>
+ <dt>SYNC</dt><dd>连续成功接收的次数。丢弃、拦截、收错或强行继续时归零。</dd>
+ <dt>TRACE</dt><dd>追踪值。换台、拦截信号或放行未知节点时加 1。丢弃、保护中继或直接保留来源明确的完整信号时减 1。达到 6 后，只能选择断开或强行继续。</dd>
+ <dt>ERR</dt><dd>错误次数。保留噪声、伪造或受损信号时加 1。强行继续也会加 1，同时追踪降至 2。清理缓存减 1。错误满 3 次立即断线。</dd>
+ <dt>RUNTIME</dt><dd>终端已运行的时长，单位为小时。</dd>
+</dl>
+<p>本局干预次数　${s.verifies}<br>每次验证或清理缓存都算一次干预。累计 9 次后仍可验证，结算时可能触发「过度控制」。</p>`;
 const signalHelp=`<dl>
  <dt>RSSI</dt><dd>信号强度。越接近 0 越强，异常强时要核对 HOPS。</dd>
  <dt>SNR</dt><dd>信噪比。越高越清晰。低于 6 可能受损，低于 3 多半是噪声。</dd>
  <dt>HOPS</dt><dd>中转次数。0 来自本地，2 很常见，7 来源不明，超过 10 警惕伪造。</dd>
  <dt>CRC</dt><dd>完整性校验。FAIL 表示受损或有干扰。OK 只说明数据完整。</dd>
 </dl>`;
-function helpPage(signals){
- $('flow').setAttribute('aria-pressed',String(!signals));
- $('readings').setAttribute('aria-pressed',String(signals));
- const body=signals?signalHelp:initialHelp();
+const helpSections={flow:()=>flowHelp,readings:()=>signalHelp,parameters:parameterHelp};
+function helpPage(section){
+ for(const id of Object.keys(helpSections))$(id).setAttribute('aria-pressed',String(id===section));
+ const body=helpSections[section]();
  if(!panel.open||$('dialogTitle').textContent!=='HELP')return show('HELP',body);
  // Switching sections stays at the same menu depth.
  finishRows();
@@ -311,8 +311,8 @@ function helpPage(signals){
  showRows(false);updateKeys();
 }
 $('system').onclick=()=>show('SYS');
-$('help').onclick=$('flow').onclick=()=>helpPage(false);
-$('readings').onclick=()=>helpPage(true);
+$('help').onclick=()=>helpPage('flow');
+for(const id of Object.keys(helpSections))$(id).onclick=()=>helpPage(id);
 $('archive').onclick=archive;
 $('restart').onclick=restart;
 $('closeDialog').onclick=back;

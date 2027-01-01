@@ -35,23 +35,30 @@ test('blind tuning precedes readings, the binary decision and the optional check
  assert.doesNotMatch(buttons(),/disabled|lock|discard|verify|RSSI|SNR|CRC|HOPS/);
  const lines=()=>el('lines').children.map(x=>x.textContent||x.innerHTML).join('\n');
  assert.match(lines(),/我也不知道这东西还能用多久。\nY\. > 先用着吧。\nY\. > 好像收到三段信号了，你看看。$/);
- assert.doesNotMatch(lines(),/RSSI|安全干预模块/);
+ assert.doesNotMatch(lines(),/RSSI|安全模块/);
  await h.click('scan:B');await h.settle();
- assert.match(lines(),/RSSI.*SNR.*\n.*HOPS.*CRC.*\n.*四项读数。能信吗？$/);
- assert.doesNotMatch(lines(),/验证|安全干预模块|被拦下来/);
- assert.match(buttons(),/class="actions decision"><button [^>]+>保留<\/button><button [^>]+>丢弃<\/button><\/div><div class="actions support"><button [^>]+>验证并恢复/);
+ assert.match(lines(),/RSSI.*SNR.*\n.*HOPS.*CRC.*\n.*这四个数.*记不清了。\n.*SYS.*说明.*凭直觉.*\n.*保留.*丢掉.*换台。$/);
+ assert.doesNotMatch(lines(),/验证|安全模块|过滤掉/);
+ assert.match(buttons(),/class="actions decision"><button [^>]+>保留<\/button><button [^>]+>丢弃<\/button><\/div><div class="retune">换台/);
+ assert.doesNotMatch(buttons(),/verify|验证并恢复|actions support/);
+ assert.match(lines(),/field-snr.*signal-value bad.*\n.*field-crc.*signal-value bad/);
+ await h.click('verify');await h.settle();
+ assert.equal(JSON.parse(h.memory.get(key)).actions.at(-1),'scan:B');
  assert.doesNotMatch(buttons(),/wave|scan:B/);
  assert.match(buttons(),/scan:A.*scan:C/);
  await h.click('scan:C');await h.settle();
- assert.doesNotMatch(buttons(),/scan:/);
+ assert.doesNotMatch(buttons(),/scan:|verify|验证并恢复|actions support/);
+ assert.match(lines(),/field-crc.*signal-value pass/);
  assert.equal(el('trace').innerHTML,'1<span>/6</span>');
- assert.doesNotMatch(lines(),/安全干预模块|被拦下来/);
+ assert.doesNotMatch(lines(),/安全模块|过滤掉/);
  for(const action of ['lock','next']){await h.click(action);await h.settle();}
- assert.match(lines(),/那头也听得见[\s\S]*SAVED[\s\S]*安全干预模块[\s\S]*可以让它验证[\s\S]*被拦下来[\s\S]*RX 02$/);
+ assert.match(lines(),/那头也听得见[\s\S]*SAVED[\s\S]*安全模块恢复了.*验证[\s\S]*每段都要验证[\s\S]*过滤掉[\s\S]*RX 02$/);
  assert.doesNotMatch(lines(),/\/15|十五轮|轮内|满 6|干预 \+1|影响结局|场外支援|凭本事|猜拳|审查|审核/);
  assert.deepEqual(JSON.parse(h.memory.get(key)).actions,[...actions,'scan:B','scan:C','lock','next']);
+ await h.click('scan:A');await h.settle();
+ assert.match(buttons(),/class="actions decision">.*保留.*丢弃.*<div class="actions support"><button [^>]+>验证并恢复/);
 });
-test('HELP separates the play sequence from the four readings and goes back to SYS',async t=>{
+test('HELP separates play, readings and status, then goes back to SYS',async t=>{
  t.mock.method(globalThis,'setTimeout',fn=>{queueMicrotask(fn);return 0;});
  const key='y29.arashi.session.v1';
  const h=harness({[key]:JSON.stringify({version:2,seed:42,actions:['reconnect','scan:A','verify']})});
@@ -60,13 +67,19 @@ test('HELP separates the play sequence from the four readings and goes back to S
  const saved=h.memory.get(key);
  click('system');el('reader').scrollTop=12;click('help');
  assert.equal(el('helpPages').hidden,false);
- assert.match(body(),/15 轮.*12 段[\s\S]*凭运气[\s\S]*保留或丢弃[\s\S]*验证并恢复[\s\S]*内置的安全干预模块[\s\S]*本局干预次数　1/);
- assert.doesNotMatch(body(),/RSSI|SNR|HOPS|CRC|第一轮只有/);
+ assert.match(body(),/15 轮.*12 段[\s\S]*凭运气[\s\S]*保留或丢弃.*换台[\s\S]*安全模块恢复后.*验证并恢复/);
+ assert.doesNotMatch(body(),/RSSI|SNR|HOPS|CRC|FRAG|SYNC|TRACE|ERR|RUNTIME|干预次数|第一轮只有/);
  el('reader').scrollTop=50;click('readings');
  assert.deepEqual([...body().matchAll(/<dt>([^<]+)<\/dt>/g)].map(m=>m[1]),['RSSI','SNR','HOPS','CRC']);
  assert.equal(el('reader').scrollTop,0);
+ el('reader').scrollTop=22;click('parameters');
+ assert.equal(el('reader').scrollTop,0);
+ assert.deepEqual([...body().matchAll(/<dt>([^<]+)<\/dt>/g)].map(m=>m[1]),['FRAG','SYNC','TRACE','ERR','RUNTIME']);
+ assert.match(body(),/本局干预次数　1/);
+ assert.doesNotMatch(body(),/RSSI|SNR|HOPS|CRC|盲选/);
+ assert.deepEqual(['flow','readings','parameters'].map(id=>el(id).attributes['aria-pressed']),['false','false','true']);
  click('flow');assert.equal(el('flow').attributes['aria-pressed'],'true');
- click('readings');click('closeDialog');assert.equal(el('dialogTitle').textContent,'SYS');
+ click('parameters');click('closeDialog');assert.equal(el('dialogTitle').textContent,'SYS');
  assert.equal(el('reader').scrollTop,12);assert.equal(el('helpPages').hidden,true);
  click('closeDialog');assert.equal(h.memory.get(key),saved);
 });
@@ -111,14 +124,14 @@ test('reaching an ending unlocks the archive and reconnect preserves it',async t
  assert.deepEqual(JSON.parse(h.memory.get('y29.arashi.session.v1')).actions,['reconnect']);
  const opening=h.elements.get('lines').children.map(x=>x.textContent).join('\n');
  assert.match(opening,/RECONNECT.*\nY\. > 他.*\nARASHI >/);
- assert.doesNotMatch(opening,/收到三段信号|是黎星吗|安全干预模块/);
+ assert.doesNotMatch(opening,/收到三段信号|是黎星吗|安全模块/);
  assert.equal(archive.hidden,false);
  archive.onclick();assert.equal(h.elements.get('dialog').open,true);
  assert.deepEqual(JSON.parse(h.memory.get('y29.arashi.archive.v1')),[3]);
 });
 test('blocked browser storage never prevents playing',async t=>{
  t.mock.method(globalThis,'setTimeout',callback=>{queueMicrotask(callback);return 0;});
- t.mock.method(Date,'now',()=>42);const h=harness({},true);await import('../signallock/app.js?controller2');await h.settle();for(const a of ['status','connect','reply','deny','scan:A','verify']){await h.click(a);await h.settle();}
+ t.mock.method(Date,'now',()=>42);const h=harness({},true);await import('../signallock/app.js?controller2');await h.settle();for(const a of ['status','connect','reply','deny','scan:A','lock']){await h.click(a);await h.settle();}
  assert.match(h.elements.get('saveStatus').textContent,/存储不可用/);assert.match(h.elements.get('shards').innerHTML,/1<span>/);
 });
 test('corrupt save resets safely; archive strings cannot inject markup',async t=>{

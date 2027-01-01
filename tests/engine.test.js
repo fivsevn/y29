@@ -14,10 +14,10 @@ function play(target,seed=42,returning=false){
    const ps=channels(seed,s.round);let desired='remote',op='lock';
    if(target===2&&s.round>6)op='discard';
    if(target===3){desired=ps.some(p=>p.type==='spoof')?'spoof':'noise';}
-   if(target===4)op='verify';
+   if(target===4&&(s.returning||s.round>1))op='verify';
    if(target===5)desired=ps.some(p=>p.type==='unknown')?'unknown':'remote';
    if(target===6)op='discard';
-   if(target===7){desired=ps.some(p=>p.type==='noise')?'noise':'spoof';op='verify';}
+   if(target===7&&(s.returning||s.round>1)){desired=ps.some(p=>p.type==='noise')?'noise':'spoof';op='verify';}
    if(target===9)desired=ps.some(p=>p.type==='local')?'local':'remote';
    if(target===11)desired=ps.some(p=>p.type==='relay')?'relay':'remote';
    if(target===12){
@@ -88,13 +88,21 @@ test('the tutorial offers a real blind choice, then one switch without repeating
   const lesson=first.logs.slice(s.logs.length).filter(x=>x.text.startsWith('Y. >'));
   assert.ok(lesson.length);
   assert.equal(step(first,action),first);
+  assert.equal(step(first,'verify'),first);
+  assert.equal(load(action,'verify'),null);
+  for(const choice of ['lock','discard']){
+   const review=step(first,choice);
+   assert.match(review.logs.slice(first.logs.length).map(x=>x.text).join('\n'),/安全模块恢复了/);
+   assert.ok(available(step(step(review,'next'),'scan:A')).includes('verify'));
+  }
   assert.equal(step(first,'lock').errors,Number(bad(p)));
   for(const other of packets.filter(q=>q.id!==p.id)){
    const change='scan:'+other.id;
    const second=step(first,change);
    assert.deepEqual([second.current,second.scans,second.trace,second.errors],[other.id,2,1,0]);
    assert.deepEqual(load(action,change),second);
-   assert.deepEqual(available(second).sort(),['discard','lock','verify']);
+   assert.deepEqual(available(second).sort(),['discard','lock']);
+   assert.equal(step(second,'verify'),second);
    assert.ok(second.logs.slice(first.logs.length).every(x=>!lesson.some(line=>line.text===x.text)));
    for(const again of available(s))assert.equal(step(second,again),second);
    assert.equal(step(second,'lock').errors,Number(bad(other)));
@@ -176,4 +184,19 @@ test('older saves that already scanned A keep the original reading and do not in
  assert.match(log,/RSSI -71 dBm \/ SNR \+13\.2 dB\nHOPS 2 \/ CRC OK/);
  assert.deepEqual([legacy.recovered[0].title,legacy.sync,legacy.errors],['门卡',1,0]);
  assert.doesNotMatch(log,/^> (是我|不是)$/m);
+});
+
+test('previous first-round checks still replay, pending tutorials wait for the safety module',()=>{
+ for(const version of [1,2]){
+  const save={version,seed:42,actions:['status','connect','reply','identify','scan:A']};
+  const pending=restoreSave(save);
+  assert.ok(!available(pending).includes('verify'));
+  if(version===1)assert.doesNotMatch(pending.logs.at(-1).text,/换台/);
+  const actions=[...save.actions,'verify'];
+  const restored=restoreSave({...save,actions});
+  assert.deepEqual([restored.phase,restored.verifies,restored.recovered.length],['review',1,1]);
+  assert.deepEqual(restoreSave({seed:42,version:restored.version,actions:[...actions,'next']}),step(restored,'next'));
+  assert.equal(restoreSave({...save,actions:[...actions,'verify']}),null);
+  assert.equal(restoreSave({...save,actions:actions.slice(0,-2).concat('verify')}),null);
+ }
 });

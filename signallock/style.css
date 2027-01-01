@@ -147,7 +147,9 @@ dialog {
 #lines > .boot:first-child { margin-bottom: .6em; color: var(--bright) }
 .voice, .system-note, .good, .pass, h2, h3 { color: var(--bright) }
 #lines > .voice { line-height: 1.7 }
-#lines > .reading, #lines > .reading + .voice, #lines > .reading + .voice + .continuation { line-height: 1.44 }
+#lines > .reading, #lines > .reading + .voice,
+#lines > .reading + .voice + .continuation,
+#lines > .reading + .voice + .continuation + .continuation { line-height: 1.44 }
 #lines > div + .reading:not(.continuation), #lines > .reading + .voice { margin-top: .35em }
 #lines .printing::after {
   content: "";
@@ -161,6 +163,9 @@ dialog {
 }
 .signal-metrics { display: flex; align-items: baseline; font-size: .91em }
 .signal-field { display: inline-flex; gap: .62em; white-space: nowrap; min-width: 49% }
+:where(.signal-value) { color: #ffe1a3; text-shadow: 0 0 1px currentColor, 0 0 5px #ffbc5180 }
+.signal-value.pass { color: #8af3c8; text-shadow: 0 0 1px currentColor, 0 0 5px #53ffb680 }
+.signal-value.warn { color: #ffae52 }
 .signal-value.bad, .signal-value.warn { text-decoration: underline; text-underline-offset: .2em }
 
 /* The next input follows the last packet in the same scrollback. */
@@ -292,7 +297,7 @@ button.danger:enabled::before { border-left-color: var(--warning); filter: drop-
 h2, h3 { margin: 0 0 .55em; font-size: 1em }
 h3 { margin-top: 1em }
 .pageTitle { display: flex; align-items: baseline; justify-content: space-between }
-#helpPages { display: flex; gap: 1.2em; font-size: .94em }
+#helpPages { display: flex; gap: .65em; white-space: nowrap; font-size: .94em }
 #helpPages button { min-height: 32px }
 #helpPages [aria-pressed="true"] { text-decoration: underline; text-underline-offset: .24em }
 #helpPages [aria-pressed="true"]::before { visibility: hidden }
@@ -301,7 +306,7 @@ h3 { margin-top: 1em }
 #functions > * { display: flex; align-items: center; min-width: 8em; min-height: var(--menuHeight) }
 #dialogBody { line-height: 1.68; font-size: .94em }
 #dialogBody p { margin: 0 0 .95em; white-space: pre-wrap }
-#dialogBody dl { display: grid; grid-template-columns: 4.1em auto; margin: 1em 0; gap: .4em 0 }
+#dialogBody dl { display: grid; grid-template-columns: minmax(3.5em, max-content) 1fr; margin: 1em 0; gap: .4em .6em }
 #dialogBody dd { margin: 0 }
 #dialogBody details { margin: .4em 0 }
 #dialogBody summary { color: var(--bright); cursor: pointer }

@@ -1,5 +1,5 @@
 /* Pure deterministic game model. No network, storage or UI dependencies. */
-export const VERSION = 2;
+export const VERSION = 3;
 export const REPLIES = {reply:'？',identify:'是我',deny:'不是'};
 export const ENDINGS = [
   ['稳定恢复','STABLE RESTORE','记忆已完整。意识结构稳定。','终端没有再要求你证明什么。光标仍在下一行等待。'],
@@ -93,7 +93,12 @@ export function available(s){
  if(s.phase==='review')return ['next'];
  if(s.phase==='event')return ['protect','clean','bypass'];
  if(s.phase==='final')return ['seal',...(s.recovered.length>=8?['release']:[]),...(hasKeys(s)?['handshake']:[])];
- if(s.phase==='round')return [...channels(s.seed,s.round,s.version).filter(p=>!s.scanned.includes(p.id)&&s.scanned.length<2).map(p=>'scan:'+p.id),...(s.current?['lock','verify','discard']:[])];
+ if(s.phase==='round'){
+  const tuning=s.scanned.length<2?channels(s.seed,s.round,s.version).filter(p=>!s.scanned.includes(p.id)).map(p=>'scan:'+p.id):[];
+  if(!s.current)return tuning;
+  const decisions=s.round===1&&!s.returning?['lock','discard']:['lock','verify','discard'];
+  return [...tuning,...decisions];
+ }
  return [];
 }
 export function hasKeys(s){return ['02','05','09'].every(k=>s.recovered.some(p=>p.key===k));}
@@ -119,6 +124,9 @@ function beginTutorial(s){
 }
 export function step(state,action){
  if(!available(state).includes(action))return state;
+ return applyAction(state,action);
+}
+function applyAction(state,action){
  const s=JSON.parse(JSON.stringify(state));
  if(action==='status'){
   s.phase='status';
@@ -149,7 +157,10 @@ export function step(state,action){
   log(s,`${content}\nRSSI ${p.rssi} dBm / SNR +${p.snr} dB\nHOPS ${p.hops} / CRC ${p.crc}`,'reading');
   if(s.round===1&&!s.returning){
    if(switched)log(s,'Y. > 你换台的时候，那头也听得见。','voice');
-   else log(s,'Y. > 你看那四项读数。能信吗？','voice');
+   else{
+    const choice=available(s).some(a=>a.startsWith('scan:'))?'这段要保留还是丢掉？也可以换台。':'这段要保留还是丢掉？';
+    log(s,'Y. > 这四个数怎么分析，我也记不清了。\nY. > SYS 里有说明。嫌麻烦就凭直觉吧。\nY. > '+choice,'voice');
+   }
   }
   risk(s,'round');
  }
@@ -193,10 +204,7 @@ export function step(state,action){
   if(s.round===1&&!s.returning){
    if(s.errors)log(s,p.type==='spoof'?'Y. > ……谁替他补的？':'Y. > 等等。我这边只有杂音。','voice');
    else if(action==='discard')log(s,'Y. > 刚才那句话，你还记得吗？\nY. > 记得的话，就还剩一份。','voice');
-   log(s,'Y. > ……这台的安全干预模块还能用。','voice');
-   if(action!=='verify')log(s,'Y. > 拿不准的话，可以让它验证。','voice');
-   log(s,'Y. > 可要是验得太多，连他自己说的话都可能被拦下来。','voice');
-   if(action==='verify')log(s,'Y. > 说起来，我还没验证过你呢。','voice');
+   log(s,'Y. > 安全模块恢复了。拿不准就让它验证。\nY. > 上次我每段都要验证，结果连阿岚的声音都被过滤掉了。','voice');
    if(s.sync){
     log(s,'> decode 01','accent');
     log(s,'ARASHI > ……黎星？','voice','type');
@@ -212,7 +220,7 @@ export function step(state,action){
 export function describe(p){return ({remote:'SRC  REMOTE',local:'SRC  LOCAL',relay:'SRC  RELAY',unknown:'SRC  UNKNOWN',damaged:'RECOVERABLE',spoof:'路径异常',noise:'LOW SNR'})[p.type];}
 // Replay a saved transcript instead of trusting arbitrary persisted counters.
 export function restoreSave(value){
- if(!value||![1,VERSION].includes(value.version)||!Number.isInteger(value.seed)||!Array.isArray(value.actions)||value.actions.length>300)return null;
+ if(!value||![1,2,VERSION].includes(value.version)||!Number.isInteger(value.seed)||!Array.isArray(value.actions)||value.actions.length>300)return null;
  // Record the starting scene, so unlocking an ending never rewrites an older run.
  const returning=value.actions[0]==='reconnect';
  let s=fresh(value.seed,returning);
@@ -224,8 +232,11 @@ export function restoreSave(value){
    if(s.phase==='greeting')s=step(s,'reply');
    if(s.phase==='identity')beginTutorial(s);
   }
-  if(typeof action!=='string'||!available(s).includes(action))return null;
-  s=step(s,action);
+  // Replay completed checks from older tutorials without offering one on a pending scan.
+  const oldCheck=value.version<3&&action==='verify'&&!returning&&s.round===1&&s.phase==='round'&&s.current;
+  if(oldCheck)s.version=value.version;
+  else if(!available(s).includes(action))return null;
+  s=applyAction(s,action);
  }
  return s;
 }
