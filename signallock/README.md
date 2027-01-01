@@ -9,7 +9,7 @@ Y.29 的独立终端叙事游戏。站点入口将本作标记为 ONLINE，页�
 ```bash
 npm start
 # 浏览器打开 http://127.0.0.1:4173/signallock/
-node --test tests/engine.test.js tests/controller.test.js
+node --test tests/engine.test.js tests/controller.test.js tests/signallock-display.test.js
 npm run build
 ```
 
@@ -27,6 +27,7 @@ npm run build
 | 结局条件及优先级 | `engine.js / result、ENDINGS` | 按 `result` 从上到下命中；文字顺序对应稳定的结局 ID |
 | 按钮、说明、存档、日志演出 | `app.js` | 动作名与 `available` 一致；演出期间禁止重入，重开取消旧演出 |
 | 终端结构与外观 | `index.html、style.css` | 字体来自 `../assets/fonts/`，保持共用资源路径 |
+| 屏幕柔焦与光标节奏 | `display.js` | 开机、输入、等待选择共用固定的柔焦值。光标只改变指针颜色和底色，避免给整屏加动画。 |
 
 不要只在界面上修改显示数字：回合上限 15、碎片目标 12、追踪上限 6、错误上限 3、13 种结局目前分布于模型、界面与说明。调整时先搜索对应规则，再更新测试和文案。
 

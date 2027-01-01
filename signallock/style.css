@@ -52,9 +52,10 @@ body {
   font-size: clamp(14px, 4.42cqw, 18px);
   line-height: 1.5;
   text-shadow: 0 0 1.1px currentColor, 0 0 4px #35adff96, 0 0 10px #2b89ff56;
-  filter: blur(.46px);
+  filter: blur(var(--diffusion, .52px));
 }
-#screen.curved { filter: url("#glass") blur(.46px) }
+#screen[data-warming] { visibility: hidden }
+#screen.curved { filter: url("#glass") }
 /* The emulsion and falloff are fixed to the glass, independent of log scrolling. */
 .terminal::after {
   content: "";
@@ -195,30 +196,23 @@ h2::before { content: ">\00a0"; color: var(--dim) }
   filter: drop-shadow(0 0 2px #66caff) drop-shadow(0 0 4px #409fffab);
 }
 button.danger:enabled::before { border-left-color: var(--warning); filter: drop-shadow(0 0 3px currentColor) }
-/* Reverse the cursor cell in a single step. The triangle stays visible. */
-@keyframes input-cursor {
-  55% {
-    background-color: transparent;
-    border-left-color: var(--phosphor);
-    box-shadow: none;
-    filter: drop-shadow(0 0 2px var(--phosphor));
-  }
-}
+/* Both cursor faces have the same geometry. Only their ink changes. */
 @media (forced-colors: none) {
   #controls, #dialogBody .actions { --phosphor: #c5ecff }
   button.danger { --phosphor: var(--warning) }
   #session:not([inert]) #log[data-output="idle"] #controls button:enabled::before,
   #dialog[open] #dialogBody .actions:not(.pending) button:enabled::before {
     margin-inline: .14em .5em;
-    background-color: var(--phosphor);
-    border-left-color: #061522;
-    box-shadow: 0 0 0 .14em var(--phosphor), 0 0 .45em .07em currentColor;
+    background-color: var(--cell, var(--phosphor));
+    border-left-color: var(--pointer, #061522);
+    box-shadow: var(--shine, 0 0 0 .14em var(--phosphor), 0 0 .45em .07em currentColor);
     filter: none;
-    animation: input-cursor 1s steps(1, end) var(--cursor-cycles, infinite);
   }
-}
-@media (prefers-reduced-motion: reduce) {
-  #screen { --cursor-cycles: 3 }
+  #controls.cursor-plain button, #dialogBody.cursor-plain button {
+    --cell: transparent;
+    --pointer: var(--phosphor);
+    --shine: none;
+  }
 }
 .actions button + button, .channels button + button { margin-left: 1.05em }
 .actions button:not(.danger) { color: var(--bright) }

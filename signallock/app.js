@@ -1,4 +1,5 @@
 import {VERSION,REPLIES,ENDINGS,fresh,step,available,restoreSave} from './engine.js?v=tube-8';
+import {glassBlur,pulseCursor} from './display.js?v=tube-10';
 const $=id=>document.getElementById(id), SAVE='y29.arashi.session.v1', ARCHIVE='y29.arashi.archive.v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let storageOK=true;
@@ -262,17 +263,46 @@ $('archive').onclick=archive;
 $('restart').onclick=restart;
 $('closeDialog').onclick=resume;
 $('sound').onclick=()=>{soundOn=!soundOn;soundLabel();$('sound').setAttribute('aria-pressed',String(soundOn));beep();};
+// Keep a single clock for all visible choices. Typing, scrolling and the
+// cursor itself never update the optics or start a new CSS animation.
+function watchChoices(){
+ if(!window.MutationObserver)return;
+ const controls=$('controls'),body=$('dialogBody');
+ const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+ let stop,active;
+ function update(){
+  const box=panel.open?body:controls;
+  const key=document.hidden?null:box.querySelector('button:enabled:not(.pending *)');
+  if(key===active)return;
+  stop?.();
+  active=key;
+  if(key)stop=pulseCursor(lit=>box.classList.toggle('cursor-plain',!lit),reduced.matches?3:Infinity);
+ }
+ const observer=new MutationObserver(update);
+ observer.observe(controls,{childList:true});
+ observer.observe(body,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});
+ observer.observe(panel,{attributes:true,attributeFilter:['open']});
+ document.addEventListener('visibilitychange',update);
+ reduced.addEventListener?.('change',()=>{active=undefined;update();});
+ update();
+}
+
 // A fixed displacement field for the whole face, including the soft keys.
 // Red and green encode horizontal and vertical offsets in CSS pixels. The
 // glass is sampled only on resize, independently of the text being printed.
 function fitGlass(){
  const screen=$('screen'),map=$('curve');
+ const radius=glassBlur(window.devicePixelRatio);
+ screen.style.setProperty('--diffusion',radius+'px');
+ $('diffusion').setAttribute('stdDeviation',String(radius));
  if(!window.ResizeObserver||!window.SVGFEDisplacementMapElement)return;
  const canvas=document.createElement('canvas'),ctx=canvas.getContext('2d');
  if(!ctx)return;
- new ResizeObserver(()=>{
+ let lastW,lastH;
+ function resize(){
   const w=screen.offsetWidth,h=screen.offsetHeight;
-  if(!w||!h)return;
+  if(!w||!h||(w===lastW&&h===lastH))return;
+  lastW=w;lastH=h;
   const width=160,height=Math.min(h*2,2048);
   canvas.width=width;canvas.height=height;
   const pixels=ctx.createImageData(width,height);
@@ -292,14 +322,39 @@ function fitGlass(){
   ctx.putImageData(pixels,0,0);
   map.setAttribute('href',canvas.toDataURL());
   screen.classList.add('curved');
- }).observe(screen);
+ }
+ resize();
+ new ResizeObserver(resize).observe(screen);
 }
-fitGlass();
-persist();
-if(restored&&!['boot','status'].includes(s.phase)){
- // Older turns remain readable; replay the latest transaction on reconnect.
- const previous=restoreSave({version:VERSION,seed:s.seed,actions:actions.slice(0,-1)});
- const boundary=previous?.logs.length||0;
- outputStatic(s.logs.slice(0,boundary));
- present([{text:'> RESUME',kind:'muted'},...s.logs.slice(boundary)]);
-}else present(s.logs);
+
+function startTerminal(){
+ $('screen').removeAttribute?.('data-warming');
+ watchChoices();
+ persist();
+ if(restored&&!['boot','status'].includes(s.phase)){
+  // Older turns remain readable; replay the latest transaction on reconnect.
+  const previous=restoreSave({version:VERSION,seed:s.seed,actions:actions.slice(0,-1)});
+  const boundary=previous?.logs.length||0;
+  outputStatic(s.logs.slice(0,boundary));
+  present([{text:'> RESUME',kind:'muted'},...s.logs.slice(boundary)]);
+ }else present(s.logs);
+}
+
+// Prepare the screen before the very first character, even on a cold load.
+// Use the fixed CSS fallback if the displacement map cannot be loaded.
+async function powerOn(){
+ if(!$('screen').style)return startTerminal();
+ let deadline;
+ try{
+  fitGlass();
+  const ready=Promise.allSettled([document.fonts?.load('14px Plex','BOOT'),document.fonts?.load('14px Fusion','黎星')])
+   .then(()=>document.fonts?.ready);
+  await Promise.race([ready,new Promise(resolve=>{deadline=setTimeout(resolve,1200);})]);
+ }catch{
+  $('screen').classList.remove('curved');
+ }finally{
+  clearTimeout(deadline);
+  startTerminal();
+ }
+}
+powerOn();
