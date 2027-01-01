@@ -1,16 +1,69 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#06090c"><meta name="description" content="扫描信道，读取残片，决定哪些数据值得留下。Y.29 / ARASHI 互动终端。"><title>ARASHI: SIGNAL LOCK / 阿岚：残响频率</title><link rel="preload" href="../assets/fonts/IBMPlexMono-Regular.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../assets/fonts/FusionPixel12px-Mono-SC.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="./style.css?v=dos-font-1"></head>
-<body><main class="terminal" aria-label="阿岚信号恢复终端">
- <header><a href="../" aria-label="返回Y.29企划入口">Y.29 <span>/ ARASHI</span></a><div class="live"><i></i> LINK 3 <span>· 在线</span></div></header>
- <section class="identity"><div><h1>ARCHIVE TERMINAL</h1><p>阿岚：残响频率 <span>// SIGNAL LOCK</span></p></div><div class="runtime">RUNTIME<br><strong>1176 HOURS</strong></div></section>
- <section class="meters" aria-label="本局状态"><div>SHARD <small>碎片</small><b id="shards">0<span>/12</span></b></div><div>SYNC <small>连续同步</small><b id="sync">0</b></div><div>TRACE <small>追踪</small><b id="trace">0<span>/6</span></b></div><div class="error-meter">ERR <small>错误</small><b id="errors">0<span>/3</span></b></div></section>
- <div class="log-label"><span>TERMINAL LOG <span id="roundLabel">/ 待接入</span></span><button id="latest" hidden>↓ 返回最新</button></div>
- <section id="log" tabindex="0" aria-label="终端历史日志"><div id="lines"></div></section>
- <div id="announcement" class="sr-only" aria-live="polite" aria-atomic="true"></div>
- <section id="controls" aria-label="当前操作"></section>
- <footer><span id="saveStatus">DEVICE MEMORY / 本机存档</span><nav aria-label="终端功能键"><button id="sound" aria-label="声音：关" aria-pressed="false"><span class="keycap">F2</span><span class="cmd-label">SND:OFF</span></button><button id="help" aria-label="操作说明"><span class="keycap">F1</span><span class="cmd-label">HELP</span></button><button id="archive" aria-label="档案库" hidden><span class="keycap">F9</span><span class="cmd-label">ARCHIVE</span></button><button id="restart" aria-label="重新连接"><span class="keycap">F10</span><span class="cmd-label">RECONNECT</span></button></nav></footer>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="theme-color" content="#020405">
+ <meta name="description" content="扫描信道，读取残片，决定哪些数据值得留下。Y.29 / ARASHI 互动终端。">
+ <title>ARASHI: SIGNAL LOCK / 阿岚：残响频率</title>
+ <link rel="preload" href="../assets/fonts/IBMPlexMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
+ <link rel="preload" href="../assets/fonts/FusionPixel12px-Mono-SC.woff2" as="font" type="font/woff2" crossorigin>
+ <link rel="stylesheet" href="./style.css?v=tube-4">
+</head>
+<body>
+ <svg width="0" height="0" aria-hidden="true" class="optics">
+  <defs>
+   <filter id="glass" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feImage id="curve" preserveAspectRatio="none" result="map"/>
+    <feDisplacementMap in="SourceGraphic" in2="map" xChannelSelector="R" yChannelSelector="G" scale="32"/>
+   </filter>
+  </defs>
+ </svg>
+ <main class="terminal" aria-label="阿岚信号恢复终端">
+  <div id="screen">
+   <header>
+    <section class="meters" aria-label="本局状态">
+     <div><small title="碎片" aria-label="碎片">FRAG</small><b id="shards">00<span>/12</span></b></div>
+     <div><small title="连续同步" aria-label="连续同步">SYNC</small><b id="sync">00</b></div>
+     <div><small title="追踪" aria-label="追踪">TRACE</small><b id="trace">0<span>/6</span></b></div>
+     <div class="fault"><small title="错误" aria-label="错误">ERR</small><b id="errors">0<span>/3</span></b></div>
+    </section>
+    <div class="runtime"><small>RUNTIME</small>1176 h</div>
+   </header>
+   <div class="display">
+    <section id="session" class="page" aria-label="接收信号">
+     <div id="log" class="paper" tabindex="0" role="region" aria-label="终端历史日志">
+      <div id="lines"></div>
+      <section id="controls" aria-label="当前操作"></section>
+     </div>
+     <div id="announcement" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+    </section>
+    <dialog id="dialog" class="page" aria-labelledby="dialogTitle">
+     <div id="reader" class="paper" tabindex="0">
+      <h2 id="dialogTitle">SYS</h2>
+      <nav id="functions" aria-label="终端功能键">
+       <button id="help" aria-label="操作说明">HELP</button>
+       <button id="sound" aria-label="声音：关" aria-pressed="false">SND OFF</button>
+       <button id="archive" aria-label="档案库" hidden>ARCHIVE</button>
+       <button id="restart" aria-label="重新连接">RESET</button>
+       <a href="../" aria-label="返回Y.29企划入口">Y.29</a>
+      </nav>
+      <div id="dialogBody"></div>
+     </div>
+    </dialog>
+   </div>
+   <div class="corner">
+    <div id="paging" role="group" aria-label="翻页" hidden>
+     <button id="up" aria-label="向上翻页">▲</button>
+     <button id="down" aria-label="向下翻页">▼</button>
+    </div>
+    <button id="system" aria-label="系统菜单" aria-controls="dialog">SYS</button>
+    <button id="closeDialog" aria-label="返回游戏" hidden>返回</button>
+   </div>
+   <span id="saveStatus" role="status"></span>
+  </div>
  </main>
- <dialog id="dialog"><div class="dialog-header"><h2 id="dialogTitle">ARCHIVE</h2><button id="closeDialog" aria-label="关闭窗口"><span class="keycap">ESC</span><span class="cmd-label">CLOSE</span></button></div><div id="dialogBody"></div></dialog>
- <noscript>此终端需要启用 JavaScript 才能扫描信号。无需账号，也无需安装插件。</noscript>
- <script type="module" src="./app.js?v=dos-ui-3"></script>
-</body></html>
+ <noscript>需要启用 JavaScript。</noscript>
+ <script type="module" src="./app.js?v=tube-4"></script>
+</body>
+</html>

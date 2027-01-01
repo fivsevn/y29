@@ -21,6 +21,42 @@ test('controller starts, handles tutorial, stores transcript and ignores repeat 
  assert.match(h.elements.get('shards').innerHTML,/1<span>/);assert.match(h.elements.get('controls').innerHTML,/下一段信号/);
  await h.click('lock');assert.equal(JSON.parse(h.memory.get('y29.arashi.session.v1')).actions.length,5);
 });
+test('legacy first scan resumes with live counters and reconnect clears them',async t=>{
+ t.mock.method(globalThis,'setTimeout',callback=>{queueMicrotask(callback);return 0;});
+ const key='y29.arashi.session.v1';
+ const h=harness({[key]:JSON.stringify({version:1,seed:42,actions:['status','connect','scan:A']})});
+ await import('../signallock/app.js?legacy-scan');await h.settle();
+ const counters=()=>['shards','sync','trace','errors'].map(id=>{
+  const el=h.elements.get(id);
+  return parseInt(id==='sync'?el.textContent:el.innerHTML,10);
+ });
+ assert.match(h.elements.get('controls').innerHTML,/data-action="lock"/);
+ assert.deepEqual(counters(),[0,0,0,0]);
+ for(const a of ['lock','next','scan:A','scan:B']){await h.click(a);await h.settle();}
+ assert.deepEqual(counters(),[1,1,1,0]);
+ h.elements.get('restart').onclick();assert.equal(h.elements.get('dialog').open,true);
+ h.command('confirm-restart');await h.settle();
+ assert.deepEqual(counters(),[0,0,0,0]);
+ assert.deepEqual(JSON.parse(h.memory.get(key)).actions,[]);
+});
+test('reaching an ending unlocks the archive and reconnect preserves it',async t=>{
+ t.mock.method(globalThis,'setTimeout',callback=>{queueMicrotask(callback);return 0;});
+ const h=harness({'y29.arashi.session.v1':JSON.stringify({version:1,seed:42,actions:[]})});
+ await import('../signallock/app.js?archive-reconnect');await h.settle();
+ const archive=h.elements.get('archive');
+ assert.equal(archive.hidden,true);
+ // With seed 42, locking C, C, B after the tutorial yields three errors.
+ for(const a of ['status','connect','reply','scan:A','lock','next','scan:C','lock','next','scan:C','lock','next','scan:B','lock']){
+  await h.click(a);await h.settle();
+ }
+ assert.equal(archive.hidden,false);
+ assert.deepEqual(JSON.parse(h.memory.get('y29.arashi.archive.v1')),[3]);
+ h.command('restart');await h.settle();
+ assert.match(h.elements.get('controls').innerHTML,/data-action="status"/);
+ assert.equal(archive.hidden,false);
+ archive.onclick();assert.equal(h.elements.get('dialog').open,true);
+ assert.deepEqual(JSON.parse(h.memory.get('y29.arashi.archive.v1')),[3]);
+});
 test('blocked browser storage never prevents playing',async t=>{
  t.mock.method(globalThis,'setTimeout',callback=>{queueMicrotask(callback);return 0;});
  const h=harness({},true);await import('../signallock/app.js?controller2');await h.settle();for(const a of ['status','connect','reply','scan:A','verify']){await h.click(a);await h.settle();}
@@ -58,7 +94,9 @@ test('terminal prints lines and selected characters, blocks overlapping actions 
   assert.ok(lines.children.every(x=>!x.className.includes('printing')));
   assert.match(h.elements.get('controls').innerHTML,/查看系统状态/);
   await h.click('status');
-  assert.equal(lines.children.at(-1).textContent,'RELAY NODE ....... Y.0529');
+  assert.equal(lines.children.at(-1).textContent,'> 查看系统状态');
+  await tick();assert.equal(lines.children.at(-1).textContent,'HOST   STORY_TELLER');
+  await tick();assert.equal(lines.children.at(-1).textContent,'RELAY  Y.0529');
   for(let i=0;i<30&&lines.children.at(-1).textContent!=='[';i++)await tick();
   assert.equal(lines.children.at(-1).textContent,'[');
   assert.match(lines.children.at(-1).className,/printing/);
@@ -71,7 +109,7 @@ test('terminal prints lines and selected characters, blocks overlapping actions 
   assert.deepEqual(JSON.parse(h.memory.get('y29.arashi.session.v1')).actions,[]);
   await h.click('status');await drain();
   assert.ok(lines.children.some(x=>x.textContent==='[提示：脑干诱发电位丢失。]'));
-  assert.equal(lines.children.at(-1).textContent,'ARASHI_UPLOAD ... 99.7%');
+  assert.equal(lines.children.at(-1).textContent,'UPLOAD  99.7%');
   await h.click('connect');await drain();
   assert.match(h.elements.get('controls').innerHTML,/REPLY/);
   assert.doesNotMatch(h.elements.get('controls').innerHTML,/data-action="scan:/);
@@ -90,17 +128,21 @@ for(const reduced of [false,true])test(`mixed terminal pacing survives motion pr
  assert.deepEqual(lines.children.map(x=>x.textContent),['>']);
  assert.equal(h.elements.get('log').attributes['data-output'],'busy');
  await tick();assert.equal(lines.children[0].textContent,'> ');
- for(let i=0;lines.children.length<5&&i<300;i++)await tick();
- assert.deepEqual(lines.children.slice(-2).map(x=>x.textContent),['SERVER ........... STORY_TELLER','RELAY NODE ....... Y.0529']);
+ for(let i=0;lines.children.length<4&&i<300;i++)await tick();
+ assert.equal(lines.children.at(-1).textContent,'HOST   STORY_TELLER');
  assert.ok(timers[0].delay>=400);
- await tick();assert.equal(lines.children.length,6); // The process row completes this record group.
+ await tick();assert.equal(lines.children.length,5);
+ assert.equal(lines.children.at(-1).textContent,'RELAY  Y.0529');
+ assert.ok(timers[0].delay>=400);
+ await tick();assert.equal(lines.children.length,6);
+ assert.equal(lines.children.at(-1).textContent,'BODY   NO SIGNAL');
  for(let i=0;lines.children.at(-1).textContent!=='['&&i<40;i++)await tick();
  assert.equal(lines.children.at(-1).textContent,'[');
  await tick();assert.equal(lines.children.at(-1).textContent,'[提');
  for(let i=0;timers.length&&i<1000;i++)await tick();
  assert.equal(timers.length,0);
  assert.equal(h.elements.get('log').attributes['data-output'],'idle');
- assert.equal(lines.children.at(-1).textContent,'ARASHI_UPLOAD ... 99.7%');
+ assert.equal(lines.children.at(-1).textContent,'UPLOAD  99.7%');
  assert.deepEqual(JSON.parse(h.memory.get('y29.arashi.session.v1')).actions,['status']);
  await h.click('connect');
  assert.match(h.elements.get('controls').innerHTML,/CONNECTING/);
@@ -108,4 +150,31 @@ for(const reduced of [false,true])test(`mixed terminal pacing survives motion pr
  for(let i=0;timers.length&&i<1000;i++)await tick();
  assert.match(h.elements.get('controls').innerHTML,/REPLY/);
  assert.doesNotMatch(h.elements.get('controls').innerHTML,/CONNECTING/);
+});
+test('the same two-line keys page the active buffer without losing a reading position',async t=>{
+ t.mock.method(globalThis,'setTimeout',fn=>{queueMicrotask(fn);return 0;});
+ const h=harness(),el=id=>h.elements.get(id);
+ const original=globalThis.getComputedStyle;
+ globalThis.getComputedStyle=()=>({lineHeight:'21px'});
+ t.after(()=>{if(original)globalThis.getComputedStyle=original;else delete globalThis.getComputedStyle;});
+ await import('../signallock/app.js?two-lines');await h.settle();
+ const log=el('log'),reader=el('reader');
+ Object.assign(log,{scrollHeight:600,clientHeight:240,scrollTop:360});
+ log.onscroll();
+ assert.equal(el('down').disabled,true);
+ el('up').onclick();assert.equal(log.scrollTop,318);
+ el('up').onclick();assert.equal(log.scrollTop,276);
+ Object.assign(reader,{scrollHeight:300,clientHeight:240});
+ el('system').onclick();el('help').onclick();
+ assert.equal(el('session').inert,true);
+ assert.equal(el('up').disabled,true);
+ el('down').onclick();assert.equal(reader.scrollTop,42);
+ el('down').onclick();assert.equal(reader.scrollTop,60);
+ assert.equal(el('down').disabled,true);
+ el('closeDialog').onclick();
+ assert.equal(el('session').inert,false);
+ assert.equal(log.scrollTop,276);
+ el('down').onclick();assert.equal(log.scrollTop,318);
+ el('down').onclick();assert.equal(log.scrollTop,360);
+ assert.equal(el('down').disabled,true);
 });

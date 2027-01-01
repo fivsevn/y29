@@ -36,8 +36,14 @@ try {
   await page.setViewportSize({ width: 390, height: 844 });
 
   await visit('signallock/');
+  await page.locator('#system').click();
   await page.locator('#help').click();
   check(await page.locator('#dialog').evaluate(dialog => dialog.open), 'Signal Lock help opens');
+  const reader=page.locator('#reader');
+  await page.locator('#down').click();
+  check(await reader.evaluate(el => Math.abs(el.scrollTop - 2 * parseFloat(getComputedStyle(el).lineHeight)) < 1), 'Help moves by two rows');
+  await page.locator('#up').click();
+  check(await reader.evaluate(el => el.scrollTop === 0), 'Help returns to the first row');
   await page.locator('#closeDialog').click();
   // Keep the authored terminal pacing; this checks real input after output completes.
   await page.locator('[data-action="status"]').click({ timeout: 90000 });
@@ -46,6 +52,16 @@ try {
   await page.locator('[data-action="scan:A"]').click({ timeout: 90000 });
   await page.locator('[data-action="lock"]').waitFor({ timeout: 90000 });
   check(await page.locator('#lines').innerText().then(text => text.length > 100), 'terminal contains an actual scanned signal');
+  const log=page.locator('#log');
+  const end=await log.evaluate(el=>el.scrollTop);
+  await page.locator('#up').click();
+  const previous=await log.evaluate(el=>el.scrollTop);
+  check(previous < end, 'the up key reveals earlier lines');
+  await page.locator('#system').click();
+  await page.locator('#closeDialog').click();
+  check(await log.evaluate(el=>el.scrollTop) === previous, 'the menu preserves the log position');
+  await page.locator('#down').click();
+  check(await log.evaluate(el=>Math.abs(el.scrollHeight-el.clientHeight-el.scrollTop)<1), 'the down key returns to the latest signal');
   await screenshot('signal-phone.png');
 
   await visit('mobileutopia/');
