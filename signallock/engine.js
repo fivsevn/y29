@@ -158,6 +158,8 @@ export function step(state,action){
   }
   if(s.round===1){
    log(s,'Y. > 可以不用等它完整。','voice');
+   if(action==='verify')log(s,'Y. > 说起来，我还没验证过你呢。','voice');
+   if(action==='discard')log(s,'Y. > 刚才那句话，你还记得吗？\nY. > 记得的话，就还剩一份。','voice');
    if(s.recovered.length){
     log(s,'> decode 01','accent');
     log(s,'ARASHI > ……黎星？','voice','type');

@@ -1,4 +1,4 @@
-import {VERSION,ENDINGS,fresh,step,available,restoreSave} from './engine.js?v=tube-6';
+import {VERSION,ENDINGS,fresh,step,available,restoreSave} from './engine.js?v=tube-7';
 const $=id=>document.getElementById(id), SAVE='y29.arashi.session.v1', ARCHIVE='y29.arashi.archive.v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let storageOK=true;
