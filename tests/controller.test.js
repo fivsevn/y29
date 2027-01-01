@@ -34,7 +34,8 @@ test('blind tuning precedes readings, the binary decision and the optional check
  assert.equal(new Set(Array.from(buttons().matchAll(/polyline points="([^"]+)"/g),x=>x[1])).size,3);
  assert.doesNotMatch(buttons(),/disabled|lock|discard|verify|RSSI|SNR|CRC|HOPS/);
  const lines=()=>el('lines').children.map(x=>x.textContent||x.innerHTML).join('\n');
- assert.match(lines(),/撑不了多久[\s\S]*你猜他在哪一路/);assert.doesNotMatch(lines(),/RSSI|安全干预模块/);
+ assert.match(lines(),/我也不知道这东西还能用多久。\nY\. > 先用着吧。\nY\. > 好像收到三段信号了，你看看。$/);
+ assert.doesNotMatch(lines(),/RSSI|安全干预模块/);
  await h.click('scan:B');await h.settle();
  assert.match(lines(),/RSSI.*SNR.*\n.*HOPS.*CRC.*\n.*四项读数。能信吗？$/);
  assert.doesNotMatch(lines(),/验证|安全干预模块|被拦下来/);
@@ -110,7 +111,7 @@ test('reaching an ending unlocks the archive and reconnect preserves it',async t
  assert.deepEqual(JSON.parse(h.memory.get('y29.arashi.session.v1')).actions,['reconnect']);
  const opening=h.elements.get('lines').children.map(x=>x.textContent).join('\n');
  assert.match(opening,/RECONNECT.*\nY\. > 他.*\nARASHI >/);
- assert.doesNotMatch(opening,/你猜他在哪一路|是黎星吗|安全干预模块/);
+ assert.doesNotMatch(opening,/收到三段信号|是黎星吗|安全干预模块/);
  assert.equal(archive.hidden,false);
  archive.onclick();assert.equal(h.elements.get('dialog').open,true);
  assert.deepEqual(JSON.parse(h.memory.get('y29.arashi.archive.v1')),[3]);
@@ -179,7 +180,7 @@ test('terminal prints lines and selected characters, blocks overlapping actions 
   await h.click('deny');await h.click('identify');await drain();
   const answers=lines.children.map(x=>x.textContent).filter(x=>x==='> 是我'||x==='> 不是');
   assert.deepEqual(answers,['> 不是']);
-  assert.match(lines.children.at(-1).textContent,/你猜他在哪一路/);
+  assert.match(lines.children.at(-1).textContent,/收到三段信号/);
  }finally{globalThis.setTimeout=originalTimeout;}
 });
 

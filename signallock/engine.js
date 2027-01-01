@@ -113,9 +113,9 @@ export function result(s,choice){
 }
 function beginTutorial(s){
  s.phase='round';
- log(s,'Y. > 终端好像登记的是黎星。\nY. > 算了，先用。这里改名字需要本人到场。','voice');
- log(s,'Y. > 这台机器撑不了多久了。\nY. > 趁它还亮着，多收几段。','voice');
- log(s,'Y. > 三路都在响。你猜他在哪一路？','voice');
+ log(s,'Y. > 终端好像登记的是黎星。\nY. > 算了，这里改名字需要本人到场。','voice');
+ log(s,'Y. > 我也不知道这东西还能用多久。\nY. > 先用着吧。','voice');
+ log(s,'Y. > 好像收到三段信号了，你看看。','voice');
 }
 export function step(state,action){
  if(!available(state).includes(action))return state;
