@@ -1,6 +1,6 @@
 import {REPLIES,ENDINGS,fresh,step,available,restoreSave} from './engine.js?v=tube-20';
 import {glassBlur,glassSurface,pulseCursor,portrait,portraitScale,channelTrace} from './display.js?v=tube-19';
-import {cueSamples} from './cues.js?v=tube-21';
+import {cueSamples} from './cues.js?v=tube-22';
 const $=id=>document.getElementById(id), SAVE='y29.arashi.session.v1', ARCHIVE='y29.arashi.archive.v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let storageOK=true;
@@ -18,9 +18,15 @@ if(!restored)newRun();
 let audio=null,soundOn=false;
 function soundLabel(state=soundOn?'ON':'OFF'){$('sound').textContent=`SND ${state}`;$('sound').setAttribute('aria-label',state==='ON'?'声音：开':state==='OFF'?'声音：关':'声音不可用');}
 // A single radio. A new command interrupts the sweep rather than mixing over it.
-let playing=null;
+let playing=null,motor=null;
 const buffers=new Map();
+function printMotor(active){
+ if(!active){
+  if(motor){try{motor.stop();}catch{/* Already stopped. */}motor=null;}
+ }else if(!motor&&soundOn&&!panel.open)beep('print');
+}
 function stopSound(){
+ printMotor(false);
  if(playing){
   try{playing.stop();}catch{/* Already finished. */}
   playing=null;
@@ -31,7 +37,7 @@ function beep(name='key'){
  try{
   audio??=new (window.AudioContext||window.webkitAudioContext)();
   if(audio.state!=='running')audio.resume().catch(()=>{});
-  stopSound();
+  if(name!=='print'&&playing){playing.stop();playing=null;}
   if(!buffers.has(name)){
    const rate=24000,samples=cueSamples(name,rate);
    const buffer=audio.createBuffer(1,samples.length,rate);
@@ -41,7 +47,9 @@ function beep(name='key'){
   const node=audio.createBufferSource();
   node.buffer=buffers.get(name);node.connect(audio.destination);
   node.onended=()=>{if(playing===node)playing=null;};
-  playing=node;node.start();
+  if(name==='print'){motor=node;node.loop=true;}
+  else playing=node;
+  node.start();
  }catch{soundOn=false;stopSound();soundLabel('N/A');$('sound').setAttribute('aria-pressed','false');}
 }
 document.addEventListener('visibilitychange',()=>{if(document.hidden)stopSound();});
@@ -196,14 +204,16 @@ async function output(entries,myEpoch){
    if(typed){
     div.className+=' printing';
     let tick=0,printed='';
+    printMotor(true);
     for(const char of text.match(/\[杂音\]|./gu)||[]){
      if(myEpoch!==epoch)return;
      printed+=char;writeText(div,printed);
      scrollOutput();
-     if(char==='[杂音]'){if(!panel.open)beep('static');await pause(380);continue;}
+     if(char==='[杂音]'){printMotor(false);if(!panel.open)beep('static');await pause(380);if(myEpoch===epoch)printMotor(true);continue;}
      const delay=voice||deliberate?68:[45,75,40,90,55,60][tick++%6];
      await pause(/[，。！？]/.test(char)?delay+115:delay);
     }
+    printMotor(false);
     div.className=div.className.replace(' printing','');
    }
    await pause(voice||deliberate?820:entry.kind==='boot'?290:460);
@@ -274,6 +284,7 @@ function showRows(menu){
 // directly from an ending has no intervening menu (null, distinct from 0).
 let menuOffset=null;
 function show(title,body='',restore=null){
+ printMotor(false);
  beep('menu');
  finishRows();
  const menu=title==='SYS';
@@ -319,6 +330,7 @@ function restart(){
  show('RESET','<p>重新连接会清除本局进度。<br>已发现的结局会保留。</p><div class="actions"><button data-command="cancel">继续本局</button><button data-command="confirm-restart" class="danger">重新连接</button></div>');
 }
 function reset(){
+ printMotor(false);
  if(panel.open)resume();
  beep('boot');
  epoch++;busy=false;newRun();follow=true;

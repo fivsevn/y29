@@ -318,7 +318,7 @@ test('the receiver is silent by default and a channel interrupts its tuning swee
    return {duration:length/rate,getChannelData:()=>samples};
   }
   createBufferSource(){
-   return {connect(){},start(){playback.push(this.buffer.duration);},stop(){playback.push('stop');}};
+   return {connect(){},start(){if(!this.loop)playback.push(this.buffer.duration);},stop(){if(!this.loop)playback.push('stop');}};
   }
  };
  await import('../signallock/app.js?receiver');await h.settle();
