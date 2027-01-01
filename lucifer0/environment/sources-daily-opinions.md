@@ -69,221 +69,27 @@
 
 ### 讨论 2
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Problem upgrading Castopod. Possibly due to exFAT archive drive  
-     
-   What app is this about, and its version: Castopod 1.15.5~ynh2  
-     
-   What YunoHost version are you running: 12.1.46  
-     
-   What type of hardware are you using: Old laptop or computer  
-     
-   Describe your issue  
-   Hello, an attempt to upgrade Castopod failed  
-     
-   Error: “500”  
-     
-   Action: “PUT” /yunohost/api/apps/castopod/upgrade  
-     
-   I think this is something to do with me using an external ExFAT drive for the show archive and that Unix systems don’t behave the same way. However, I’m quite out of my depth on such things\!  
-     
-   Any help on how to proceed much appreciated.  
-     
-   Share relevant logs or error messages  
-   \[链接隐去\]
-
-2. **发言者 2**（引用未收录发言）：\[图片省略\] 发言者 1:  
-     
-   The second command returned nothing.  
-     
-   Can you try in addition  
-     
-   chown castopod:castopod /home/\[链接隐去\]  
-     
-   report the output if any, and eventually repeat step 1’s command of my previous message and report the output ?
+匿名摘要：有人在更新播客服务时怀疑外接存储影响了升级，回帖请楼主补充结果。
 
 ### 讨论 3
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Save One Movie\!  
-     
-   Durch ein andere Forum bin ich auf ein cooles Game aufmerksam geworden: man pickt sich von 1970 bis 2025 jedes Jahr einen von pro Jahr ausgewählten Filmen heraus. Und anschließend lässt man alle Kandidaten in einem Deathmatch gegeneinander antreten.  
-     
-   \[链接隐去\]  
-     
-   Bei mir hat sich zum Schluss „Jurassic Park“ gegen den ersten „Terminator“ durchgesetzt. Desweiteren kann man das auch mit Games, Serien und Musik machen.
-
-2. **发言者 2**（回复第 1 条）：Bei mir war das Finale Into the Spider-Verse gegen LotR: Return of the King \(Spider-Verse gewinnt\).  
-     
-   Sind das die erfolgreichsten Filme der jeweiligen Jahre oder die nach IMDB bestbewertetsten?
-
-3. **发言者 1**（回复第 2 条）：Keine Ahnung wonach das sortiert wurde. Ich prangere ja eh an, dass bei 1996 „From Dusk Till Dawn“ nicht dabei war.  
-     
-   Edit:  
-     
-   Habe nun auch mal die Serien gemacht und am Ende hat „Supernatural“ gegen „Buffy“ gewonnen.
-
-4. **发言者 3**（回复第 1 条）：Bei den Filmen hat Das Leben des Brian vor Mulan gewonnen :muscle:  
-     
-   Mulan ist halt bei mir Nostalgie pur, sonst wärs zwar auch noch weit, aber nicht so weit gekommen.  
-     
-   Bei den Spielen gewann gerade The Legend of Zelda: Twilight Princess gegen Hollow Knight.  
-     
-   \(wobei mir eventuell Silksong mehr gefällt als Teil 1, flog aber vorher gegen TP raus\).
-
-5. **发言者 4**（回复第 1 条）：Ich habe bei Rocky vs Lebowski aufgehört, es tut zu weh. :beansad:
-
-6. **发言者 5**（回复第 1 条）：Ich hatte die üblichen Verdächtigen als Sieger gegen der Pate 2.  
-     
-   In manchen Jahren war das ziemlich schwierig, in anderen war da für mich kaum ein Film dabei den ich auch nur gut fand.
-
-7. **发言者 6**（回复第 1 条）：Am Ende ist es bei mir The Dark Knight gewesen  
-     
-   \[图片省略\]grafik1920×847 75.6 KB
-
-8. **发言者 6**（回复第 1 条）：Die Entscheidung tut echt weh, sind beides sehr gute Serien:  
-     
-   \[图片省略\]grafik1920×1142 118 KB  
-     
-   Die letzten 3 waren, Avatar, the Pitt und FMA Brotherhood und FMA hat gewonnen  
-     
-   \[图片省略\]grafik1920×893 85.8 KB
-
-9. **发言者 2**（回复第 8 条）：The Pitt ist so gut\! :beangasm:  
-     
-   Nächste Woche neue Staffel\!
-
-10. **发言者 6**（回复第 9 条）：Ich weiß, bin so heiß darauf :star\_struck:
-
-11. **发言者 1**（回复第 1 条）：Hier auch nochmal meine jeweiligen Sieger in der Übersicht:  
-     
-   \[图片省略\]SaveOneResults1920×357 94.5 KB
+匿名摘要：有人提议按年份各留下一部电影，分享选择结果。
 
 ### 讨论 4
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Windows based music server  
-     
-   Haven’t been around for a while, I wrote this over Xmas to solve a problem, linking it here in case it’s useful to someone else.  
-     
-   It’s a Roon like server, organizes a library of local music, plays to squeeze, UPNP/DLNA players. Unlike Roon it’s interface is web based. I have 3 or 4 different UPNP streamers here, so I consider that tested, I can only really test squeeze on my WiiM and sqeezeplay, it works there.  
-     
-   More details on the linked page. Most of the features are focused on what I use to organize my music, so YMMV.  
-     
-   Since it’s just a server and a webpage, I can probably build a Linux version if there is demand.  
-     
-   If you have an llm api account, there is an embedded llm chat, to play or organize the library, it also has an mcp server, if you want to control it through Claude Code or similar.  
-     
-         
-       
-         
-       Repository  
-       
-         
-           
-         发言者 1/music-player-releases  
-         
-     
-       
-         
-     \[图片省略\]  
-     
-     GitHub - 发言者 1/music-player-releases: Plays your own music around the house: browser,...  
-     
-       Plays your own music around the house: browser, UPnP/DLNA and Squeezebox players. Windows download.
+匿名摘要：有人为自己听歌写了一个音乐服务程序，介绍可以连接哪些播放器。
 
 ### 讨论 5
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：plasma one 卡美国银行的被拒，plasma 都没有相关订单，也就是说 stripe 给拒了？现在什么 U 卡能过 claude 的网页支付啊？求推荐。
-
-2. **发言者 2**：U 卡和美卡不是一个概念。现在 U 卡看卡头吧，卡头好的能过
-
-3. **发言者 1**：发言者 2 挨个试的话，估计一会儿给风控了。。
-
-4. **发言者 2**：发言者 1 那没办法…，现在 U 卡很少能过 Claude 的好像
-
-5. **发言者 3**：看下 Gate 的 U 卡呢：\[链接隐去\]  
-     
-   官方自称能过 Claude，不过按照我的经验，和支付 IP、账单地址等也有一定关系。  
-     
-   我没用 Claude，未亲自测试，不过目前门槛不高，可以先申请保留。
-
-6. **发言者 4**：网页里有一个 银行的 请求， 是打向 其他域名的，开全局换个 指纹浏览器然后换个卡再试试把。
-
-7. **发言者 5**：infini lite
-
-8. **发言者 1**：发言者 5 这个好像不行了，是最近支付的吗？
+匿名摘要：一名用户付款被拒，问其他人能用哪些方式付款，又追问对方上次成功是什么时候。
 
 ### 讨论 6
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Made a free Windows app for Anki cards from anime and games, looking for feedback  
-     
-   Edit: I rewrote this post. The first version sounded like an ad, sorry about that.  
-     
-   Hi\! I’ve been learning Japanese for 2 years. I’m bad at memorizing words, they just don’t stick. So I made an app called ACard. It’s free.  
-     
-   When you see a new word in an anime or a game, you press a key and draw a box around it. You see the meaning, and you get an Anki card with that scene and the original voice.  
-     
-   It’s Windows only, and you need Anki for the cards. It reads the text on the screen, so if there are no subtitles, it can’t help.  
-     
-   I’d like feedback on any part of it: the lookup, the cards, the sound. What works for you, and what doesn’t?  
-     
-   Here’s a 3-minute video. You can download it here.
+匿名摘要：一位开发者介绍从感兴趣的视频或游戏中制作学习卡片的工具，邀请试用。
 
 ### 讨论 7
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Quarter-zip Sweater and Puffer Jacket Thank You Cards  
-     
-   I am lucky enough to have some thank you cards to write nowadays. I decided to put these fun\(ny\) zipper dies to use which lead to using both a knit and a quilted embossing folder.  
-     
-   \[图片省略\]2026XmasTY-01440×576 102 KB  
-     
-   \[图片省略\]2026XmasTY-02576×344 77.6 KB  
-     
-   I felt like the zipper pull needed a little pizzaz so I cut snowflakes to keep it wintery.  
-     
-   I thought I should have some sheen to the papers for the puffer-look cards which was fun. Because I decided to make these cards horizontal, I found a smaller snowflake die.  
-     
-   \[图片省略\]2026XmasTY-03576×483 89.1 KB  
-     
-   \[图片省略\]2026XmasTY-04429×576 81.3 KB  
-     
-   I also had a good time finding garment-ish prints among my papers to put behind the open zipper.  
-     
-   I stamped a “thanks a bunch” sentiment inside.  
-     
-   \[图片省略\]2026XmasTY-05576×424 34 KB
-
-2. **发言者 2**（回复第 1 条）：Honestly, you could make a living selling your creations \(but that would potentially snuff the fun out of them for you so I’m glad you don’t\).  
-     
-   These are both fun and really well made. Love them\!
-
-3. **发言者 3**（回复第 1 条）：So pro looking, really impressive. Something like this would be perfect for hiking, camping, ice fishing theme. Or cocoa, sweaters, varsity… so many ideas. Really cool.
-
-4. **发言者 4**（回复第 1 条）：Those are great\! I love the snowflake detail. I also spent yeaterday making cards, but can’t share them just yet alas.
-
-5. **发言者 1**（回复第 1 条）：Thanks so much, y’all\! I appreciate you kind words so much\!  You all know how it is - these things can take a couple hours each and that’s one expensive card\!  
-     
-   发言者 4 I hope you enjoyed your card-making time as much as I did\!
-
-6. **发言者 5**（回复第 1 条）：You did a stellar job with the color combos, the background paper choices, all of it.   As much as I enjoy quilting, the knit ones are my fave\!  That texture with the snowflake pull resting on top - I just love it\!  What a great use for those dies and embossing folders\!
-
-7. **发言者 6**（回复第 1 条）：I love these\! They are soooo cute\!
-
-8. **发言者 1**（回复第 1 条）：Aw, thank you, pals\! I loved how my various supplies came together serendipitously on this\!
-
-9. **发言者 7**（回复第 1 条）：Wow, amazing. I love these\!
-
-10. **发言者 1**（回复第 9 条）：Thank you\! And welcome to 某社区\!
+匿名摘要：有人分享自己做的衣服造型感谢卡，几位回帖夸奖，楼主回谢并欢迎新人。
 
 ### 讨论 8
 
@@ -297,51 +103,11 @@
 
 ### 讨论 9
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Un quizz pour tester vos connaissances sur la montagne  
-     
-   Yo,  
-     
-   Depuis quelques semaines, c'est un peu l'ennui mortel au taff \(baisse d'activité, PSE, toussa, toussa\), alors je m'occupe comme je peux.  
-     
-   Avec des copains, on s'est donc dit qu'il était temps de déterminer qui avait les meilleures connaissances sur les montagnes.  
-     
-   On a packagé une petite app \(web et iOS\) a la mode sutom/wordle qui propose plusieurs mini-quiz pour tester ses connaissances sur les sommets français et suisses :  
-     
-   Retrouver le nom des sommets à partir d'une vue « skyline ».  
-     
-   Placer les sommets sur une carte.  
-     
-   Trouver le cap d'un sommet par rapport à un autre.  
-     
-   ...  
-     
-   Ca semble assez stable mais je cherche toujours des retours.  
-     
-   iOS : App Mini Summit - App Store  
-     
-   Web : mini-summit  
-     
-   Inscription facultative, c'est juste pour flex avec l'xp gagné.  
-     
-   exemple  Skyline :  
-     
-   \[图片省略\]Capture d’écran 2026-12-31 à 17.38.081288×1580 151 KB  
-     
-   exemple CAP :  
-     
-   \[图片省略\]Capture d’écran 2026-12-31 à 17.38.351306×1562 126 KB
+匿名摘要：有人做了一套山地知识问答，附图分享。
 
 ### 讨论 10
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Chessboard  
-     
-   \[图片省略\]Chess board960×540 449 KB
-
-2. **发言者 2**（回复第 1 条）：I like it. Unlike most people who model a chess set \(myself included\) there are no airs and graces to yours. It’s the sort of set you could buy on any high street at one time. Everyone spends so much time making elaborate pieces and materials, we sometimes forget what chess is. Yours captures that beautifully.
+匿名摘要：一位参与者展示以棋盘为主题的作品，得到回帖赞美。
 
 ### 讨论 11
 
@@ -351,41 +117,7 @@
 
 ### 讨论 12
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Errore HTTP 400 con l’API Nominatim su ESP32 \(C\+\+\)  
-     
-   Buongiorno, sono Pierpaolo Gubertini e mi sono appena iscritto. Sto  
-     
-   lavorando su ESP32 e in particolare sul CYD \(2.8 e 4.0\). Ho prodotto  
-     
-   un apparecchietto che si collega a open meteo e mi dà in tempo reale  
-     
-   le previsioni per una settimana \(progetto pubblicato sul numero di  
-     
-   giugno/luglio di Elettronica in. Per fare questo mi servono le  
-     
-   coordinate del luogo scelto che adesso vengono inserite a mano.  
-     
-   Ho provato ad usare l’API Nominatim ma mi da errore http 400. C’è  
-     
-   qualcuno che mi può aiutare?  
-     
-   Grazie.  
-     
-   Pierpaolo Gubertini
-
-2. **发言者 2**（回复第 1 条）：Please provide URL which you are accessing and which is causing this error
-
-3. **发言者 1**（回复第 1 条）：String url = “\[链接隐去\] \+ query \+ “&amp;format=json&amp;limit=1”;
-
-4. **发言者 2**（回复第 3 条）：The full final URL is needed.  
-     
-   But it’s already clear that you’re trying to access the wrong domain. You need \[链接隐去\]
-
-5. **发言者 1**（回复第 1 条）：Ti ringrazio molto per la risposta. Ho provato alcuni sketch suggeriti dall’ia di Google ma non hanno funzionato. Adesso sono in montagna, appena torno a casa provo il tuo suggerimento. Poi proverò a caricare le mappe in modo da usare il CYD come navigatore economico.  
-     
-   Grazie e buon 2027\!\!\!
+匿名摘要：有人给小型设备做导航功能时收到请求错误，想知道问题在哪儿。
 
 ### 讨论 13
 
@@ -437,98 +169,15 @@
 
 ### 讨论 15
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：King Cole Aran pattern 6190  
-     
-   Hi, has anyone knitted this jumper?  I am having difficulty with the armholes of the sleeves, mine don’t match up with the armholes of the front and back by a long way. On the front and back it says to knit a further 46 rows after decreasing but not the sleeves. Can anyone help with this please?
-
-2. **发言者 1**（引用未收录发言）：Thankyou, I think I now \(hopefully\) understand.
-
-3. **发言者 2**（回复第 2 条）：Hope that it all works out for you. If not, come back and ask again, and please do let us see a photo when you finish.
-
-4. **发言者 3**（回复第 1 条）：Yes, it looks to me like the sleeves are basically just straight tubes that go right into the armholes of the vest, creating a t-shaped sweater with a slightly dropped shoulder.
+匿名摘要：一名编织者看不懂毛衣图解，询问是否有人做过，回帖谈到落肩。
 
 ### 讨论 16
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Does anyone remember Russ Winstanley and Wigan Casino?  
-     
-   Just read a sad news story about the recent passing of Russ Winstanley.  
-     
-   Did anyone participate in the all nighters at the Wigan Casino?  
-     
-   Do you have any thoughts or specific memories?  
-     
-   PS: Any other Pie Eaters out there?:face\_with\_peeking\_eye:  
-     
-   Edit: Here are photos of a DVD for context.  
-     
-   \[图片省略\]IMG\_08012529×3035 1.73 MB  
-     
-   \[图片省略\]IMG\_08023828×2369 2.24 MB
-
-2. **发言者 2**（回复第 1 条）：Made the journey twice, all the way from Glasgow on my Lambretta, in the company of four of my fellow mods.  
-     
-   Hell of a round trip, with, luckily, and unusually, no roadside breakdowns.  
-     
-   An unforgettable experience. :\+1::\+1:
+匿名摘要：有人翻出旧照片问大家还记不记得夜间演出，一位参与者讲了远道来回的经历，庆幸路上很顺利。
 
 ### 讨论 17
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：感谢各位 网友一直以来的支持！  
-     
-   新年到来之际，为回馈社区，特意准备了一波元旦限时福利：  
-     
-   🎁 元旦专属福利  
-   免费体验 Claude Opus 5.6  
-   回帖送 $100 Claude Code  额度  
-   限时活动，领取后 3 天内用完  
-   参与方式  
-     
-   访问：\[链接隐去\]  
-     
-   活动时间：2027 年 1 月 1 日起，限时 3 天。  
-     
-   新的一年，祝各位 网友新年快乐，代码无 Bug，Token 永远够用！🧧  
-     
-   活动入口：\[链接隐去\]  
-     
-   在本帖评论区留下你的编号。  
-   约 1 小时内到账。
-
-2. **发言者 2**：FRE-e10ef8f4  
-   感谢老板
-
-3. **发言者 3**：FRE-0c4de1ea  
-     
-   感谢大佬~
-
-4. **发言者 4**：FRE-5d09cb1e  
-   感谢老板
-
-5. **发言者 5**：FRE-f43b16f3  
-   感谢老板
-
-6. **发言者 6**：FRE-bb89e137    
-     
-   先谢谢大佬
-
-7. **发言者 7**：FRE-daf1a1b0  
-   谢谢
-
-8. **发言者 1**：以上都已认证并赠送 200 刀额度
-
-9. **发言者 8**：FRE-99c5a116 感谢老板，新年快乐！
-
-10. **发言者 9**：FRE-49814b9b  
-   谢谢老板大气
-
-11. **发言者 10**：FRE-69a89da3  
-   谢大佬\!
+匿名摘要：有人发起节日体验活动，楼下多次重复报名和道谢。
 
 ### 讨论 18
 
@@ -567,41 +216,7 @@
 
 ### 讨论 19
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Watercolour Christmas Cards - Holiday Make-Off 2026  
-     
-   I hand painted these for the LC Christmas Card swap this year.  
-     
-   They were all originally painted directly on the paper but I was unhappy with a few of the hangers I drew so cut those ones out.  Then used glue dots, for dimension, and put them on new papers.  
-     
-   \[图片省略\]IMG\_1434523×679 118 KB  
-     
-   \[图片省略\]IMG\_1435695×991 254 KB  
-     
-   \[图片省略\]IMG\_1433611×893 91.1 KB  
-     
-   \[图片省略\]IMG\_1432684×909 185 KB  
-     
-   I forgot to take photos myself so had to snag these shots from the gallery.
-
-2. **发言者 2**（回复第 1 条）：They are lovely\!  You do such a nice gradient with watercolors.  
-     
-   I did similar cards but since I can’t seem to paint in the lines, I watercolored blobs and then drew in the ornaments.  
-     
-   I think ornaments are such a simple way to depict the holiday season.
-
-3. **发言者 1**（回复第 2 条）：I saw your cards and like the way you did them\!
-
-4. **发言者 3**（回复第 1 条）：These turned out really pretty\!
-
-5. **发言者 4**（回复第 1 条）：Isn’t watercolour so fabulous? These have such depth &amp; glow\! I like them very much.
-
-6. **发言者 1**（回复第 5 条）：Watercolour and I have a love/hate relationship :smiley:
-
-7. **发言者 5**（回复第 1 条）：These are so charming\! You’ve really made that watercolor look like spheres. Cutting them out and adding dimension seems like it was meant to be all along.
-
-8. **发言者 1**（回复第 7 条）：It can be our little secret it was because of mistakes :wink:
+匿名摘要：有人晒出手绘节日卡片，回复中也有人把失误当作巧思。
 
 ### 讨论 20
 
@@ -619,155 +234,27 @@
 
 ### 讨论 21
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：RGraph now 100% free using the MIT license
+匿名摘要：一款软件工具宣布免费，发布了开源许可消息。
 
 ### 讨论 22
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Parking lots and name \(e.g. Parking Lot 13\) ... to name or not to name?  
-     
-   Please help with a sanity check :slight\_smile: … In the following situation, should name=\* be used on amenity=parking? Or this a case where name is the name only and no name should be tagged?  
-     
-   I see this often on large corporate and college campuses, so I’ll use it as the example. There are many parking lots. Each has a sign that says “Parking Lot \#\[number\]”, the address, and has a logo of the institution. How would you tag it?  
-     
-   To be clear, I’m not talking about actual named parking lots like Rogers Memorial Parking Facility.
-
-2. **发言者 2**（回复第 1 条）：I think those often are names. For example, a nearby university’s map has a parking lot layer that renders the lots with their given names. They’re mapped in OSM with name= tags.  
-     
-   If there’s a sign that says “North Parking Lot”, that’s a name, IMO. If people just call it “the north parking lot”, that’s maybe a bit squishier.
-
-3. **发言者 3**（回复第 1 条）：\[图片省略\] 发言者 1:  
-     
-   Each has a sign that says “Parking Lot \#\[number\]”, the address, and has a logo of the institution. How would you tag it?  
-     
-   Parking lots do not have names in the meaning of “name is the name only”. I would tag such lots with  
-     
-   ref = \[number\]  
-     
-   object : \* =\* \(addressing scheme for objects without postal address\)
+匿名摘要：有人问只有编号的设施是否还要填名称。两人分别提出按挂牌内容填和只填编号。
 
 ### 讨论 23
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Re: \[求助\] 如果是你/妳願意再給對方機會嗎？  
-     
-   你跟他結婚，  
-   他能給你的就是錢，其他沒有了，  
-   你看他不順眼，只有生氣和吵架，  
-   離了之後各自海闊天空。  
-     
-   你兩個女兒上小學了，看要窮養還是富養，  
-   跟著你還要租房，那肯定沒法富養，  
-   一堆才藝班和補習班都很貴，還有唸私校每月都要燒錢，  
-   有個槓精和女兒老婆都處不好，才藝班費用也差點拿不出來，  
-   這是很現實問題，  
-   你兩個女兒還是跟著爸爸才能過著滋潤生活，  
-   才藝班學好學滿，一定要唸私校，  
-   你定期去照顧她們，這樣是否比較好？  
-     
-   現在進入AI時代你的工作說不定哪天就沒了
-
-2. **发言者 2**（回复第 1 条）：這樣的話，那她也變成了給養育費然後偶爾照看小孩
-
-3. **发言者 2**（回复第 1 条）：養育費還沒有家用給的多QQ
-
-4. **发言者 3**（回复第 1 条）：你抄我的建議幹嘛特地回一篇
-
-5. **发言者 3**（回复第 1 条）：我一開始就建議離婚 兩個女兒丟給丈夫養
-
-6. **发言者 3**（回复第 1 条）：有個槓精槓了半天，結果還是提了對方的建議
-
-7. **发言者 3**（回复第 1 条）：我付不出女兒才藝班費用是因為正在繳第二棟房貸
-
-8. **发言者 3**（回复第 1 条）：第一棟在我結婚前就付清了
-
-9. **发言者 3**（回复第 1 条）：將來兩個小孩一人分一間房子才公平
-
-10. **发言者 4**（回复第 1 条）：突然想到網路上看過一個媽媽，離婚後把女兒留給先生
-
-11. **发言者 4**（回复第 1 条）：，因為婆家供得起私校和台北市房子，後來女兒國中就
+匿名摘要：一名参与者回应该不该再给伴侣一次机会的问题，讨论相处和经济支持。
 
 ### 讨论 24
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：某社区上一当妈的，孩子紫砂了，她雇人把自己孩子用ai复制出来给自己道歉  
-     
-   太赛博朋克了\( ﾟ∀。\)  
-     
-   举当妈的自述，儿子是去年八月走的，和她吵完架当天上吊了。  
-     
-   然后接这活儿的人也没察觉到这事有啥问题，还美滋滋放出来当广告宣传
-
-2. **发言者 2**（引用未收录发言）：\[引用未收录发言\]  
-     
-   致
-
-3. **发言者 1**：小孩儿看样子估计是小学到初中这个年龄段的\( ﾟ∀。\)
-
-4. **发言者 3**：搬屎税呢
-
-5. **发言者 4**：税呢？
-
-6. **发言者 1**：已经致了啊，我的错\( ﾟ∀。\)  
-     
-   另外补税
-
-7. **发言者 2**（引用未收录发言）：\[引用未收录发言\]
+匿名摘要：有人转述一段与丧亲和人工智能有关的家庭经历，引来讨论。
 
 ### 讨论 25
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Merry Christmas  
-     
-   I wish everyone a Merry Christmas and a Happy New year\!
-
-2. **发言者 2**（回复第 1 条）：Merry Christmas to you and to all\!
-
-3. **发言者 3**（回复第 1 条）：Thank you and I hope you had a good Christmas\!
-
-4. **发言者 1**（回复第 1 条）：\`I did. my daughter-in-law gave me two sweaters, a new coat also, some jewelry, also a shirt for everyone that had a grinch scene. All of it was very unexpected.
+匿名摘要：一位参与者发来节日祝福，又聊到自己没想到会看到的节庆布置。
 
 ### 讨论 26
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Come on 2027, NYE is boring me into craziness  
-     
-   What utter dross I’m having to endure on the TV tonight which Mrs AC is viewing.  
-     
-   :pouting\_cat:
-
-2. **发言者 2**（回复第 1 条）：Thank god for Jools Holland.
-
-3. **发言者 1**（回复第 2 条）：Is that still on, currently being subjected to Steps and Blue…
-
-4. **发言者 1**（回复第 1 条）：I really shouldn’t have decluttered stuff from other rooms temporarily into my AV room sanctuary… :person\_facepalming:
-
-5. **发言者 1**（回复第 1 条）：Anyway, Happy New Year to all for whom it’s not already passed…and for those ahead of us in the UK too\!  
-     
-   Good riddance 2026 possibly one of the least favourable years I’ve had in ages.
-
-6. **发言者 3**（回复第 1 条）：The fireworks in London are pretty spectacular- but who is the tin eared cretin who programmes the music? Absolutely ghastly\!
-
-7. **发言者 1**（回复第 6 条）：Yes amazing firework display to be fair, but amazing how such emissions are irrelevant transiently and we’ll all we subjected to crazy net zero rules within hours by the authorities :wink:
-
-8. **发言者 4**（回复第 1 条）：We’re quite good at fireworks aren’t we\!  
-     
-   “You’re only supposed to blow the bloody doors off”  
-     
-   Happy New Year to all Naim’ites
-
-9. **发言者 1**（回复第 8 条）：Nice touch that at the end with the audio clip.
-
-10. **发言者 5**（回复第 1 条）：Done and dusted here, our local fireworks where distributed by huge thunderstorms and rain.
-
-11. **发言者 6**（回复第 1 条）：Happy, healthy and peaceful 2027 all.
+匿名摘要：有人抱怨跨年夜无聊，回帖里也有人向大家拜年。
 
 ### 讨论 27
 
@@ -861,33 +348,11 @@
 
 ### 讨论 29
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Advice on what to use for display board  
-     
-   \[图片省略\]20261228\_1353161920×2560 936 KB  
-     
-   I’ve had the piece of foam board for this display board sitting around forever, so I finally made it the other day using the plastic-y curling ribbon you use for wrapping presents, so I could get it up on my wall. But the ribbon doesn’t really hold, so it’s hard to get things up there, and if you go to move something or put something new up, everything else falls.  
-     
-   Anybody have suggestions for what the right material would be to replace the ribbon with? Has anybody made one of these before successfully? I had pulled a few different kinds of elastic that I already had when I was figuring out what to use, but they all seemed too floppy and like they wouldn’t hold that well anyway. I didn’t want to cut up a bunch of something I wasn’t sure about, but maybe I just need to find the right kind of elastic. Open to all kinds of ideas, wondering if just adhering the intersections to the board somehow might be the right answer too.
-
-2. **发言者 2**（回复第 1 条）：I haven’t made one, but the thrift store one I picked up for my daughter has buttons at the x points, so I’d definitely start there.
-
-3. **发言者 3**（回复第 1 条）：I agree that starting with somehow tacking the ribbons down with something where they cross will help a lot.  
-     
-   I don’t know if I’ve ever seen one of these style display boards that wasn’t upholstered. I think the fabric combined with the batting and the tacking down of the ribbon gives everything enough surface tension to help hold stuff on there.
+匿名摘要：有人想为展示板挑材料，回复讨论固定物件的办法。
 
 ### 讨论 30
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：The Contract Is the DRM, or, That One Time I Was an Expert Witness
-
-2. **发言者 1**（回复第 1 条）：I’m the author if anyone has questions. I figured I’d finally write this story down since I have time while looking for a new job.
-
-3. **发言者 2**（回复第 1 条）：Enjoyable read - thanks. I’ve been involved in a few IP dispute cases, and it never occurred to me that the \*lawyers\* might have their own motivations for acting one way or another…
-
-4. **发言者 1**（回复第 3 条）：Thank you 🙏. And yeah\! Quite a revelation for me.
+匿名摘要：一位参与者回顾受邀提供专业意见的经历，读者道谢并感叹各方想法不同，作者回谢。
 
 ### 讨论 31
 
@@ -900,51 +365,11 @@
 
 ### 讨论 32
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：La bonne année qui se respecte  
-     
-   Bonne année 2027 某社区.  
-     
-   Plein de belles choses pour vous en 2027 : santé, thune, fric &amp; pognon.
-
-2. **发言者 2**（回复第 1 条）：Bonne année la Zone \!
-
-3. **发言者 3**（回复第 1 条）：Bonne année la Zone :slight\_smile:
-
-4. **发言者 4**（回复第 1 条）：Et des daronnes, t'as oublié les daronnes \!
-
-5. **发言者 5**（回复第 4 条）：Unlikely.  
-     
-   Bonne année la foule geek :slight\_smile:
-
-6. **发言者 6**（回复第 1 条）：Bonne année à tous les geeks qui zonent par ici \!
-
-7. **发言者 1**（回复第 4 条）：Pas un jour ne passe sans que je pense à la tienne :heart:
-
-8. **发言者 7**（回复第 1 条）：Bonne année les geeks \!
-
-9. **发言者 8**（回复第 1 条）：Bonne année la zone \!
+匿名摘要：一位参与者向大家拜年，愿望里反复提到钱，几位回帖互道新年好，也有人打趣还少许了一个愿望。
 
 ### 讨论 33
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Designing custom GRILLZ 3D Jewelry tutorial  
-     
-   Right in time for the NEW YEAR\!\!\!  
-     
-   How to custom design GRILLZ in BLENDER 5.3 Tutorial  
-     
-   \[链接隐去\]  
-     
-   This tutorial completes the Professional 3D Jewelry 2026 serie  
-     
-   Happy 2027\!  
-     
-   Title image  
-     
-   \[图片省略\]GRILLZ-TITLES3840×2161 1.55 MB
+匿名摘要：一位创作者分享首饰建模教程和作品图。
 
 ### 讨论 34
 
@@ -957,291 +382,35 @@
 
 ### 讨论 35
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：看到有一个妈妈追赶自己家乱跑的小孩，感觉好像回到了童年。  
-     
-   当时我妈也是这么追我的，一边追，一边叫我别跑。  
-     
-   我当时在前面跑，还觉得我妈傻，她拿着菜刀追我竟然还叫我停下来。
-
-2. **发言者 2**：\( ﾟ∀。\)7
-
-3. **发言者 1**：最后我跑到楼上天台，威胁她再过来我就跳下去了。  
-     
-   她当时只是想砍我，并不想让我死，所以收手了。
-
-4. **发言者 3**：？
-
-5. **发言者 4**：刚来，什么时候开始烧大便
-
-6. **发言者 5**：居然是综1\( ☉д⊙\)
-
-7. **发言者 6**：9xl预备
-
-8. **发言者 7**：\(　д \) ﾟ ﾟ是错版了还是真事
-
-9. **发言者 1**（回复第 8 条）：\[引用第 8 条\]  
-     
-   \( ﾟ∀。\)感觉或多或少都有些吧这种情况，我隔壁栋的朋友还会因为吃饭没吃完被直接拿碗砸脑袋  
-     
-   当时我在他家做客，看到后感觉我爸妈叫我把嚼不烂吐了出来掉地上的食物再捡起来吃回去也不算什么了
-
-10. **发言者 8**（回复第 9 条）：\[引用第 9 条\]  
-     
-   正常是没有这种情况的  
-     
-   这下真是允许dAM逃离原生家庭了\( ﾟ∀。\)
-
-11. **发言者 1**：想砍这事儿我记得是因为那天我周末作业没写完
+匿名摘要：一名路人看到大人追小孩，想起自己童年挨罚的事，后面又补了一点当时的情形。
 
 ### 讨论 36
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Alternative to Adobe DNG converter  
-     
-   I created a converter that converts any raw file into DNG \(V. 1.7.1\). It is build without Adobe SDK, using libdngio and libraw.  
-     
-   \[链接隐去\]  
-     
-   In the release 0.2.0 you find prebuild executables for Linux and Windows.  
-     
-   It has only one limitation compared to the Adobe DNG Converter it will not add any camera or lens correction profiles in the created DNG \(if they are not already in the raw file\). Any raw file metadata is transferred.  
-     
-   But it has some additional features compared to the adobe counterpart  \(e.g. you can crop your raw files or define the quality of the lossy DNGs\).  
-     
-   Your welcome to use it\!
-
-2. **发言者 2**（引用未收录发言）：\[图片省略\] 发言者 1:  
-     
-   those files are blocked by liicense  
-     
-   Copyright. Not the same thing.
-
-3. **发言者 3**（引用未收录发言）：\[图片省略\] 发言者 1:  
-     
-   But the user himself will have take and provide those files from adobe manually \(if available\).  
-     
-   Yeah, that’s what I mean. I very well understand if they can’t be included in your software. :slight\_smile:
+匿名摘要：有人做了一款照片格式转换工具，讨论同类软件和功能取舍。
 
 ### 讨论 37
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：X509: certificate signed by unknown Authority  
-     
-   I freshly installed the latest version of Arduino ide on rog ally to flash the firmware for the sesame robot i am working on but It was Stuck on logo and wont load, shortly after, i found out that Arduino couldn't download the required libraries to open ide, so i downloaded them manually, It worked but when It tried to download the other libraries this error showed up: error X509: certificate signed by unknown Authority, heres the fixes i tried:  
-     
-   -messing with firewall settings  
-     
-   -manually downloading the certificate \(gemini suggested this, It didnt work\)  
-     
-   -downloading and older version of ide, It worked but the firmware for the robot required latest version of Arduino ide  
-     
-   -uninstalling VPN, programs i don't need and any program messing with wifi etc...  
-     
-   -resyncing my clock  
-     
-   I had Bazzite OS installed so i tried downloading It there and it worked without issues, but i really want ide to work on Windows since i am more confortable there, Is there a fix?
-
-2. **发言者 2**（回复第 1 条）：\[图片省略\] 发言者 1:  
-     
-   Arduino ide ... Stuck on logo  
-     
-   Does your console \(ROGally\) have a terminal emulator or serial output?  The Arduino IDE and your O.S. should be writing to some "standard output" as the IDE is installed.  If you can get that serial output... post that output here \(inside &lt;CODE&gt; tags for best formatting - because HTML mangles computer-to-human text\).
-
-3. **发言者 1**（引用未收录发言）：I already tried that, It didnt work
-
-4. **发言者 1**（引用未收录发言）：I checked and theres and update for Windows defender intelligence, i installed It, restarted my pc and It didnt work
-
-5. **发言者 3**（引用未收录发言）：FYI  
-     
-   Those are tools, not libraries.  
-     
-   IDE 1.8.x works differently and does not use those tools.  
-     
-   So I'm not sure where your IDE 1.8.x problem comes from. In the installation directory of IDE 1.x is a file arduino\_debug.exe that you can run from the command prompt.
-
-6. **发言者 1**（回复第 5 条）：Oops i seem to have wrote the comment wrong, i meant that i tried 1.8.x and as you said it worked without issues because it didnt Need those tools and then i tried to get the log by running ide 2.x.x on the CMD and i sent It, i will try your fix tomorrow and see if it works
+匿名摘要：一位用户安装服务后遇到证书报错，答复说稍后再试建议的办法。
 
 ### 讨论 38
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Better than Christmas day  
-     
-   I bought a lot of knitting patterns on vinted before Christmas only cost a poind.  With postage and protection £4.55. There are 80 patterns and 3 baby books plus an Aran compilation.  The vast majority are baby patterns and kids.  Some delightful vintage patterns too\!\[图片省略\]431401920×2560 762 KB
-
-2. **发言者 2**（回复第 1 条）：What a treasure\! What is going to be the first project?
-
-3. **发言者 1**（回复第 1 条）：\[图片省略\]431411920×2560 685 KB  
-     
-   \[图片省略\]431421920×2560 736 KB
-
-4. **发言者 1**（回复第 2 条）：\[图片省略\]431431920×1440 277 KB  
-     
-   Not one of these\!
-
-5. **发言者 1**（回复第 1 条）：Might do this..  love cardies\!  
-     
-   \[图片省略\]431441920×1440 313 KB
-
-6. **发言者 1**（引用未收录发言）：The smoking man jumped out at me, too.  Imagine now having a smoking man on a knitting pattern\!  
-     
-   But when I was a child everyone smoked.  I was just thinking about my parents new year parties, and the smog that occupied the living/dining room when I was a kid.  Same for grandma’s Christmas party.  It also makes me think of knitting wool that smells of smoke.  No thanks\!
+匿名摘要：有人晒出节前收来的编织图样，楼下聊到了二手材料的味道。
 
 ### 讨论 39
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Dan-m  
-     
-   Hi anyone heard from Dan yet?
-
-2. **发言者 2**（回复第 1 条）：发言者 4 is in a good shape, after your surgery 10 days ago?
-
-3. **发言者 1**（引用未收录发言）：Thanks Skeptical…
-
-4. **发言者 3**（回复第 3 条）：Hope all is fine. :folded\_hands:  
-     
-   He’s either chilling or driving the neighbours round the bend.
-
-5. **发言者 4**（回复第 1 条）：Hi Guys,  
-     
-   I have been having some issues post hernia op and had to go back into hospital via ambulance from BD Towers midnight 26th Dec.  
-     
-   I was back out on 28th. I had blockage and infection. I am back home again but not at my best\! On antibiotics for infection.  
-     
-   Should be good in a week or so\! Looking slim and bump free though\!  
-     
-   BD  
-     
-   :flexed\_biceps:
-
-6. **发言者 1**（回复第 5 条）：So lovely to hear from you\! Be very careful those antibiotics are a double edged sword…make sure you get your gut back to health asap… keep us posted…and Happy New Year…still doing lottery…
-
-7. **发言者 4**（回复第 6 条）：I was very very weak before diagnosed with the infection so had no option.  I was sitting at home and could barely move. Hence ambulance\! I believe this is first time I have had antibiotics for 20 years or more.  
-     
-   Am eating live yoghurt only so far. It’s all I can manage\!  
-     
-   Need to complete antibiotics and get my gut health back on track\!
-
-8. **发言者 5**（回复第 7 条）：I am so sorry to hear this. I hope you recover soon and your health will improve. That’s my best wish for your next year.
-
-9. **发言者 1**（回复第 7 条）：Good man…all the best…
-
-10. **发言者 6**（回复第 7 条）：Sorry to read this, Dan, and hope you have someone looking in on you.  
-     
-   Take care,  
-     
-   Graeme
-
-11. **发言者 7**（回复第 5 条）：You are one of a kind, Dan\!\!  
-     
-   Wishing you a speedy recovery and good health to keep testing those speakers and neighbours\!  
-     
-   Just one thing you should ignore here on the forum, is treatment advice from us - for that only, follow strictly your dealer, sorry I mean doctor\! HNY\!
+匿名摘要：有人打听熟人的近况，参与者们转达问候和消息。
 
 ### 讨论 40
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Can't log in to AdGuard since installation  
-     
-   What app is this about, and its version: AdGuard Home, v1.0.0~ynh1  
-     
-   What YunoHost version are you running: 12.1.46  
-     
-   What type of hardware are you using: Raspberry Pi 3, 4\+  
-     
-   Describe your issue  
-   Since I installed AdGuard, I cannot login to the account. I put in the same login as my yunohost account that I am using, but it says invalid username and password, with a blocked message at the bottom right of the screen.  
-     
-   Share relevant logs or error messages  
-   The pop-up says "control/login \| auth: blocked for 14m57.724562619s \(this number changes every time I try to log in\) \| 429 \(this number is the same every time\)
-
-2. **发言者 2**（回复第 1 条）：Hello 发言者 1 Try upgrading from this branch and let us know  
-     
-   yunohost app upgrade adguardhome -u \[链接隐去\] --force -b
-
-3. **发言者 1**（回复第 2 条）：Hey 发言者 2  
-     
-   Thanks for responding\! I am very new to self-hosting and github. Can you tell me the exact steps I should be doing on github?
-
-4. **发言者 2**（引用未收录发言）：You can open an issue in addition to this post if you want.  
-     
-   What I suggest is running the command above in your server terminal.
-
-5. **发言者 1**（回复第 4 条）：\[图片省略\] 发言者 2:  
-     
-   yunohost app upgrade adguardhome -u \[链接隐去\] --force -b  
-     
-   oh okay. I tried that and it said “yunohost: command not found”
-
-6. **发言者 2**（回复第 5 条）：In your yunohost server terminal ?  
-     
-   Try with sudo yunohost app upgrade adguardhome -u \[链接隐去\] --force -b
-
-7. **发言者 2**（回复第 6 条）：yunohost server terminal = through screen\+keyboard connected to your Rpi or through ssh from your computer \(open a terminal and type ssh your\_admin\_user\[某参与者\] or ssh your\_admin\_user\[某参与者\]\)
-
-8. **发言者 2**（回复第 7 条）：If you cannot access a terminal, remove the current adguard app \(I guess you could not use it yet?\) and install from \[链接隐去\] adding this url in the field ‘URL’ at yunohost web admin &gt; apps &gt; catalog
-
-9. **发言者 1**（回复第 7 条）：Okay so I wasn’t in the yunohost serrver terminal lol.. But I did get on the server terminal and added the sudo..it said it upgrade complete. Now when I login, the auth blocked message doesn’t appear, but it just clears out my log in info and does nothing
+匿名摘要：有人安装软件后登录不上，补充说填好的内容会被清空。
 
 ### 讨论 41
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：之前的订阅到期了，想尝试换个平台。麻烦推荐一下
-
-2. **发言者 1**：曲库尽量全一点的
-
-3. **发言者 2**：QQ 音乐快到期了，也想换
-
-4. **发言者 3**：我 spotify 最近掉会员了，结果发现没必要订阅，直接网页下个拦广告插件一样用
-
-5. **发言者 4**：qq 音乐，spotify，apple music
-
-6. **发言者 5**：某社区 里面很多动辄一两小时的背景音乐，很适合
-
-7. **发言者 6**：网易云音乐挺好。
-
-8. **发言者 7**：目前来看，跨区使用，不清退的只有 Apple Music 了
-
-9. **发言者 1**：谢谢各位的推荐
-
-10. **发言者 8**：B 站？
+匿名摘要：一位用户在会员到期后向大家打听内容多的平台，有人也想换，有人推荐长段节目，楼主道谢后还有补充。
 
 ### 讨论 42
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：I'm not a big fan of many badges and their display  
-     
-   The new beta badge screen is nice, but it feels really unsatisfying to be shown that there are so many badges I’ll never have. It’s a gamificiation part of 某社区 that feels more about gamifying 某社区, than actually learning Japanese.  
-     
-   The previous display of badges felt more like badges were there to collect, not as a series of tasks to complete. Here it feels I’m being shown “you’ll never complete these, have fun being stuck at  ~50%.” Gamification is fun if it feels achievable, some of these badges are extremely tedious, require referring friends, or buying a lifetime subscription. This feels a bit demoralising.  
-     
-   It’s not a big issue, but I feel this feature does the opposite of what it wants to make me feel. One could even argue that extreme gamification and grinding is counterproductive to learning Japanese.  
-     
-   \[图片省略\]Screenshot\_20261231-1249051080×2201 426 KB
-
-2. **发言者 2**（回复第 1 条）：It would actually be cool to have more kinds of badges according to the features that 某社区 offers, like how many of the stories have you read, which level in the topics have you worked through, how many of the practise readings have you done, …
-
-3. **发言者 3**（回复第 2 条）：Definitely agree with this - would also promote the use of all these cool new features that have been added. But most likely there are no badges for these yet since most of the new functions have only been added in the past year.  
-     
-   Hopefully we will see some cool new badges to work toward in the near future.
-
-4. **发言者 4**（回复第 1 条）：i had no idea that this metric even existed so you could also just care less
-
-5. **发言者 3**（回复第 4 条）：While I do agree with you, maybe try wording it a bit more friendly next time…
-
-6. **发言者 5**（回复第 1 条）：I don’t really care much about badges/achievements in sites like these either, since I think srs is already enough of a gamification of studies, so removing the unlock bar would be nice \(or having the option to\)
-
-7. **发言者 6**（回复第 1 条）：I also feel that the badges need to be reworked. I would like to 100% everything if they’re there, but some of them do feel impossible.  
-     
-   This reminded me though… has anyone been able to get the referral badge? I had a friend use my link and he ended up paying for a subscription but I never got the badge and my support ticket was ignored. :frowning:
+匿名摘要：有人对新版徽章展示不满，其他人也谈到领取和反馈问题。
 
 ### 讨论 43
 
@@ -1256,147 +425,22 @@
 
 ### 讨论 44
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Octo escape  
-     
-   \[图片省略\]octo test render8 \(500\)1920×1080 4.42 MB  
-     
-   \[图片省略\]octo test render 91920×1080 2.93 MB  
-     
-   \[图片省略\]octo test render101920×1080 3.51 MB  
-     
-   Some WIP-images from the Project i’m working on rn. It’s about a little Octopus trying to save itself from getting made into calamari.
-
-2. **发言者 2**（回复第 1 条）：There’s some reflection on glass, But anyways good work\!
+匿名摘要：有人分享三维作品的几张渲染图，回帖注意到玻璃反光，也肯定了作品。
 
 ### 讨论 45
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Tell HN: Today I have some hope about programming  
-     
-   today i got rid of chatgpt after having gotten rid of claude a while back. i can't deal with the creeping lies and sneakiness. it wasn't a hard decision.i went into some of my code to see for myself a bunch of complicated mechanisms that haven't been working well. it's so bad in there and written in a way that makes me retch. the astras and the fables and stuff can like get really impressive things sooort of working, but the writing is vomitous.and i started cleaning up a bit of it myself with my human fingers and it felt really good.  
-   so i have some hope about it. i think not coding for so long has really numbed me out, and i don't want to feel that way anymore. i guess it was always an option not to.i think next year is going to be a good one.
-
-2. **发言者 2**（回复第 1 条）：Hand-coding is on the way to becoming a deliberate art form.
-
-3. **发言者 3**（回复第 1 条）：Butlerian Jihad in motion
-
-4. **发言者 4**（回复第 2 条）：And an act of rebellion.
-
-5. **发言者 5**（回复第 2 条）：Depends. My experience as a long time corporate programmer is that most corporate software developers cannot write software. So, of course they are more productive with AI. A 2 out of 10 is still a 100% improvement over where they were before.A lot of the people who were never challenged at writing original software, on the other hand, are still manually writing their own code.
-
-6. **发言者 6**（回复第 1 条）：Good for you.Maybe we all overcorrected a little.In any job I've had there was time for slow work of cleanup and refactoring. Maybe that'll continue even if AI takes over significant parts of the work.It's not inevitable that coding is finished.
-
-7. **发言者 7**（回复第 2 条）：If you repeat it enough times maybe.
-
-8. **发言者 8**（回复第 4 条）：Yes because such acts of rebellion towards new technology have surely been fruitful in history...But yes, you're right. People do and will do it as an act of rebellion. But that won't last long.
-
-9. **发言者 9**（引用未收录发言）：with a well designed system. agents are quite good at finding elegant solutions to systems level problems. I'd argue, much better than web design stuff.because usually as you go down the stack, the individual pieces are well scoped and use a narrower set of APIs.
-
-10. **发言者 10**（回复第 3 条）：Based
-
-11. **发言者 11**（引用未收录发言）：Cope
+匿名摘要：一位程序员谈到最近的工作感受，讨论里有意见分歧和简短插话。
 
 ### 讨论 46
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Whatcha' Knitting, January 2027?  
-     
-   A very happy new year 2027 to all\!  
-     
-   Here’s to more projects completed and more new techniques learned in the new year. What’s on the needles and hooks now and what projects are you planning? Is there a project in time-out whose time has come in 2027?  
-     
-   Happy knitting and crocheting this year to everyone\!
-
-2. **发言者 2**（回复第 1 条）：Happy New Year all\!  
-     
-   Thank you all for another marvelous year of knitting and chatting too.  
-     
-   I just bound off the front of a man sweater this morning.  
-     
-   No time to post a pic my car is about to pick me up for the New Years Day Proms\! Whoo hoo\!
+匿名摘要：一位参与者询问新年大家打算织些什么，又提起自己的假日安排。
 
 ### 讨论 47
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Apple network crash  
-     
-   Just FYI really, Apple AirPort Extreme that I use to extend my Apple WiFi to the lounge lost its marbles yesterday, leading to the need for a factory reset and reconfiguration as a WiFi extender.  
-     
-   发言者 2 , wondered if you’d ever seen anything similar in your AirPort Express network?  
-     
-   ATB, J
-
-2. **发言者 2**（回复第 1 条）：IIRC, I’ve only ever had to do a reset once before.
-
-3. **发言者 3**（回复第 1 条）：I recently pensioned off my Airport network devices and replaced them with a mesh setup, which is better in some respects, but the Airport stuff worked well for many years and never needed any further configuration or reset once initial setup was done.
-
-4. **发言者 1**（回复第 1 条）：Thanks all, hopefully this’ll be the same.  
-     
-   ATB, J
-
-5. **发言者 4**（回复第 1 条）：To be fair in terms of network infrastructure these things are basically classic cars with black and white number plates and no tax.
-
-6. **发言者 5**（回复第 1 条）：I’ve still got an AirPort Extreme configured as a WAP and I have another which gives my daughter WiFi in her home office a few miles away. As far as I know they are both still working ok without any need to reset them.
-
-7. **发言者 6**（回复第 5 条）：With trafficators :wink:
-
-8. **发言者 6**（回复第 1 条）：Seriously, it shouldn’t need any reset despite being very old technology… but a small glitch or static charge or anything like that could cause to skid off into the hay bails.
-
-9. **发言者 1**（回复第 1 条）：\[图片省略\]IMG\_04694284×5712 1.23 MB  
-     
-   All good as new, although the WiFi country setting remains at America, UK not available,…… Bought off the ‘bay as long discontinued when additional Ethernet ports required over the 2 provided by the AirPort Express.  
-     
-   Apple kit is just so easy to setup and configure :grinning\_face:.  
-     
-   ATB, J
-
-10. **发言者 1**（引用未收录发言）：Waaayyyyy too complicated for me these days :wink:.  
-     
-   Have a Very Happy New Year,  
-     
-   ATB, J
-
-11. **发言者 6**（回复第 10 条）：LOL You too
+匿名摘要：有人说家里无线网络出了问题，回帖聊起设备故障，末尾相互问候。
 
 ### 讨论 48
 
-近七天主帖与公开首批回复中的短节选，省略了部分发言。已自动去除明显标识；未做逐条语义转述。
-
-1. **发言者 1**：Frogging with yarn held double  
-     
-   Hi all,  
-     
-   I have just about decided to frog the Aran Cardi I’ve been working on for a few months. I was finally able to try it on, and the dolman/batwing sleeve is just so bulky I won’t find it comfortable. I’m working in a thinner yarn held double…is there an easy way to frog and roll it back up separately, or is this just going to be one of those really annoying things?
-
-2. **发言者 2**（回复第 1 条）：It could be a annoying thing if you doing it alone. It could be a fun if you can make it a family thing :grin: one person to frog it and two to roll it, at least asier if frogged yarn got twisted so you can stop often and untwist it.  
-     
-   Go girl … You can do it \!\!\!
-
-3. **发言者 3**（引用未收录发言）：This is a really nice design. Great if you can work straight from the sweater\!\!
-
-4. **发言者 4**（引用未收录发言）：Stunning poncho. I’m interested in how the crocheting is working out without washing the yarn to relax it. Let us know how it’s going please.
-
-5. **发言者 1**（回复第 3 条）：It makes it a bit bulky to carry around, but I can work on my smaller projects when I go off to one of my knitting groups.
-
-6. **发言者 1**（回复第 4 条）：I plan to start on it today or tomorrow, so should know soon\!
-
-7. **发言者 1**（回复第 1 条）：I did half this swatch with yarn I frogged and wound onto the ball, which straightened it a lot, and half straight from the sweater. I don’t see enough difference to matter, do you?  
-     
-   \[图片省略\]10000182701920×1920 915 KB
-
-8. **发言者 4**（回复第 7 条）：Looking very nice. The crochet fabric takes away any difference in the yarns that stockinette stitch might show. It’s a beautiful combination of colors which shows up so well in crochet.
-
-9. **发言者 3**（回复第 7 条）：Looks great.  
-     
-   I’ve never washed frogged yarn before reusing it, I’m such a rebel \(lazy\)\!
-
-10. **发言者 1**（回复第 9 条）：I haven’t either\! But sometimes, just winding it into a ball straightens it some. Doesn’t seem to matter with this yarn, which is already textured. Fibra Natura Cobblestone.
-
-11. **发言者 1**（回复第 1 条）：And that was working up to be entirely too stiff and thick.  Rethinking yet again. I may end up frogging it back into balls after all, so it doesn’t sit any longer and get even more curly.
+匿名摘要：一位编织者考虑拆掉两股线织成的作品，回帖谈到拆下来的线卷曲的问题。
 
 <!-- samples:end -->
