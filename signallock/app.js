@@ -1,5 +1,5 @@
 import {VERSION,REPLIES,ENDINGS,fresh,step,available,restoreSave} from './engine.js?v=tube-8';
-import {glassBlur,pulseCursor} from './display.js?v=tube-10';
+import {glassBlur,glassSurface,pulseCursor} from './display.js?v=tube-11';
 const $=id=>document.getElementById(id), SAVE='y29.arashi.session.v1', ARCHIVE='y29.arashi.archive.v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let storageOK=true;
@@ -303,22 +303,10 @@ function fitGlass(){
   const w=screen.offsetWidth,h=screen.offsetHeight;
   if(!w||!h||(w===lastW&&h===lastH))return;
   lastW=w;lastH=h;
-  const width=160,height=Math.min(h*2,2048);
-  canvas.width=width;canvas.height=height;
-  const pixels=ctx.createImageData(width,height);
-  for(let y=0,i=0;y<height;y++){
-   const v=2*(y+.5)/height-1;
-   const row=.085*Math.sin(y*1.79)+.135*Math.sin(y*.13)+.09*Math.sin(y*.047);
-   for(let x=0;x<width;x++){
-    const u=2*(x+.5)/width-1,bend=(u*u+v*v-.58)*.021;
-    const dx=w*.5*u*bend+v*.8+row;
-    const dy=h*.5*v*bend+1.45*u*(v-1);
-    pixels.data[i++]=255*(.5+dx/32);
-    pixels.data[i++]=255*(.5+dy/32);
-    pixels.data[i++]=0;
-    pixels.data[i++]=255;
-   }
-  }
+  const glass=glassSurface(w,h);
+  canvas.width=glass.width;canvas.height=glass.height;
+  const pixels=ctx.createImageData(glass.width,glass.height);
+  glass.paint(pixels.data);
   ctx.putImageData(pixels,0,0);
   map.setAttribute('href',canvas.toDataURL());
   screen.classList.add('curved');
