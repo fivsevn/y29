@@ -111,8 +111,14 @@ export function step(state,action){
   log(s,'UPLOAD  99.7%','accent');
  }
  else if(action==='connect'){s.phase='greeting';roundLog(s);}
- else if(action==='reply'){s.phase='round';log(s,'> ？','voice');log(s,'Y. > 终端登记的是黎星。\nY. > 先用着。这里改名要本人到场。','voice');log(s,'Y. > 先扫 A。换了信道就不能切回。','voice');}
- else if(action.startsWith('scan:')){const id=action.slice(5),p=channels(s.seed,s.round).find(p=>p.id===id);s.scans++;s.scanned.push(id);s.current=id;if(s.scanned.length>1)s.trace++;log(s,`> CH.${id}\nRSSI ${p.rssi} dBm / SNR +${p.snr} dB\nHOPS ${p.hops} / CRC ${p.crc}`,'accent');log(s,`${describe(p)}\n${p.type==='spoof'?'所有缺失部分都已自动补齐。':p.type==='noise'?'…… / 未识别载波 / ……':p.text}`);if(p.key)log(s,`ID  ${p.key}`,'muted');if(s.round===1)log(s,'Y. > 别什么都收。\nY. > 这次可以锁。','voice');risk(s,'round');}
+ else if(action==='reply'){
+  s.phase='round';
+  log(s,'> ？','voice');
+  log(s,'Y. > ...是黎星吗？','voice');
+  log(s,'Y. > 终端好像登记的是黎星。\nY. > 算了，先用。这里改名字需要本人到场。','voice');
+  log(s,'Y. > 试一下，先扫 A。换了信道就不能切回了。','voice');
+ }
+ else if(action.startsWith('scan:')){const id=action.slice(5),p=channels(s.seed,s.round).find(p=>p.id===id);s.scans++;s.scanned.push(id);s.current=id;if(s.scanned.length>1)s.trace++;log(s,`> CH.${id}\nRSSI ${p.rssi} dBm / SNR +${p.snr} dB\nHOPS ${p.hops} / CRC ${p.crc}`,'accent');log(s,`${describe(p)}\n${p.type==='spoof'?'所有缺失部分都已自动补齐。':p.type==='noise'?'…… / 未识别载波 / ……':p.text}`);if(p.key)log(s,`ID  ${p.key}`,'muted');if(s.round===1)log(s,'Y. > 记得不要什么都接收噢。\nY. > 这次可以试一下锁定。','voice');risk(s,'round');}
  else if(action==='cut')end(s,7);
  else if(action==='force'){s.risks++;s.errors++;s.trace=2;s.sync=0;s.phase=s.resume;delete s.resume;log(s,'TRACE 2   ERR +1','danger');if(s.errors>=3)end(s,3);}
  else if(['protect','clean','bypass'].includes(action)){
@@ -151,7 +157,7 @@ export function step(state,action){
    }
   }
   if(s.round===1){
-   log(s,'Y. > 不用等它完整。','voice');
+   log(s,'Y. > 可以不用等它完整。','voice');
    if(s.recovered.length){
     log(s,'> decode 01','accent');
     log(s,'ARASHI > ……黎星？','voice','type');
