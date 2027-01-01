@@ -1,4 +1,4 @@
-import {VERSION,ENDINGS,fresh,step,channels,available,restoreSave} from './engine.js?v=tube-4';
+import {VERSION,ENDINGS,fresh,step,available,restoreSave} from './engine.js?v=tube-4';
 const $=id=>document.getElementById(id), SAVE='y29.arashi.session.v1', ARCHIVE='y29.arashi.archive.v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let storageOK=true;
@@ -33,11 +33,11 @@ function render(){
  const opts=available(s);
  let html='';
  if(s.phase==='round'&&opts.some(a=>a.startsWith('scan:'))){
-  const active=channels(s.seed,s.round);
+  // The receiver has three fixed keys, even when only A is live in the tutorial.
   html='<div class="channels">';
-  for(const {id} of active){
+  for(const id of ['A','B','C']){
    const enabled=opts.includes('scan:'+id),selected=s.current===id;
-   const label=enabled?'扫描':'当前信道';
+   const label=selected?'当前信道':enabled?'扫描':'未开放信道';
    html+=`<button data-action="scan:${id}" aria-label="${label} ${id}" aria-pressed="${selected}" ${enabled?'':'disabled'}>CH.${id}</button>`;
   }
   html+='</div>';

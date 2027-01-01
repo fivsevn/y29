@@ -197,7 +197,7 @@ h2::before { content: ">\00a0"; color: var(--dim) }
 button.danger:enabled::before { border-left-color: var(--warning); filter: drop-shadow(0 0 3px currentColor) }
 .actions button + button, .channels button + button { margin-left: 1.05em }
 .actions button:not(.danger) { color: var(--bright) }
-.actions button:only-child, .channels button:only-child { text-align: left; font-size: 1.04em; min-width: 7em }
+.actions button:only-child { text-align: left; font-size: 1.04em; min-width: 7em }
 .actions button[data-action="reply"] { font-size: 1.2em }
 .actions.choices { display: grid; justify-items: start }
 .actions.choices button {
@@ -209,6 +209,8 @@ button.danger:enabled::before { border-left-color: var(--warning); filter: drop-
   margin: 0;
 }
 .actions small { color: var(--dim); margin-left: auto; font-size: .86em }
+.channels button:disabled { padding-left: .98em } /* Reserve the pointer's width. */
+.channels button:disabled[aria-pressed="false"] { color: #747980; text-shadow: 0 0 1px currentColor }
 .channels button[aria-pressed="true"] { text-decoration: underline; text-underline-offset: .25em }
 .corner {
   color: #80adce;

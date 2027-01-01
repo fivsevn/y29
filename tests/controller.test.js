@@ -21,6 +21,19 @@ test('controller starts, handles tutorial, stores transcript and ignores repeat 
  assert.match(h.elements.get('shards').innerHTML,/1<span>/);assert.match(h.elements.get('controls').innerHTML,/下一段信号/);
  await h.click('lock');assert.equal(JSON.parse(h.memory.get('y29.arashi.session.v1')).actions.length,5);
 });
+test('tutorial shows all three channels but only A can be scanned until round two',async t=>{
+ t.mock.method(globalThis,'setTimeout',fn=>{queueMicrotask(fn);return 0;});
+ const h=harness();await import('../signallock/app.js?tutorial-channels');await h.settle();
+ const buttons=()=>Array.from(h.elements.get('controls').innerHTML.matchAll(/<button\b[^>]*data-action="scan:([ABC])"[^>]*>CH\.\1<\/button>/g),
+  ([tag,id])=>[id,!/\sdisabled\b/.test(tag)]);
+ const opening=['status','connect','reply'];
+ for(const action of opening){await h.click(action);await h.settle();}
+ assert.deepEqual(buttons(),[['A',true],['B',false],['C',false]]);
+ for(const action of ['scan:B','scan:C']){await h.click(action);await h.settle();}
+ assert.deepEqual(JSON.parse(h.memory.get('y29.arashi.session.v1')).actions,opening);
+ for(const action of ['scan:A','lock','next']){await h.click(action);await h.settle();}
+ assert.deepEqual(buttons(),[['A',true],['B',true],['C',true]]);
+});
 test('legacy first scan resumes with live counters and reconnect clears them',async t=>{
  t.mock.method(globalThis,'setTimeout',callback=>{queueMicrotask(callback);return 0;});
  const key='y29.arashi.session.v1';
