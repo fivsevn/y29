@@ -33,8 +33,8 @@ test('blind tuning precedes readings, the binary decision and the optional check
  assert.deepEqual(Array.from(buttons().matchAll(/data-action="scan:(\w)"/g),x=>x[1]),['A','B','C']);
  assert.equal(new Set(Array.from(buttons().matchAll(/polyline points="([^"]+)"/g),x=>x[1])).size,3);
  assert.doesNotMatch(buttons(),/disabled|lock|discard|verify|RSSI|SNR|CRC|HOPS/);
- const lines=()=>el('lines').children.map(x=>x.textContent||x.innerHTML).join('\n');
- assert.match(lines(),/我也不知道这东西还能用多久。\nY\. > 先用着吧。\nY\. > 好像收到三段信号了，你看看。$/);
+ const lines=()=>el('lines').children.flatMap(x=>x.children.length?x.children:[x]).map(x=>x.innerHTML||x.textContent).join('\n');
+ assert.match(lines(),/我也不知道你那边还能连过来多久。\nY\. > 先凑合着用一下。\nY\. > 好像有三路信号进来了。\nY\. > ……第二个插槽怎么还是空的。\nY\. > 还说已经买了呢。\nY\. > 算了。你看看先听哪一路。现在只能先听一路。$/);
  assert.doesNotMatch(lines(),/RSSI|安全模块/);
  // The paper holds the space vacated by the three keys while the packet is printed.
  el('lines').style={};el('lines').offsetTop=10;
@@ -43,7 +43,7 @@ test('blind tuning precedes readings, the binary decision and the optional check
  assert.equal(el('lines').style.minHeight,'631px');
  await h.settle();
  assert.equal(el('lines').style.minHeight,'');
- assert.match(lines(),/RSSI.*SNR.*\n.*HOPS.*CRC.*\n.*这四个数.*记不清了。\n.*SYS.*说明.*凭直觉.*\n.*保留.*丢掉.*换台。$/);
+ assert.match(lines(),/RSSI.*SNR.*\n.*HOPS.*CRC.*\n.*以前调试这台机器.*你负责看读数。\n.*举着天线。\n.*操作说明。\n.*凭直觉。\n.*要留下来吗？也可以换一路再看看。不过\.{6}$/);
  assert.doesNotMatch(lines(),/验证|安全模块|过滤掉/);
  assert.match(buttons(),/class="actions decision"><button [^>]+>保留<\/button><button [^>]+>丢弃<\/button><\/div><div class="retune">换台/);
  assert.doesNotMatch(buttons(),/verify|验证并恢复|actions support/);
@@ -55,10 +55,12 @@ test('blind tuning precedes readings, the binary decision and the optional check
  await h.click('scan:C');await h.settle();
  assert.doesNotMatch(buttons(),/scan:|verify|验证并恢复|actions support/);
  assert.match(lines(),/field-crc.*signal-value pass/);
+ assert.match(lines(),/你换台的时候，<span class="dropout".*aria-label="杂音".*<\/span>也听得见。/);
+ assert.doesNotMatch(lines(),/隐去谁谁|那头|这边搞成/);
  assert.equal(el('trace').innerHTML,'1<span>/6</span>');
  assert.doesNotMatch(lines(),/安全模块|过滤掉/);
  for(const action of ['lock','next']){await h.click(action);await h.settle();}
- assert.match(lines(),/那头也听得见[\s\S]*SAVED[\s\S]*安全模块恢复了.*验证[\s\S]*每段都要验证[\s\S]*过滤掉[\s\S]*RX 02$/);
+ assert.match(lines(),/也听得见。\n.*杂音好像有点大。[\s\S]*SAVED[\s\S]*安全模块好像恢复了。.*验证[\s\S]*每段都要验证[\s\S]*过滤掉[\s\S]*RX 02$/);
  assert.doesNotMatch(lines(),/\/15|十五轮|轮内|满 6|干预 \+1|影响结局|场外支援|凭本事|猜拳|审查|审核/);
  assert.deepEqual(JSON.parse(h.memory.get(key)).actions,[...actions,'scan:B','scan:C','lock','next']);
  await h.click('scan:A');await h.settle();
@@ -130,7 +132,7 @@ test('reaching an ending unlocks the archive and reconnect preserves it',async t
  assert.deepEqual(JSON.parse(h.memory.get('y29.arashi.session.v1')).actions,['reconnect']);
  const opening=h.elements.get('lines').children.map(x=>x.textContent).join('\n');
  assert.match(opening,/RECONNECT.*\nY\. > 他.*\nARASHI >/);
- assert.doesNotMatch(opening,/收到三段信号|是黎星吗|安全模块/);
+ assert.doesNotMatch(opening,/三路信号|是黎星吗|安全模块/);
  assert.equal(archive.hidden,false);
  archive.onclick();assert.equal(h.elements.get('dialog').open,true);
  assert.deepEqual(JSON.parse(h.memory.get('y29.arashi.archive.v1')),[3]);
@@ -193,13 +195,13 @@ test('terminal prints lines and selected characters, blocks overlapping actions 
   assert.doesNotMatch(h.elements.get('controls').innerHTML,/data-action="scan:/);
   await h.click('reply');
   await h.click('identify');await drain();
-  assert.equal(lines.children.at(-1).textContent,'Y. > ...是黎星吗？');
+  assert.equal(lines.children.at(-1).textContent,'Y. > ......是黎星吗？');
   assert.match(h.elements.get('controls').innerHTML,/是我.*不是/);
   assert.doesNotMatch(h.elements.get('controls').innerHTML,/data-action="scan:/);
   await h.click('deny');await h.click('identify');await drain();
   const answers=lines.children.map(x=>x.textContent).filter(x=>x==='> 是我'||x==='> 不是');
   assert.deepEqual(answers,['> 不是']);
-  assert.match(lines.children.at(-1).textContent,/收到三段信号/);
+  assert.match(lines.children.at(-1).textContent,/现在只能先听一路。$/);
  }finally{globalThis.setTimeout=originalTimeout;}
 });
 

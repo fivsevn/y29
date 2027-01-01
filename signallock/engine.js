@@ -119,8 +119,8 @@ export function result(s,choice){
 function beginTutorial(s){
  s.phase='round';
  log(s,'Y. > 终端好像登记的是黎星。\nY. > 算了，这里改名字需要本人到场。','voice');
- log(s,'Y. > 我也不知道这东西还能用多久。\nY. > 先用着吧。','voice');
- log(s,'Y. > 好像收到三段信号了，你看看。','voice');
+ log(s,'Y. > 我也不知道你那边还能连过来多久。\nY. > 先凑合着用一下。','voice');
+ log(s,'Y. > 好像有三路信号进来了。\nY. > ……第二个插槽怎么还是空的。\nY. > 还说已经买了呢。\nY. > 算了。你看看先听哪一路。现在只能先听一路。','voice');
 }
 export function step(state,action){
  if(!available(state).includes(action))return state;
@@ -140,7 +140,7 @@ function applyAction(state,action){
  else if(action==='reply'){
   s.phase='identity';
   log(s,'> '+REPLIES[action],'voice');
-  log(s,'Y. > ...是黎星吗？','voice');
+  log(s,'Y. > ......是黎星吗？','voice');
  }
  else if(action==='identify'||action==='deny'){
   log(s,'> '+REPLIES[action],'voice');
@@ -156,10 +156,10 @@ function applyAction(state,action){
   log(s,`> CH.${id}  ${describe(p)}${p.key?'  ID '+p.key:''}`,'accent');
   log(s,`${content}\nRSSI ${p.rssi} dBm / SNR +${p.snr} dB\nHOPS ${p.hops} / CRC ${p.crc}`,'reading');
   if(s.round===1&&!s.returning){
-   if(switched)log(s,'Y. > 你换台的时候，那头也听得见。','voice');
+   if(switched)log(s,'Y. > 你换台的时候，[杂音]也听得见。\nY. > ......杂音好像有点大。','voice');
    else{
-    const choice=available(s).some(a=>a.startsWith('scan:'))?'这段要保留还是丢掉？也可以换台。':'这段要保留还是丢掉？';
-    log(s,'Y. > 这四个数怎么分析，我也记不清了。\nY. > SYS 里有说明。嫌麻烦就凭直觉吧。\nY. > '+choice,'voice');
+    const choice=available(s).some(a=>a.startsWith('scan:'))?'这段要留下来吗？也可以换一路再看看。不过......':'这段要保留还是丢掉？';
+    log(s,'Y. > 以前调试这台机器的时候，都是你负责看读数。\nY. > 我只负责举着天线。\nY. > 你要是也记不清了，就查一下操作说明。\nY. > 嫌麻烦就先凭直觉。\nY. > '+choice,'voice');
    }
   }
   risk(s,'round');
@@ -202,15 +202,15 @@ function applyAction(state,action){
    }
   }
   if(s.round===1&&!s.returning){
-   if(s.errors)log(s,p.type==='spoof'?'Y. > ……谁替他补的？':'Y. > 等等。我这边只有杂音。','voice');
-   else if(action==='discard')log(s,'Y. > 刚才那句话，你还记得吗？\nY. > 记得的话，就还剩一份。','voice');
-   log(s,'Y. > 安全模块恢复了。拿不准就让它验证。\nY. > 上次我每段都要验证，结果连阿岚的声音都被过滤掉了。','voice');
+   if(s.errors)log(s,p.type==='spoof'?'Y. > ……谁替他补上去的？':'Y. > 等等。我这边只有杂音。','voice');
+   else if(action==='discard')log(s,'Y. > 刚才说的你还记得吗？\nY. > 记得的话，就还剩一份。','voice');
+   log(s,'Y. > 刚才安全模块好像恢复了。你要是拿不准，就让它验证。\nY. > 只是上次我拿不准每段都要验证，结果好像连阿岚原本的声音也一起被过滤掉了。','voice');
    if(s.sync){
     log(s,'> decode 01','accent');
     log(s,'ARASHI > ……黎星？','voice','type');
     log(s,'Y. > ……','voice');
     log(s,'Y. > 关掉这个窗口。','voice','type');
-   }else if(!s.recovered.length)log(s,'Y. > ……\nY. > 先留着这个空位。','voice');
+   }else if(!s.recovered.length)log(s,'Y. > ……\nY. > 也行。先留着这个空位。','voice');
    log(s,'Y.0529  OFFLINE','muted');
   }
   if(s.errors>=3)end(s,3);else risk(s,'review');

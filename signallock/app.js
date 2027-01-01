@@ -1,4 +1,4 @@
-import {REPLIES,ENDINGS,fresh,step,available,restoreSave} from './engine.js?v=tube-18';
+import {REPLIES,ENDINGS,fresh,step,available,restoreSave} from './engine.js?v=tube-20';
 import {glassBlur,glassSurface,pulseCursor,portrait,portraitScale,channelTrace} from './display.js?v=tube-19';
 const $=id=>document.getElementById(id), SAVE='y29.arashi.session.v1', ARCHIVE='y29.arashi.archive.v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -17,6 +17,23 @@ if(!restored)newRun();
 let audio=null,soundOn=false;
 function soundLabel(state=soundOn?'ON':'OFF'){$('sound').textContent=`SND ${state}`;$('sound').setAttribute('aria-label',state==='ON'?'声音：开':state==='OFF'?'声音：关':'声音不可用');}
 function beep(){if(!soundOn)return;try{audio??=new (window.AudioContext||window.webkitAudioContext)();audio.resume().catch(()=>{});const o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.value=s.phase==='ended'?420:760;g.gain.setValueAtTime(.025,audio.currentTime);g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+.075);o.connect(g).connect(audio.destination);o.start();o.stop(audio.currentTime+.08);}catch{soundOn=false;soundLabel('N/A');$('sound').setAttribute('aria-pressed','false');}}
+// A short burst only at the missing word, never while reading the saved log.
+function radioStatic(){
+ if(!soundOn||!audio||panel.open)return;
+ try{
+  const time=audio.currentTime,length=.34;
+  const buffer=audio.createBuffer(1,Math.floor(audio.sampleRate*length),audio.sampleRate);
+  const samples=buffer.getChannelData(0);
+  for(let i=0;i<samples.length;i++)samples[i]=Math.random()*2-1;
+  const source=audio.createBufferSource(),band=audio.createBiquadFilter(),gain=audio.createGain();
+  source.buffer=buffer;band.type='bandpass';band.frequency.value=1740;band.Q.value=.83;
+  gain.gain.setValueAtTime(0,time);
+  gain.gain.linearRampToValueAtTime(.045,time+.023);
+  gain.gain.linearRampToValueAtTime(.028,time+.23);
+  gain.gain.linearRampToValueAtTime(0,time+length);
+  source.connect(band).connect(gain).connect(audio.destination);source.start();
+ }catch{ /* The visible dropout is also the silent fallback. */ }
+}
 function persist(){write(SAVE,{version:s.version,seed:s.seed,actions});if(s.ending&&!discovered.includes(s.ending)){discovered.push(s.ending);write(ARCHIVE,discovered);}}
 const labels={
  status:'查看系统状态',connect:'接入信号',...REPLIES,
@@ -37,6 +54,7 @@ function channelWave(id,round){
  return `<svg class="wave" aria-hidden="true" width="224" height="30" viewBox="0 0 224 30"><path class="divisions" d="${divisions}"/><polyline points="${points}"/></svg>`;
 }
 function render(){
+ transcript.classList.toggle('first-scan',s.phase==='round'&&!s.returning&&s.round===1&&s.scanned.length===1);
  $('shards').innerHTML=`${String(s.recovered.length).padStart(2,'0')}<span>/12</span>`;
  $('sync').textContent=String(s.sync).padStart(2,'0');
  $('trace').innerHTML=`${s.trace}<span>/6</span>`;$('errors').innerHTML=`${s.errors}<span>/3</span>`;
@@ -114,34 +132,55 @@ function metricMarkup(text){
  if(m)return badge('HOPS',m[1],Number(m[1])>10?'bad':Number(m[1])>3?'warn':'')+badge('CRC',m[2],m[2]==='FAIL'?'bad':'pass');
  return null;
 }
-function addLine(entry,continuation=false,scroll=true){
+// Keep a received packet together when the first conversation scrolls past it.
+function outputTarget(entry){
+ if(entry.kind!=='reading')return $('lines');
+ const packet=document.createElement('div');
+ packet.className='reading';
+ $('lines').append(packet);
+ return packet;
+}
+function writeText(div,text){
+ if(text.includes('[杂音]')){
+  div.innerHTML=esc(text).replace('[杂音]','<span class="dropout" role="img" aria-label="杂音">░▒░</span>');
+ }else div.textContent=text;
+}
+function addLine(entry,continuation=false,scroll=true,target=$('lines')){
  const div=document.createElement('div');div.className=entry.kind+(continuation?' continuation':'');
+ if(entry.compact)div.className+=' compact';
  const markup=metricMarkup(entry.text);
- if(markup){div.className+=' signal-metrics';div.innerHTML=markup;}else div.textContent=entry.text;
- $('lines').append(div);if(scroll)scrollOutput();return div;
+ if(markup){div.className+=' signal-metrics';div.innerHTML=markup;}else writeText(div,entry.text);
+ target.append(div);if(scroll)scrollOutput();return div;
 }
 const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 function outputStatic(entries){
- for(const entry of entries)entry.text.split('\n').forEach((text,i)=>addLine({kind:entry.kind,text},i>0,false));
+ for(const entry of entries){
+  const target=outputTarget(entry);
+  const lines=entry.text.split('\n'),compact=lines.length>=5;
+  lines.forEach((text,i)=>addLine({kind:entry.kind,text,compact},i>0,false,target));
+ }
  scrollOutput();
 }
 // A command or a voice is typed. Equipment readings arrive one line at
 // a time, with a longer pause after speech before another line can follow.
 async function output(entries,myEpoch){
  for(const entry of entries){
+  if(myEpoch!==epoch)return;
+  const target=outputTarget(entry);
   const lines=entry.text.split('\n');
   for(const [index,text] of lines.entries()){
    if(myEpoch!==epoch)return;
    const voice=entry.kind==='voice',deliberate=entry.reveal==='type';
    const typed=voice||deliberate||entry.kind==='boot'||text.startsWith('>');
-   const div=addLine({kind:entry.kind,text:typed?'':text},index>0);
+   const div=addLine({kind:entry.kind,text:typed?'':text,compact:lines.length>=5},index>0,true,target);
    if(typed){
     div.className+=' printing';
-    let tick=0;
-    for(const char of text){
+    let tick=0,printed='';
+    for(const char of text.match(/\[杂音\]|./gu)||[]){
      if(myEpoch!==epoch)return;
-     div.textContent+=char;
+     printed+=char;writeText(div,printed);
      scrollOutput();
+     if(char==='[杂音]'){radioStatic();await pause(380);continue;}
      const delay=voice||deliberate?68:[45,75,40,90,55,60][tick++%6];
      await pause(/[，。！？]/.test(char)?delay+115:delay);
     }

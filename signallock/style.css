@@ -148,9 +148,35 @@ dialog {
 .voice, .system-note, .good, .pass, h2, h3 { color: var(--bright) }
 #lines > .voice { line-height: 1.7 }
 #lines > .reading, #lines > .reading + .voice,
-#lines > .reading + .voice + .continuation,
-#lines > .reading + .voice + .continuation + .continuation { line-height: 1.44 }
-#lines > div + .reading:not(.continuation), #lines > .reading + .voice { margin-top: .35em }
+#lines > .voice:has(+ .voice.continuation), #lines > .voice.continuation { line-height: 1.44 }
+#lines > .reading > div { min-height: 1.5em }
+#lines > div + .reading, #lines > .reading + .voice { margin-top: .35em }
+#lines > .reading + .voice.compact { margin-top: .76em }
+#lines > .voice.compact {
+  letter-spacing: -.05em;
+  min-height: 1.4em;
+  line-height: 1.4;
+}
+.first-scan #lines > .reading {
+  position: sticky;
+  top: .85em;
+  z-index: 1;
+  background: #09121b;
+  box-shadow: 0 -1.85em #09121b, 0 .66em #09121b;
+}
+.dropout {
+  display: inline-block;
+  width: 2.2em;
+  height: .92em;
+  vertical-align: -.08em;
+  overflow: hidden;
+  color: transparent;
+  text-shadow: none;
+  background: linear-gradient(transparent 0%, #a6dfff 23%, #7ed1ff 67%, transparent 100%);
+  --static: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='16'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.43 .94' numOctaves='2'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='5' intercept='-1.95'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='36' height='16' filter='url%28%23n%29'/%3E%3C/svg%3E");
+  -webkit-mask-image: var(--static);
+  mask-image: var(--static);
+}
 #lines .printing::after {
   content: "";
   display: inline-block;

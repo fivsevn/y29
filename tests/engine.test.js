@@ -92,7 +92,7 @@ test('the tutorial offers a real blind choice, then one switch without repeating
   assert.equal(load(action,'verify'),null);
   for(const choice of ['lock','discard']){
    const review=step(first,choice);
-   assert.match(review.logs.slice(first.logs.length).map(x=>x.text).join('\n'),/安全模块恢复了/);
+   assert.match(review.logs.slice(first.logs.length).map(x=>x.text).join('\n'),/安全模块好像恢复了/);
    assert.ok(available(step(step(review,'next'),'scan:A')).includes('verify'));
   }
   assert.equal(step(first,'lock').errors,Number(bad(p)));
@@ -140,7 +140,7 @@ test('the identity question waits for an answer and both replies return to the s
  s=step(s,'reply');assert.equal(s.phase,'identity');
  assert.deepEqual([s.round,s.scans,s.trace,s.errors,s.recovered.length],[1,0,0,0,0]);
  assert.deepEqual(available(s),['identify','deny']);
- assert.equal(s.logs.at(-1).text,'Y. > ...是黎星吗？');
+ assert.equal(s.logs.at(-1).text,'Y. > ......是黎星吗？');
  assert.equal(step(s,'reply'),s);
  assert.equal(step(s,'scan:A'),s);
  const actions=['status','connect','reply'];

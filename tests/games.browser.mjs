@@ -52,7 +52,7 @@ try {
   const identify = page.locator('[data-action="identify"]:enabled');
   await identify.waitFor({ timeout: 90000 });
   check(await identify.textContent() === '是我' && await page.locator('[data-action="deny"]:enabled').textContent() === '不是', 'both answers are available');
-  check((await page.locator('#lines').innerText()).trimEnd().endsWith('...是黎星吗？'), 'the question pauses before the registration line');
+  check((await page.locator('#lines').innerText()).trimEnd().endsWith('......是黎星吗？'), 'the question pauses before the registration line');
   check(await page.locator('[data-action="scan:A"]').count() === 0, 'the identity question precedes scanning');
   await identify.click();
   await page.locator('[data-action="scan:A"]:enabled').waitFor({ timeout: 90000 });
