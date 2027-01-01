@@ -36,7 +36,13 @@ test('blind tuning precedes readings, the binary decision and the optional check
  const lines=()=>el('lines').children.map(x=>x.textContent||x.innerHTML).join('\n');
  assert.match(lines(),/我也不知道这东西还能用多久。\nY\. > 先用着吧。\nY\. > 好像收到三段信号了，你看看。$/);
  assert.doesNotMatch(lines(),/RSSI|安全模块/);
- await h.click('scan:B');await h.settle();
+ // The paper holds the space vacated by the three keys while the packet is printed.
+ el('lines').style={};el('lines').offsetTop=10;
+ el('controls').offsetTop=515;el('controls').offsetHeight=126;el('log').scrollTop=400;
+ await h.click('scan:B');
+ assert.equal(el('lines').style.minHeight,'631px');
+ await h.settle();
+ assert.equal(el('lines').style.minHeight,'');
  assert.match(lines(),/RSSI.*SNR.*\n.*HOPS.*CRC.*\n.*这四个数.*记不清了。\n.*SYS.*说明.*凭直觉.*\n.*保留.*丢掉.*换台。$/);
  assert.doesNotMatch(lines(),/验证|安全模块|过滤掉/);
  assert.match(buttons(),/class="actions decision"><button [^>]+>保留<\/button><button [^>]+>丢弃<\/button><\/div><div class="retune">换台/);

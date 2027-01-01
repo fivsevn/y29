@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { glassBlur, glassSurface, pulseCursor, portrait, portraitScale } from '../signallock/display.js';
+import { channelTrace, glassBlur, glassSurface, pulseCursor, portrait, portraitScale } from '../signallock/display.js';
 
 test('the glass stays soft on both standard and high-density displays', () => {
   assert.equal(glassBlur(1), 0.84);
@@ -76,4 +76,19 @@ test('phones, rotated phones, desktop and constrained hosts scale the same face'
   }
   assert.equal(portraitScale(1440,900),portraitScale(900,1440));
   assert.equal(portraitScale(390,644),portraitScale(390,844));
+});
+
+test('all channel traces stay still, distinct and within the scope for all 15 rounds', () => {
+  const traces = new Set();
+  for (let round=1;round<=15;round++) {
+    for (const id of 'ABC') {
+      const samples=channelTrace(id,round);
+      assert.deepEqual(samples,channelTrace(id,round));
+      assert.equal(samples.length,441);
+      assert.ok(samples.every(n=>Number.isFinite(n)&&Math.abs(n)<=1));
+      assert.ok(Math.min(...samples)<0 && Math.max(...samples)>0);
+      traces.add(samples.map(n=>n.toFixed(2)).join(','));
+    }
+  }
+  assert.equal(traces.size,45);
 });

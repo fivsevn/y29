@@ -143,7 +143,7 @@ dialog {
 }
 #lines > div { white-space: pre-wrap; min-height: 1.5em }
 #lines > div + div:not(.continuation) { margin-top: .6em }
-.muted, .signal-key, dt { color: var(--dim) }
+.muted, dt { color: var(--dim) }
 #lines > .boot:first-child { margin-bottom: .6em; color: var(--bright) }
 .voice, .system-note, .good, .pass, h2, h3 { color: var(--bright) }
 #lines > .voice { line-height: 1.7 }
@@ -161,11 +161,14 @@ dialog {
   background: var(--bright);
   box-shadow: 0 0 4px #7ddaffbe, 0 0 12px #43b6ff70;
 }
-.signal-metrics { display: flex; align-items: baseline; font-size: .91em }
-.signal-field { display: inline-flex; gap: .62em; white-space: nowrap; min-width: 49% }
-:where(.signal-value) { color: #ffe1a3; text-shadow: 0 0 1px currentColor, 0 0 5px #ffbc5180 }
-.signal-value.pass { color: #8af3c8; text-shadow: 0 0 1px currentColor, 0 0 5px #53ffb680 }
-.signal-value.warn { color: #ffae52 }
+/* Two fixed readout columns. Keep the alarm colour elsewhere on the face. */
+.signal-metrics { display: grid; grid-template-columns: 49% 51%; align-items: baseline; font-size: .91em; font-variant-numeric: tabular-nums }
+.signal-field { display: inline-flex; gap: .62em; white-space: nowrap }
+.signal-key { color: #6fa5c8 }
+.signal-value { color: #f9e1ac; text-shadow: 0 0 1px currentColor, 0 0 5px #efbd5f80 }
+.signal-value.pass { color: #94efca; text-shadow: 0 0 1px currentColor, 0 0 5px #68f6b980 }
+.signal-value.warn { color: #f5b05f }
+.signal-value.bad { color: #f48c74; text-shadow: 0 0 1px currentColor, 0 0 5px #ed624a85 }
 .signal-value.bad, .signal-value.warn { text-decoration: underline; text-underline-offset: .2em }
 
 /* The next input follows the last packet in the same scrollback. */
@@ -260,23 +263,29 @@ button.danger:enabled::before { border-left-color: var(--warning); filter: drop-
 }
 .retune { gap: 1em; font-size: .88em; color: var(--dim) }
 .retune button { min-width: 4em; min-height: 34px; color: var(--ink); text-align: left }
-.channels { justify-content: space-between }
+.channels { flex-direction: column; align-items: stretch }
 .channels button {
-  width: 84px;
+  display: flex;
+  align-items: center;
+  min-width: 0;
   height: var(--keyHeight);
-  text-align: center;
   white-space: nowrap;
+  text-align: left;
 }
 .channels .wave {
-  display: block;
-  margin: 1px auto 0;
+  flex: none;
+  margin-left: auto;
   pointer-events: none;
   fill: none;
   stroke: currentColor;
-  stroke-width: 1.25;
+}
+.wave .divisions { stroke-width: .9; opacity: .45 }
+.wave polyline {
+  stroke-width: .9;
   stroke-linejoin: round;
-  opacity: .86;
-  filter: drop-shadow(0 0 2px #55baff80);
+  stroke-linecap: round;
+  opacity: .9;
+  filter: drop-shadow(0 0 1.7px #62baff85);
 }
 .corner {
   color: #80adce;

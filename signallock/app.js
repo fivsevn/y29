@@ -1,5 +1,5 @@
 import {REPLIES,ENDINGS,fresh,step,available,restoreSave} from './engine.js?v=tube-18';
-import {glassBlur,glassSurface,pulseCursor,portrait,portraitScale} from './display.js?v=tube-14';
+import {glassBlur,glassSurface,pulseCursor,portrait,portraitScale,channelTrace} from './display.js?v=tube-19';
 const $=id=>document.getElementById(id), SAVE='y29.arashi.session.v1', ARCHIVE='y29.arashi.archive.v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let storageOK=true;
@@ -30,18 +30,11 @@ function button(action){
  const cost=costs[action]?`<small>${costs[action]}</small>`:'';
  return `<button data-action="${action}"${reply} class="${action==='force'?'danger':''}">${labels[action]}${cost}</button>`;
 }
-// The three tuning keys have distinct traces. They reveal nothing about
-// the packet, even when revisiting a round or changing the random seed.
+// All three sweeps share the same timebase. The graticule stays still when the cursor blinks.
+const divisions=Array.from({length:11},(_,i)=>`M${2+22*i} 4v1.5m0 6.5v6m0 6.5v1.5`).join('');
 function channelWave(id,round){
- const band='ABC'.indexOf(id),phase=round*1.7+band;
- const points=[];
- for(let i=0;i<=36;i++){
-  const envelope=.17+.83*Math.sin(Math.PI*i/36*(band+1))**2;
-  const carrier=Math.sin(i*(1.57+.27*band)+phase)+.19*Math.sin(i*.79+phase);
-  const y=8-6*envelope*carrier;
-  points.push(i*2+','+y.toFixed(1));
- }
- return `<svg class="wave" aria-hidden="true" width="72" height="16" viewBox="0 0 72 16"><polyline points="${points.join(' ')}"></polyline></svg>`;
+ const points=channelTrace(id,round).map((sample,i)=>(2+i/2)+','+(15-sample*13).toFixed(1)).join(' ');
+ return `<svg class="wave" aria-hidden="true" width="224" height="30" viewBox="0 0 224 30"><path class="divisions" d="${divisions}"/><polyline points="${points}"/></svg>`;
 }
 function render(){
  $('shards').innerHTML=`${String(s.recovered.length).padStart(2,'0')}<span>/12</span>`;
@@ -159,6 +152,11 @@ async function output(entries,myEpoch){
  }
 }
 async function present(entries,echo){
+ // Keep the last line still when the channel keys disappear. The next
+ // packet writes into the vacated rows before scrolling the buffer up.
+ const lines=$('lines'),keys=$('controls');
+ if(lines.style)lines.style.minHeight=keys.offsetHeight&&transcript.scrollTop>0
+  ?(keys.offsetTop+keys.offsetHeight-lines.offsetTop)+'px':'';
  const myEpoch=epoch;busy=true;$('log').setAttribute('data-output','busy');render();
  if(echo){
   addLine({kind:'muted',text:'> '+echo});
@@ -166,6 +164,7 @@ async function present(entries,echo){
  }
  await output(entries,myEpoch);
  if(myEpoch!==epoch)return;
+ if(lines.style)lines.style.minHeight='';
  busy=false;$('log').setAttribute('data-output','idle');render();scrollOutput();$('announcement').textContent=entries.at(-1)?.text||'';
 }
 async function perform(action){

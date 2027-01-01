@@ -11,6 +11,40 @@ export function portraitScale(width,height,freeWidth=width,freeHeight=height){
  return Math.max(0,Math.min(360/w,.87*width/w,.86*height/h,freeWidth/w,freeHeight/h));
 }
 
+// A short, stationary receiver sweep. Never use the packet or game seed:
+// comparing waveforms must not give away what is on the other end.
+export function channelTrace(id,round){
+ const band='ABC'.indexOf(id);
+ let seed=(round*3+band+1)*0x9e3779b1;
+ function random(){
+  seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;
+  return (seed>>>0)/4294967296;
+ }
+ // A few overlapping bursts with a fast attack and a slower decay.
+ const bursts=[];
+ for(let start=.12*random();start<.93;start+=.055+.29*random()){
+  bursts.push({start,duration:.045+.16*random(),level:.32+.68*random()});
+ }
+ const samples=[];
+ const carrier=.36+random()*.57;
+ let phase=0,drift=0,noise=0;
+ for(let i=0;i<=440;i++){
+  const t=i/440;
+  let envelope=.04;
+  for(const {start,duration,level} of bursts){
+   const u=(t-start)/duration;
+   if(u>0)envelope+=level*(1-Math.exp(-11*u))*Math.exp(-1.8*u);
+  }
+  drift=.94*drift+.085*(random()-.5);
+  phase+=carrier+drift;
+  noise=.55*noise+(random()-.5);
+  const signal=Math.sin(phase)+.36*Math.sin(phase*1.32)+.21*Math.sin(phase*2.07);
+  samples.push(envelope*(signal+.58*noise)+.09*noise);
+ }
+ const peak=Math.max(...samples.map(Math.abs));
+ return samples.map(value=>value/peak);
+}
+
 // On low-density panels a sub-pixel blur can round to an unfiltered glyph.
 // Measure in CSS pixels, with a minimum radius in device pixels.
 export function glassBlur(pixelRatio=1){
