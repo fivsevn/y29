@@ -1,4 +1,4 @@
-import {REPLIES,ENDINGS,fresh,step,available,restoreSave} from './engine.js?v=tube-15';
+import {REPLIES,ENDINGS,fresh,step,available,restoreSave} from './engine.js?v=tube-16';
 import {glassBlur,glassSurface,pulseCursor,portrait,portraitScale} from './display.js?v=tube-14';
 const $=id=>document.getElementById(id), SAVE='y29.arashi.session.v1', ARCHIVE='y29.arashi.archive.v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -281,7 +281,7 @@ const initialHelp=()=>`<p>15 轮内收齐 12 段信号，每轮最多留一段�
 <dl>
  <dt>盲选</dt><dd>A、B、C，凭运气选一个。接收后才能看到内容。</dd>
  <dt>判断</dt><dd>看四项读数，决定保留或丢弃。</dd>
- <dt>支援</dt><dd>拿不准就选「验证并恢复」。终端会修复受损信号，保留有效信号，拦截噪声和伪造信号。</dd>
+ <dt>支援</dt><dd>「验证并恢复」会调用内置的安全干预模块。它会修复受损信号，保留有效信号，拦截噪声和伪造信号。</dd>
 </dl>
 <dl>
  <dt>FRAG</dt><dd>收满 12 段提前结算。第 15 轮结束时，没收齐也会结算。</dd>

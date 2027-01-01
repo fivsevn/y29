@@ -34,19 +34,19 @@ test('blind tuning precedes readings, the binary decision and the optional check
  assert.equal(new Set(Array.from(buttons().matchAll(/polyline points="([^"]+)"/g),x=>x[1])).size,3);
  assert.doesNotMatch(buttons(),/disabled|lock|discard|verify|RSSI|SNR|CRC|HOPS/);
  const lines=()=>el('lines').children.map(x=>x.textContent||x.innerHTML).join('\n');
- assert.match(lines(),/撑不了多久[\s\S]*你猜他在哪一路/);assert.doesNotMatch(lines(),/RSSI|可以验证/);
+ assert.match(lines(),/撑不了多久[\s\S]*你猜他在哪一路/);assert.doesNotMatch(lines(),/RSSI|安全干预模块/);
  await h.click('scan:B');await h.settle();
  assert.match(lines(),/RSSI.*SNR.*\n.*HOPS.*CRC.*\n.*四项读数。能信吗？$/);
- assert.doesNotMatch(lines(),/验证|被拦下来/);
+ assert.doesNotMatch(lines(),/验证|安全干预模块|被拦下来/);
  assert.match(buttons(),/class="actions decision"><button [^>]+>保留<\/button><button [^>]+>丢弃<\/button><\/div><div class="actions support"><button [^>]+>验证并恢复/);
  assert.doesNotMatch(buttons(),/wave|scan:B/);
  assert.match(buttons(),/scan:A.*scan:C/);
  await h.click('scan:C');await h.settle();
  assert.doesNotMatch(buttons(),/scan:/);
  assert.equal(el('trace').innerHTML,'1<span>/6</span>');
- assert.doesNotMatch(lines(),/可以验证|被拦下来/);
+ assert.doesNotMatch(lines(),/安全干预模块|被拦下来/);
  for(const action of ['lock','next']){await h.click(action);await h.settle();}
- assert.match(lines(),/那头也听得见[\s\S]*SAVED[\s\S]*可以验证[\s\S]*被拦下来[\s\S]*RX 02$/);
+ assert.match(lines(),/那头也听得见[\s\S]*SAVED[\s\S]*安全干预模块[\s\S]*可以让它验证[\s\S]*被拦下来[\s\S]*RX 02$/);
  assert.doesNotMatch(lines(),/\/15|十五轮|轮内|满 6|干预 \+1|影响结局|场外支援|凭本事|猜拳|审查|审核/);
  assert.deepEqual(JSON.parse(h.memory.get(key)).actions,[...actions,'scan:B','scan:C','lock','next']);
 });
@@ -59,7 +59,7 @@ test('HELP separates the play sequence from the four readings and goes back to S
  const saved=h.memory.get(key);
  click('system');el('reader').scrollTop=12;click('help');
  assert.equal(el('helpPages').hidden,false);
- assert.match(body(),/15 轮.*12 段[\s\S]*凭运气[\s\S]*保留或丢弃[\s\S]*验证并恢复[\s\S]*本局干预次数　1/);
+ assert.match(body(),/15 轮.*12 段[\s\S]*凭运气[\s\S]*保留或丢弃[\s\S]*验证并恢复[\s\S]*内置的安全干预模块[\s\S]*本局干预次数　1/);
  assert.doesNotMatch(body(),/RSSI|SNR|HOPS|CRC|第一轮只有/);
  el('reader').scrollTop=50;click('readings');
  assert.deepEqual([...body().matchAll(/<dt>([^<]+)<\/dt>/g)].map(m=>m[1]),['RSSI','SNR','HOPS','CRC']);
@@ -110,7 +110,7 @@ test('reaching an ending unlocks the archive and reconnect preserves it',async t
  assert.deepEqual(JSON.parse(h.memory.get('y29.arashi.session.v1')).actions,['reconnect']);
  const opening=h.elements.get('lines').children.map(x=>x.textContent).join('\n');
  assert.match(opening,/RECONNECT.*\nY\. > 他.*\nARASHI >/);
- assert.doesNotMatch(opening,/你猜他在哪一路|是黎星吗|可以验证/);
+ assert.doesNotMatch(opening,/你猜他在哪一路|是黎星吗|安全干预模块/);
  assert.equal(archive.hidden,false);
  archive.onclick();assert.equal(h.elements.get('dialog').open,true);
  assert.deepEqual(JSON.parse(h.memory.get('y29.arashi.archive.v1')),[3]);

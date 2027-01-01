@@ -193,7 +193,8 @@ export function step(state,action){
   if(s.round===1&&!s.returning){
    if(s.errors)log(s,p.type==='spoof'?'Y. > ……谁替他补的？':'Y. > 等等。我这边只有杂音。','voice');
    else if(action==='discard')log(s,'Y. > 刚才那句话，你还记得吗？\nY. > 记得的话，就还剩一份。','voice');
-   if(action!=='verify')log(s,'Y. > 拿不准的话，好像可以验证。','voice');
+   log(s,'Y. > ……这台的安全干预模块还能用。','voice');
+   if(action!=='verify')log(s,'Y. > 拿不准的话，可以让它验证。','voice');
    log(s,'Y. > 可要是验得太多，连他自己说的话都可能被拦下来。','voice');
    if(action==='verify')log(s,'Y. > 说起来，我还没验证过你呢。','voice');
    if(s.sync){
