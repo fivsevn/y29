@@ -115,11 +115,13 @@ test('reaching an ending unlocks the archive and reconnect preserves it',async t
  await import('../signallock/app.js?archive-reconnect');await h.settle();
  const archive=h.elements.get('archive');
  assert.equal(archive.hidden,true);
+ assert.equal(h.elements.get('boot').hidden,true);
  // With seed 42, locking C, C, B after the tutorial yields three errors.
  for(const a of ['status','connect','reply','identify','scan:A','lock','next','scan:C','lock','next','scan:C','lock','next','scan:B','lock']){
   await h.click(a);await h.settle();
  }
  assert.equal(archive.hidden,false);
+ assert.equal(h.elements.get('boot').hidden,false);
  assert.deepEqual(JSON.parse(h.memory.get('y29.arashi.archive.v1')),[3]);
  h.command('archive');
  assert.equal(h.elements.get('dialogTitle').textContent,'ARCHIVE');
@@ -136,6 +138,32 @@ test('reaching an ending unlocks the archive and reconnect preserves it',async t
  assert.equal(archive.hidden,false);
  archive.onclick();assert.equal(h.elements.get('dialog').open,true);
  assert.deepEqual(JSON.parse(h.memory.get('y29.arashi.archive.v1')),[3]);
+});
+test('BOOT replays the tutorial even after an immediate reload and leaves RESET and endings intact',async t=>{
+ t.mock.method(globalThis,'setTimeout',fn=>{queueMicrotask(fn);return 0;});
+ const key='y29.arashi.session.v1',archive='y29.arashi.archive.v1';
+ const h=harness({[key]:JSON.stringify({version:3,seed:42,actions:['reconnect','scan:A']}),[archive]:'[3,5]'});
+ await import('../signallock/app.js?boot-choice');await h.settle();
+ const click=id=>h.elements.get(id).onclick(),before=h.memory.get(key);
+ click('system');click('boot');
+ assert.match(h.elements.get('dialogBody').innerHTML,/confirm-boot/);
+ h.command('cancel');
+ assert.equal(h.memory.get(key),before);
+ click('system');click('boot');h.command('confirm-boot');await h.settle();
+ assert.equal(h.elements.get('dialog').open,false);
+ assert.deepEqual(JSON.parse(h.memory.get(key)).actions,[]);
+ assert.equal(h.memory.get(archive),'[3,5]');
+ assert.match(h.elements.get('controls').innerHTML,/查看系统状态/);
+ const reloaded=harness(Object.fromEntries(h.memory));
+ await import('../signallock/app.js?boot-reload');await reloaded.settle();
+ const el=id=>reloaded.elements.get(id);
+ assert.equal(el('lines').children[0].textContent,'> BOOT');
+ for(const a of ['status','connect','reply','identify','scan:A']){await reloaded.click(a);await reloaded.settle();}
+ assert.match(el('controls').innerHTML,/保留.*丢弃/);
+ assert.doesNotMatch(el('controls').innerHTML,/verify/);
+ el('system').onclick();el('restart').onclick();reloaded.command('confirm-restart');await reloaded.settle();
+ assert.deepEqual(JSON.parse(reloaded.memory.get(key)).actions,['reconnect']);
+ assert.equal(reloaded.memory.get(archive),'[3,5]');
 });
 test('blocked browser storage never prevents playing',async t=>{
  t.mock.method(globalThis,'setTimeout',callback=>{queueMicrotask(callback);return 0;});
@@ -287,7 +315,7 @@ test('one corner key returns one level and restores SYS without changing the gam
    assert.equal(el('functions').hidden,title!=='SYS');
   }
  };
- for(const [item,title,offset] of [['help','HELP',0],['archive','ARCHIVE',20],['restart','RESET',40]]){
+ for(const [item,title,offset] of [['help','HELP',0],['archive','ARCHIVE',20],['restart','RESET',40],['boot','BOOT',60]]){
   click('system');expectPage('SYS');
   el('reader').scrollTop=offset;
   click(item);expectPage(title);

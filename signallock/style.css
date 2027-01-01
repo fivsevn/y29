@@ -362,6 +362,7 @@ h3 { margin-top: 1em }
 #helpPages [aria-pressed="true"]::before { visibility: hidden }
 #dialogBody > dl:only-child { margin: 0; line-height: 1.57 }
 #functions { display: grid; justify-items: start }
+#functions:has(#boot:not([hidden])) { --menuHeight: 34px }
 #functions > * { display: flex; align-items: center; min-width: 8em; min-height: var(--menuHeight) }
 #dialogBody { line-height: 1.68; font-size: .94em }
 #dialogBody p { margin: 0 0 .95em; white-space: pre-wrap }

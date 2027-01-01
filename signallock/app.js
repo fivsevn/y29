@@ -9,11 +9,12 @@ function write(key,value){try{localStorage.setItem(key,JSON.stringify(value));}c
 function storageStatus(){$('saveStatus').textContent=storageOK?'':'存储不可用，关闭后进度不保留';}
 const stored=read(SAVE);let s=restoreSave(stored), actions=s?stored.actions:[], follow=true,busy=false,epoch=0;
 const savedArchive=read(ARCHIVE);let discovered=Array.isArray(savedArchive)?[...new Set(savedArchive.filter(x=>Number.isInteger(x)&&x>=1&&x<=13))]:[];
-function newRun(){
- s=fresh(Date.now(),discovered.length>0);
+function newRun(returning=discovered.length>0){
+ s=fresh(Date.now(),returning);
  actions=s.returning?['reconnect']:[];
 }
-const restored=!!s&&!(discovered.length&&!actions.length);
+// An empty transcript is a valid BOOT save, even with unlocked endings.
+const restored=!!s;
 if(!restored)newRun();
 let audio=null,soundOn=false;
 function soundLabel(state=soundOn?'ON':'OFF'){$('sound').textContent=`SND ${state}`;$('sound').setAttribute('aria-label',state==='ON'?'声音：开':state==='OFF'?'声音：关':'声音不可用');}
@@ -75,7 +76,7 @@ function render(){
  $('sync').textContent=String(s.sync).padStart(2,'0');
  $('trace').innerHTML=`${s.trace}<span>/6</span>`;$('errors').innerHTML=`${s.errors}<span>/3</span>`;
  $('trace').classList.toggle('critical',s.trace>=5);$('errors').classList.toggle('critical',s.errors>0);
- $('archive').hidden=discovered.length===0;
+ $('archive').hidden=$('boot').hidden=discovered.length===0;
  const opts=available(s);
  let html='';
  const tuning=opts.filter(a=>a.startsWith('scan:')).map(a=>a.slice(5));
@@ -313,10 +314,13 @@ function restart(){
  if(s.phase==='ended'||!hasPlayed()){reset();return;}
  show('RESET','<p>重新连接会清除本局进度。<br>已发现的结局会保留。</p><div class="actions"><button data-command="cancel">继续本局</button><button data-command="confirm-restart" class="danger">重新连接</button></div>');
 }
-function reset(){
+function boot(){
+ show('BOOT','<p>从首次接入开始，重看开场和教学。<br>本局进度将清除，已发现的结局会保留。</p><div class="actions"><button data-command="cancel">继续本局</button><button data-command="confirm-boot" class="danger">从头开始</button></div>');
+}
+function reset(returning){
  if(panel.open)resume();
  beep();
- epoch++;busy=false;newRun();follow=true;
+ epoch++;busy=false;newRun(returning);follow=true;
  $('lines').replaceChildren();persist();present(s.logs);
 }
 document.addEventListener('click',e=>{
@@ -328,6 +332,7 @@ document.addEventListener('click',e=>{
   case 'restart':restart();break;
   case 'cancel':resume();break;
   case 'confirm-restart':reset();break;
+  case 'confirm-boot':reset(false);break;
  }
 });
 $('dialogBody').addEventListener?.('click',e=>{if(e.target.closest('summary'))beep();});
@@ -380,6 +385,7 @@ $('help').onclick=()=>helpPage('flow');
 for(const id of Object.keys(helpSections))$(id).onclick=()=>helpPage(id);
 $('archive').onclick=archive;
 $('restart').onclick=restart;
+$('boot').onclick=boot;
 $('closeDialog').onclick=back;
 $('sound').onclick=()=>{soundOn=!soundOn;soundLabel();$('sound').setAttribute('aria-pressed',String(soundOn));if(soundOn)beep();else stopSound();};
 // Keep a single clock for all visible choices. Typing, scrolling and the
