@@ -11,7 +11,10 @@
 
 :root {
   color-scheme: dark;
-  /* Fade through the unlit margin, before the first phosphor cell. */
+  /* Bleed the glass past the display area. The text margin stays illuminated. */
+  --bleed: 2.4%;
+  --paper-pad: 7.6%;
+  --narrow-pad: 6.8%;
   --rim-x: linear-gradient(90deg, #010203 0%, rgba(1,2,3,.88) 1.6%, rgba(1,2,3,.31) 4.2%, rgba(1,2,3,0) 7%, rgba(1,2,3,0) 93%, rgba(1,2,3,.31) 95.8%, rgba(1,2,3,.88) 98.4%, #010203 100%);
   --rim-y: linear-gradient(180deg, #010203 0%, rgba(1,2,3,.88) 1.8%, rgba(1,2,3,.31) 4.5%, rgba(1,2,3,0) 7.5%, rgba(1,2,3,0) 92.5%, rgba(1,2,3,.31) 95.5%, rgba(1,2,3,.88) 98.2%, #010203 100%);
   --bright: #b6e8ff;
@@ -43,13 +46,18 @@ body {
   height: min(clamp(315px, 47dvh, 420px), 88dvh);
   min-height: 250px;
   container-type: inline-size;
-  border-radius: 6% / 8%;
+}
+.terminal::before {
+  content: "";
+  position: absolute;
+  inset: calc(0% - var(--bleed));
+  z-index: -1;
+  pointer-events: none;
   background: radial-gradient(ellipse at 45% 44%, #09131c 0%, #070e16 58%, #04080b 91%);
-  box-shadow: inset 0 0 22px 3px #0009;
 }
 #screen {
   height: 100%;
-  padding: 5% 5.6% 1.65%;
+  padding: 6% var(--paper-pad) 2.65%;
   display: flex;
   flex-direction: column;
   font-size: clamp(14px, 4.42cqw, 18px);
@@ -63,7 +71,7 @@ body {
 .terminal::after {
   content: "";
   position: absolute;
-  inset: 0;
+  inset: calc(0% - var(--bleed));
   pointer-events: none;
   background:
     var(--rim-x), var(--rim-y),
