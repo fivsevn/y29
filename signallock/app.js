@@ -1,4 +1,4 @@
-import {VERSION,REPLIES,ENDINGS,fresh,step,available,restoreSave} from './engine.js?v=tube-8';
+import {REPLIES,ENDINGS,fresh,step,available,restoreSave} from './engine.js?v=tube-15';
 import {glassBlur,glassSurface,pulseCursor,portrait,portraitScale} from './display.js?v=tube-14';
 const $=id=>document.getElementById(id), SAVE='y29.arashi.session.v1', ARCHIVE='y29.arashi.archive.v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -7,23 +7,41 @@ function read(key){let raw;try{raw=localStorage.getItem(key);}catch{storageOK=fa
 function write(key,value){try{localStorage.setItem(key,JSON.stringify(value));}catch{storageOK=false;}storageStatus();}
 function storageStatus(){$('saveStatus').textContent=storageOK?'':'存储不可用，关闭后进度不保留';}
 const stored=read(SAVE);let s=restoreSave(stored), actions=s?stored.actions:[], follow=true,busy=false,epoch=0;
-const restored=!!s;if(!s)s=fresh();
 const savedArchive=read(ARCHIVE);let discovered=Array.isArray(savedArchive)?[...new Set(savedArchive.filter(x=>Number.isInteger(x)&&x>=1&&x<=13))]:[];
+function newRun(){
+ s=fresh(Date.now(),discovered.length>0);
+ actions=s.returning?['reconnect']:[];
+}
+const restored=!!s&&!(discovered.length&&!actions.length);
+if(!restored)newRun();
 let audio=null,soundOn=false;
 function soundLabel(state=soundOn?'ON':'OFF'){$('sound').textContent=`SND ${state}`;$('sound').setAttribute('aria-label',state==='ON'?'声音：开':state==='OFF'?'声音：关':'声音不可用');}
 function beep(){if(!soundOn)return;try{audio??=new (window.AudioContext||window.webkitAudioContext)();audio.resume().catch(()=>{});const o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.value=s.phase==='ended'?420:760;g.gain.setValueAtTime(.025,audio.currentTime);g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+.075);o.connect(g).connect(audio.destination);o.start();o.stop(audio.currentTime+.08);}catch{soundOn=false;soundLabel('N/A');$('sound').setAttribute('aria-pressed','false');}}
-function persist(){write(SAVE,{version:VERSION,seed:s.seed,actions});if(s.ending&&!discovered.includes(s.ending)){discovered.push(s.ending);write(ARCHIVE,discovered);}}
+function persist(){write(SAVE,{version:s.version,seed:s.seed,actions});if(s.ending&&!discovered.includes(s.ending)){discovered.push(s.ending);write(ARCHIVE,discovered);}}
 const labels={
  status:'查看系统状态',connect:'接入信号',...REPLIES,
- lock:'锁定',verify:'验证并恢复',discard:'丢弃',next:'下一段信号',
+ lock:'保留',verify:'验证并恢复',discard:'丢弃',next:'下一段信号',
  cut:'切断并封存',force:'强行继续',protect:'保护中继',clean:'清理缓存',
  bypass:'放行未知节点',seal:'封存结构',release:'保持无载体运行',handshake:'回应 Y.0529'
 };
-const costs={force:'TRACE 2 / ERR +1',protect:'TRACE −1',clean:'ERR −1 / 审查 +1',bypass:'TRACE +1'};
+const costs={force:'TRACE 2 / ERR +1',protect:'TRACE −1',clean:'ERR −1 / 干预 +1',bypass:'TRACE +1'};
 function button(action){
  const reply=action==='reply'?' aria-label="回复 ？ / REPLY"':'';
  const cost=costs[action]?`<small>${costs[action]}</small>`:'';
  return `<button data-action="${action}"${reply} class="${action==='force'?'danger':''}">${labels[action]}${cost}</button>`;
+}
+// The three tuning keys have distinct traces. They reveal nothing about
+// the packet, even when revisiting a round or changing the random seed.
+function channelWave(id,round){
+ const band='ABC'.indexOf(id),phase=round*1.7+band;
+ const points=[];
+ for(let i=0;i<=36;i++){
+  const envelope=.17+.83*Math.sin(Math.PI*i/36*(band+1))**2;
+  const carrier=Math.sin(i*(1.57+.27*band)+phase)+.19*Math.sin(i*.79+phase);
+  const y=8-6*envelope*carrier;
+  points.push(i*2+','+y.toFixed(1));
+ }
+ return `<svg class="wave" aria-hidden="true" width="72" height="16" viewBox="0 0 72 16"><polyline points="${points.join(' ')}"></polyline></svg>`;
 }
 function render(){
  $('shards').innerHTML=`${String(s.recovered.length).padStart(2,'0')}<span>/12</span>`;
@@ -33,15 +51,11 @@ function render(){
  $('archive').hidden=discovered.length===0;
  const opts=available(s);
  let html='';
- if(s.phase==='round'&&opts.some(a=>a.startsWith('scan:'))){
-  // The receiver has three fixed keys, even when only A is live in the tutorial.
-  html='<div class="channels">';
-  for(const id of ['A','B','C']){
-   const enabled=opts.includes('scan:'+id),selected=s.current===id;
-   const label=selected?'当前信道':enabled?'扫描':'未开放信道';
-   html+=`<button data-action="scan:${id}" aria-label="${label} ${id}" aria-pressed="${selected}" ${enabled?'':'disabled'}>CH.${id}</button>`;
-  }
-  html+='</div>';
+ const tuning=opts.filter(a=>a.startsWith('scan:')).map(a=>a.slice(5));
+ if(tuning.length&&!s.current){
+  html='<div class="channels">'+tuning.map(id=>
+   `<button data-action="scan:${id}" aria-label="接收信道 ${id}">CH.${id}${channelWave(id,s.round)}</button>`
+  ).join('')+'</div>';
  }
  if(s.phase==='ended'){
   // The ending name and code have just been printed in the transcript.
@@ -50,8 +64,17 @@ function render(){
   html='<div class="actions"><button disabled aria-label="CONNECTING">接入信号</button></div>';
  }else if(s.phase!=='boot'||!busy){
   const actions=opts.filter(a=>!a.startsWith('scan:'));
-  const stacked=['event','risk','final'].includes(s.phase)&&actions.length>1;
-  if(actions.length)html+=`<div class="actions${stacked?' choices':''}">${actions.map(button).join('')}</div>`;
+  if(s.phase==='round'&&s.current){
+   html+=`<div class="actions decision">${actions.filter(a=>a!=='verify').map(button).join('')}</div>`;
+   if(actions.includes('verify'))html+=`<div class="actions support">${button('verify')}</div>`;
+   if(tuning.length){
+    const keys=tuning.map(id=>`<button data-action="scan:${id}" aria-label="换到信道 ${id}">CH.${id}</button>`);
+    html+=`<div class="retune">换台${keys.join('')}</div>`;
+   }
+  }else if(actions.length){
+   const stacked=['event','risk','final'].includes(s.phase)&&actions.length>1;
+   html+=`<div class="actions${stacked?' choices':''}">${actions.map(button).join('')}</div>`;
+  }
  }
  $('controls').innerHTML=html;
  if(busy)for(const b of $('controls').querySelectorAll('button'))b.disabled=true;
@@ -190,6 +213,7 @@ function show(title,body='',restore=null){
  const menu=title==='SYS';
  menuOffset=panel.open&&!$('functions').hidden?reader.scrollTop:null;
  $('dialogTitle').textContent=title;
+ $('helpPages').hidden=title!=='HELP';
  $('functions').hidden=!menu;
  $('system').hidden=true;
  $('closeDialog').hidden=false;
@@ -222,13 +246,14 @@ function archive(){
  const fragments=s.recovered.length?'<h3>本次留下的碎片</h3>'+s.recovered.map(p=>`<p>${esc(p.key||String(p.round).padStart(2,'0'))}　${esc(p.title)}<br>${esc(p.text)}</p>`).join(''):'';
  show('ARCHIVE',intro+entries+fragments);
 }
+function hasPlayed(){return actions.length>(s.returning?1:0);}
 function restart(){
- if(s.phase==='ended'||!actions.length){reset();return;}
+ if(s.phase==='ended'||!hasPlayed()){reset();return;}
  show('RESET','<p>重新连接会清除本局进度。<br>已发现的结局会保留。</p><div class="actions"><button data-command="cancel">继续本局</button><button data-command="confirm-restart" class="danger">重新连接</button></div>');
 }
 function reset(){
  if(panel.open)resume();
- epoch++;busy=false;s=fresh();actions=[];follow=true;
+ epoch++;busy=false;newRun();follow=true;
  $('lines').replaceChildren();persist();present(s.logs);
 }
 document.addEventListener('click',e=>{
@@ -252,27 +277,42 @@ document.addEventListener('keydown',e=>{
  const delta={ArrowUp:-1,PageUp:-1,ArrowDown:1,PageDown:1}[e.key];
  if(delta){e.preventDefault();turnPage(delta);}
 });
-const initialHelp=`<p>第一轮只有 A。每轮最多扫描两路。<br>再扫一路，追踪加一，不能切回。</p>
+const initialHelp=()=>`<p>15 轮内收齐 12 段信号，每轮最多留一段。</p>
 <dl>
- <dt>锁定</dt><dd>直接写入。损坏、空白或伪造的数据会增加错误。</dd>
- <dt>验证</dt><dd>追踪加一。修复受损数据，拦截空包和伪造信号，隔离未知来源。有效数据写入后，追踪减一。</dd>
- <dt>丢弃</dt><dd>追踪减一，同步归零。</dd>
+ <dt>盲选</dt><dd>A、B、C，凭运气选一个。接收后才能看到内容。</dd>
+ <dt>判断</dt><dd>看四项读数，决定保留或丢弃。</dd>
+ <dt>支援</dt><dd>拿不准就选「验证并恢复」。终端会修复受损信号，保留有效信号，拦截噪声和伪造信号。</dd>
 </dl>
 <dl>
- <dt>RSSI</dt><dd>越接近 0，信号越强。</dd>
- <dt>SNR</dt><dd>越高，杂音越少。</dd>
- <dt>HOPS</dt><dd>0 表示本地。跳数过多要当心。</dd>
- <dt>CRC</dt><dd>OK 仅表示数据完整。</dd>
-</dl>
-<dl>
- <dt>FRAG</dt><dd>碎片。收集 12 个或完成 15 轮后结算。</dd>
- <dt>SYNC</dt><dd>连续同步次数。</dd>
- <dt>TRACE</dt><dd>追踪达到 6 时，可以切断连接，或增加一次错误强行继续。</dd>
- <dt>ERR</dt><dd>累计 3 次错误，连接终止。</dd>
+ <dt>FRAG</dt><dd>收满 12 段提前结算。第 15 轮结束时，没收齐也会结算。</dd>
+ <dt>换台</dt><dd>每轮可换一次。换台后，上一条信号作废。</dd>
+ <dt>TRACE</dt><dd>换台、拦截信号或放行未知节点，追踪加 1。丢弃或保护中继，追踪减 1。满 6 时被定位。你可以断开，或强行继续。</dd>
+ <dt>ERR</dt><dd>误留噪声、伪造或受损信号，错误加 1。强行继续也会增加 1 次错误，并将追踪降至 2。错误满 3 立即断线。</dd>
+ <dt>请求</dt><dd>第 4、8、12 轮后，若仍在接收，可选保护中继、清理缓存或放行未知节点。清理缓存能消除 1 次错误。</dd>
+ <dt>干预</dt><dd>每次验证或清理缓存，算一次终端干预。累计 9 次后仍能验证，结算时可能触发「过度控制」。<br>本局干预次数　${s.verifies}</dd>
+ <dt>SYNC</dt><dd>连续成功接收的次数。丢弃、拦截、收错或强行继续时归零。</dd>
 </dl>
 <p class="muted">进度只保存在当前浏览器。</p>`;
+const signalHelp=`<dl>
+ <dt>RSSI</dt><dd>信号强度。越接近 0 越强，异常强时要核对 HOPS。</dd>
+ <dt>SNR</dt><dd>信噪比。越高越清晰。低于 6 可能受损，低于 3 多半是噪声。</dd>
+ <dt>HOPS</dt><dd>中转次数。0 来自本地，2 很常见，7 来源不明，超过 10 警惕伪造。</dd>
+ <dt>CRC</dt><dd>完整性校验。FAIL 表示受损或有干扰。OK 只说明数据完整。</dd>
+</dl>`;
+function helpPage(signals){
+ $('flow').setAttribute('aria-pressed',String(!signals));
+ $('readings').setAttribute('aria-pressed',String(signals));
+ const body=signals?signalHelp:initialHelp();
+ if(!panel.open||$('dialogTitle').textContent!=='HELP')return show('HELP',body);
+ // Switching sections stays at the same menu depth.
+ finishRows();
+ $('dialogBody').innerHTML=body;
+ reader.scrollTop=0;
+ showRows(false);updateKeys();
+}
 $('system').onclick=()=>show('SYS');
-$('help').onclick=()=>show('HELP',initialHelp);
+$('help').onclick=$('flow').onclick=()=>helpPage(false);
+$('readings').onclick=()=>helpPage(true);
 $('archive').onclick=archive;
 $('restart').onclick=restart;
 $('closeDialog').onclick=back;
@@ -351,9 +391,9 @@ function startTerminal(){
  $('screen').removeAttribute?.('data-warming');
  watchChoices();
  persist();
- if(restored&&!['boot','status'].includes(s.phase)){
+ if(restored&&hasPlayed()&&!['boot','status'].includes(s.phase)){
   // Older turns remain readable; replay the latest transaction on reconnect.
-  const previous=restoreSave({version:VERSION,seed:s.seed,actions:actions.slice(0,-1)});
+  const previous=restoreSave({version:s.version,seed:s.seed,actions:actions.slice(0,-1)});
   const boundary=previous?.logs.length||0;
   outputStatic(s.logs.slice(0,boundary));
   present([{text:'> RESUME',kind:'muted'},...s.logs.slice(boundary)]);

@@ -16,23 +16,58 @@ function harness(initial={},fail=false){
 }
 test('controller starts, handles tutorial, stores transcript and ignores repeat lock',async t=>{
  t.mock.method(globalThis,'setTimeout',callback=>{queueMicrotask(callback);return 0;});
- const h=harness();await import('../signallock/app.js?controller1');await h.settle();assert.match(h.elements.get('controls').innerHTML,/查看系统状态/);
+ const h=harness({'y29.arashi.session.v1':JSON.stringify({version:2,seed:42,actions:[]})});await import('../signallock/app.js?controller1');await h.settle();assert.match(h.elements.get('controls').innerHTML,/查看系统状态/);
  for(const a of ['status','connect','reply','identify','scan:A','lock']){await h.click(a);await h.settle();}
  assert.match(h.elements.get('shards').innerHTML,/1<span>/);assert.match(h.elements.get('controls').innerHTML,/下一段信号/);
  await h.click('lock');assert.equal(JSON.parse(h.memory.get('y29.arashi.session.v1')).actions.length,6);
 });
-test('tutorial shows all three channels but only A can be scanned until round two',async t=>{
+test('blind tuning precedes readings, the binary decision and the optional check',async t=>{
  t.mock.method(globalThis,'setTimeout',fn=>{queueMicrotask(fn);return 0;});
- const h=harness();await import('../signallock/app.js?tutorial-channels');await h.settle();
- const buttons=()=>Array.from(h.elements.get('controls').innerHTML.matchAll(/<button\b[^>]*data-action="scan:([ABC])"[^>]*>CH\.\1<\/button>/g),
-  ([tag,id])=>[id,!/\sdisabled\b/.test(tag)]);
- const opening=['status','connect','reply','deny'];
- for(const action of opening){await h.click(action);await h.settle();}
- assert.deepEqual(buttons(),[['A',true],['B',false],['C',false]]);
- for(const action of ['scan:B','scan:C']){await h.click(action);await h.settle();}
- assert.deepEqual(JSON.parse(h.memory.get('y29.arashi.session.v1')).actions,opening);
- for(const action of ['scan:A','lock','next']){await h.click(action);await h.settle();}
- assert.deepEqual(buttons(),[['A',true],['B',true],['C',true]]);
+ const key='y29.arashi.session.v1',actions=['status','connect','reply','deny'];
+ const setup=seed=>harness({[key]:JSON.stringify({version:2,seed,actions})});
+ const h1=setup(3);await import('../signallock/app.js?blind-3');await h1.settle();
+ const h=setup(42);await import('../signallock/app.js?blind-42');await h.settle();
+ const el=id=>h.elements.get(id),buttons=()=>el('controls').innerHTML;
+ // A carries noise in seed 3 and a clean signal in seed 42.
+ assert.equal(h1.elements.get('controls').innerHTML,buttons());
+ assert.deepEqual(Array.from(buttons().matchAll(/data-action="scan:(\w)"/g),x=>x[1]),['A','B','C']);
+ assert.equal(new Set(Array.from(buttons().matchAll(/polyline points="([^"]+)"/g),x=>x[1])).size,3);
+ assert.doesNotMatch(buttons(),/disabled|lock|discard|verify|RSSI|SNR|CRC|HOPS/);
+ const lines=()=>el('lines').children.map(x=>x.textContent||x.innerHTML).join('\n');
+ assert.match(lines(),/撑不了多久[\s\S]*你猜他在哪一路/);assert.doesNotMatch(lines(),/RSSI|可以验证/);
+ await h.click('scan:B');await h.settle();
+ assert.match(lines(),/RSSI.*SNR.*\n.*HOPS.*CRC.*\n.*四项读数。能信吗？$/);
+ assert.doesNotMatch(lines(),/验证|被拦下来/);
+ assert.match(buttons(),/class="actions decision"><button [^>]+>保留<\/button><button [^>]+>丢弃<\/button><\/div><div class="actions support"><button [^>]+>验证并恢复/);
+ assert.doesNotMatch(buttons(),/wave|scan:B/);
+ assert.match(buttons(),/scan:A.*scan:C/);
+ await h.click('scan:C');await h.settle();
+ assert.doesNotMatch(buttons(),/scan:/);
+ assert.equal(el('trace').innerHTML,'1<span>/6</span>');
+ assert.doesNotMatch(lines(),/可以验证|被拦下来/);
+ for(const action of ['lock','next']){await h.click(action);await h.settle();}
+ assert.match(lines(),/那头也听得见[\s\S]*SAVED[\s\S]*可以验证[\s\S]*被拦下来[\s\S]*RX 02$/);
+ assert.doesNotMatch(lines(),/\/15|十五轮|轮内|满 6|干预 \+1|影响结局|场外支援|凭本事|猜拳|审查|审核/);
+ assert.deepEqual(JSON.parse(h.memory.get(key)).actions,[...actions,'scan:B','scan:C','lock','next']);
+});
+test('HELP separates the play sequence from the four readings and goes back to SYS',async t=>{
+ t.mock.method(globalThis,'setTimeout',fn=>{queueMicrotask(fn);return 0;});
+ const key='y29.arashi.session.v1';
+ const h=harness({[key]:JSON.stringify({version:2,seed:42,actions:['reconnect','scan:A','verify']})});
+ await import('../signallock/app.js?help-sections');await h.settle();
+ const el=id=>h.elements.get(id),click=id=>el(id).onclick(),body=()=>el('dialogBody').innerHTML;
+ const saved=h.memory.get(key);
+ click('system');el('reader').scrollTop=12;click('help');
+ assert.equal(el('helpPages').hidden,false);
+ assert.match(body(),/15 轮.*12 段[\s\S]*凭运气[\s\S]*保留或丢弃[\s\S]*验证并恢复[\s\S]*本局干预次数　1/);
+ assert.doesNotMatch(body(),/RSSI|SNR|HOPS|CRC|第一轮只有/);
+ el('reader').scrollTop=50;click('readings');
+ assert.deepEqual([...body().matchAll(/<dt>([^<]+)<\/dt>/g)].map(m=>m[1]),['RSSI','SNR','HOPS','CRC']);
+ assert.equal(el('reader').scrollTop,0);
+ click('flow');assert.equal(el('flow').attributes['aria-pressed'],'true');
+ click('readings');click('closeDialog');assert.equal(el('dialogTitle').textContent,'SYS');
+ assert.equal(el('reader').scrollTop,12);assert.equal(el('helpPages').hidden,true);
+ click('closeDialog');assert.equal(h.memory.get(key),saved);
 });
 test('legacy first scan resumes with live counters and reconnect clears them',async t=>{
  t.mock.method(globalThis,'setTimeout',callback=>{queueMicrotask(callback);return 0;});
@@ -71,14 +106,18 @@ test('reaching an ending unlocks the archive and reconnect preserves it',async t
  assert.equal(h.elements.get('dialog').open,false);
  assert.match(h.elements.get('controls').innerHTML,/data-command="archive"/);
  h.command('restart');await h.settle();
- assert.match(h.elements.get('controls').innerHTML,/data-action="status"/);
+ assert.match(h.elements.get('controls').innerHTML,/scan:A.*scan:B.*scan:C/);
+ assert.deepEqual(JSON.parse(h.memory.get('y29.arashi.session.v1')).actions,['reconnect']);
+ const opening=h.elements.get('lines').children.map(x=>x.textContent).join('\n');
+ assert.match(opening,/RECONNECT.*\nY\. > 他.*\nARASHI >/);
+ assert.doesNotMatch(opening,/你猜他在哪一路|是黎星吗|可以验证/);
  assert.equal(archive.hidden,false);
  archive.onclick();assert.equal(h.elements.get('dialog').open,true);
  assert.deepEqual(JSON.parse(h.memory.get('y29.arashi.archive.v1')),[3]);
 });
 test('blocked browser storage never prevents playing',async t=>{
  t.mock.method(globalThis,'setTimeout',callback=>{queueMicrotask(callback);return 0;});
- const h=harness({},true);await import('../signallock/app.js?controller2');await h.settle();for(const a of ['status','connect','reply','deny','scan:A','verify']){await h.click(a);await h.settle();}
+ t.mock.method(Date,'now',()=>42);const h=harness({},true);await import('../signallock/app.js?controller2');await h.settle();for(const a of ['status','connect','reply','deny','scan:A','verify']){await h.click(a);await h.settle();}
  assert.match(h.elements.get('saveStatus').textContent,/存储不可用/);assert.match(h.elements.get('shards').innerHTML,/1<span>/);
 });
 test('corrupt save resets safely; archive strings cannot inject markup',async t=>{
@@ -140,7 +179,7 @@ test('terminal prints lines and selected characters, blocks overlapping actions 
   await h.click('deny');await h.click('identify');await drain();
   const answers=lines.children.map(x=>x.textContent).filter(x=>x==='> 是我'||x==='> 不是');
   assert.deepEqual(answers,['> 不是']);
-  assert.match(lines.children.at(-1).textContent,/不能切回/);
+  assert.match(lines.children.at(-1).textContent,/你猜他在哪一路/);
  }finally{globalThis.setTimeout=originalTimeout;}
 });
 
@@ -242,6 +281,6 @@ test('one corner key returns one level and restores SYS without changing the gam
  click('system');click('restart');h.command('cancel');expectPage('');
  assert.equal(h.memory.get(key),previous);
  click('system');click('restart');h.command('confirm-restart');await h.settle();expectPage('');
- assert.deepEqual(JSON.parse(h.memory.get(key)).actions,[]);
+ assert.deepEqual(JSON.parse(h.memory.get(key)).actions,['reconnect']);
  click('system');click('closeDialog');expectPage('');
 });

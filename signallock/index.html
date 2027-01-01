@@ -8,7 +8,7 @@
  <title>ARASHI: SIGNAL LOCK / 阿岚：残响频率</title>
  <link rel="preload" href="../assets/fonts/IBMPlexMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
  <link rel="preload" href="../assets/fonts/FusionPixel12px-Mono-SC.woff2" as="font" type="font/woff2" crossorigin>
- <link rel="stylesheet" href="./style.css?v=tube-14">
+ <link rel="stylesheet" href="./style.css?v=tube-15">
 </head>
 <body>
  <svg width="0" height="0" aria-hidden="true" class="optics">
@@ -41,7 +41,13 @@
     </section>
     <dialog id="dialog" class="page" aria-labelledby="dialogTitle">
      <div id="reader" class="paper" tabindex="0">
-      <h2 id="dialogTitle">SYS</h2>
+      <div class="pageTitle">
+       <h2 id="dialogTitle">SYS</h2>
+       <nav id="helpPages" aria-label="说明章节" hidden>
+        <button id="flow" aria-pressed="true">游戏流程</button>
+        <button id="readings" aria-pressed="false">信号读数</button>
+       </nav>
+      </div>
       <nav id="functions" aria-label="终端功能键">
        <button id="help" aria-label="操作说明">HELP</button>
        <button id="sound" aria-label="声音：关" aria-pressed="false">SND OFF</button>
@@ -65,6 +71,6 @@
   </div>
  </main>
  <noscript>需要启用 JavaScript。</noscript>
- <script type="module" src="./app.js?v=tube-14"></script>
+ <script type="module" src="./app.js?v=tube-15"></script>
 </body>
 </html>

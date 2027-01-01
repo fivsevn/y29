@@ -1,11 +1,11 @@
 /* Pure deterministic game model. No network, storage or UI dependencies. */
-export const VERSION = 1;
+export const VERSION = 2;
 export const REPLIES = {reply:'？',identify:'是我',deny:'不是'};
 export const ENDINGS = [
   ['稳定恢复','STABLE RESTORE','记忆已完整。意识结构稳定。','终端没有再要求你证明什么。光标仍在下一行等待。'],
   ['残缺自我','PARTIAL SELF','部分记忆缺失。进程仍在运行。','留下的不是全部。但这一次，没有人替空白补上答案。'],
   ['数据损坏','CORRUPTED SELF','错误达到阈值。身份无法验证。','ARASHI > 我应该是阿岚吧。'],
-  ['过度控制','OVERCONTROL','所有数据均已审查。自主响应被过滤。','ARASHI > 你到底是来救我的，还是来审核我的？'],
+  ['过度控制','OVERCONTROL','终端已接管信号筛选。自主响应被过滤。','ARASHI > 你到底是来救我的，还是来替我说话的？'],
   ['盲目信任','BLIND TRUST','未知节点已获得访问权限。','终端回应了你的每一次接纳。只是，并不是每一次都来自同一个人。'],
   ['零信任','ZERO TRUST','链路安全。可恢复内容不足。','ARASHI > 挺安全的。\nARASHI > 就是没剩多少我。'],
   ['追踪暴露','TRACE LOST','外部追踪已确认。连接已主动切断。','你保住了本次档案。远端最后一次回应，停在传输途中。'],
@@ -45,18 +45,28 @@ const RECORDS = [
  ['光标','光标停在一个没有发出的问号后面。','发送者仍未按下确认。'],
 ];
 function rng(seed){let a=seed>>>0;return()=>{a+=0x6D2B79F5;let t=a;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296;};}
-export function channels(seed,round){
+export function channels(seed,round,version=VERSION){
  const rand=rng(seed+round*997), record=RECORDS[Math.floor(rand()*RECORDS.length)];
  const alt=[null,'remote','unknown','local','relay','unknown','local','relay','unknown','local','local','relay','unknown','local','relay','damaged'][round];
  const packet=(type)=>({type,title:record[0],text:record[1],note:record[2],key:[2,5,9].includes(round)&&type==='remote'?String(round).padStart(2,'0'):null,
    rssi:type==='spoof'?-31:-Math.floor(55+rand()*30),snr:type==='noise'?'1.2':type==='damaged'?'4.8':(8+rand()*8).toFixed(1),
    hops:type==='local'?0:type==='spoof'?19:type==='unknown'?7:2,
    crc:['noise','damaged'].includes(type)?'FAIL':'OK'});
- const items=round===1?[packet('remote')]:[packet('remote'),packet(alt),packet(rand()>.45?'spoof':'noise')];
- if(round>1)for(let i=items.length-1;i>0;i--){let j=Math.floor(rand()*(i+1));[items[i],items[j]]=[items[j],items[i]];}
+ // A saved v1 tutorial already received A before there were three choices.
+ if(version===1&&round===1)return [{...packet('remote'),id:'A'}];
+ const items=[packet('remote'),packet(alt),packet(rand()>.45?'spoof':'noise')];
+ for(let i=items.length-1;i>0;i--){let j=Math.floor(rand()*(i+1));[items[i],items[j]]=[items[j],items[i]];}
  return items.map((p,i)=>({...p,id:'ABC'[i]}));
 }
-export function fresh(seed=Date.now()){return {version:VERSION,seed:seed>>>0,phase:'boot',round:1,scanned:[],current:null,trace:0,errors:0,sync:0,best:0,recovered:[],locks:0,verifies:0,rejects:0,unknown:0,local:0,relay:0,risks:0,scans:0,ending:null,history:[],logs:[{kind:'boot',text:'> BOOT\n> NODE  ARASHI\n> USER  黎星'}]};}
+export function fresh(seed=Date.now(),returning=false){
+ const logs=returning?[
+  {kind:'boot',text:'> RECONNECT'},
+  {kind:'voice',text:'Y. > 他刚才还在问，你会不会回来。'},
+  {kind:'voice',text:'ARASHI > 我问的是，回来的还是不是你。'},
+  {kind:'muted',text:'RX 01'}
+ ]:[{kind:'boot',text:'> BOOT\n> NODE  ARASHI\n> USER  黎星'}];
+ return {version:VERSION,seed:seed>>>0,returning,phase:returning?'round':'boot',round:1,scanned:[],current:null,trace:0,errors:0,sync:0,best:0,recovered:[],locks:0,verifies:0,rejects:0,unknown:0,local:0,relay:0,risks:0,scans:0,ending:null,history:[],logs};
+}
 const log=(s,text,kind='normal',reveal)=>s.logs.push({text,kind,...(reveal?{reveal}:{})});
 function end(s,id){
  s.phase='ended';s.ending=id;
@@ -65,7 +75,7 @@ function end(s,id){
  log(s,e.text,'voice','type');
 }
 function roundLog(s){
- const rx='RX '+String(s.round).padStart(2,'0')+'/15';
+ const rx='RX '+String(s.round).padStart(2,'0');
  if(s.round===1){
   log(s,rx+'  Y.0529  AUTH ?','muted');
   log(s,'Y. > 黎星，看得到吗？','voice','type');
@@ -83,7 +93,7 @@ export function available(s){
  if(s.phase==='review')return ['next'];
  if(s.phase==='event')return ['protect','clean','bypass'];
  if(s.phase==='final')return ['seal',...(s.recovered.length>=8?['release']:[]),...(hasKeys(s)?['handshake']:[])];
- if(s.phase==='round')return [...channels(s.seed,s.round).filter(p=>!s.scanned.includes(p.id)&&s.scanned.length<2).map(p=>'scan:'+p.id),...(s.current?['lock','verify','discard']:[])];
+ if(s.phase==='round')return [...channels(s.seed,s.round,s.version).filter(p=>!s.scanned.includes(p.id)&&s.scanned.length<2).map(p=>'scan:'+p.id),...(s.current?['lock','verify','discard']:[])];
  return [];
 }
 export function hasKeys(s){return ['02','05','09'].every(k=>s.recovered.some(p=>p.key===k));}
@@ -104,7 +114,8 @@ export function result(s,choice){
 function beginTutorial(s){
  s.phase='round';
  log(s,'Y. > 终端好像登记的是黎星。\nY. > 算了，先用。这里改名字需要本人到场。','voice');
- log(s,'Y. > 试一下，先扫 A。换了信道就不能切回了。','voice');
+ log(s,'Y. > 这台机器撑不了多久了。\nY. > 趁它还亮着，多收几段。','voice');
+ log(s,'Y. > 三路都在响。你猜他在哪一路？','voice');
 }
 export function step(state,action){
  if(!available(state).includes(action))return state;
@@ -128,7 +139,20 @@ export function step(state,action){
   log(s,action==='identify'?'Y. > 嗯。上次你也只回了这两个字。':'Y. > ……那上次回我的是谁？','voice');
   beginTutorial(s);
  }
- else if(action.startsWith('scan:')){const id=action.slice(5),p=channels(s.seed,s.round).find(p=>p.id===id);s.scans++;s.scanned.push(id);s.current=id;if(s.scanned.length>1)s.trace++;log(s,`> CH.${id}\nRSSI ${p.rssi} dBm / SNR +${p.snr} dB\nHOPS ${p.hops} / CRC ${p.crc}`,'accent');log(s,`${describe(p)}\n${p.type==='spoof'?'所有缺失部分都已自动补齐。':p.type==='noise'?'…… / 未识别载波 / ……':p.text}`);if(p.key)log(s,`ID  ${p.key}`,'muted');if(s.round===1)log(s,'Y. > 记得不要什么都接收噢。\nY. > 这次可以试一下锁定。','voice');risk(s,'round');}
+ else if(action.startsWith('scan:')){
+  const id=action.slice(5),p=channels(s.seed,s.round,s.version).find(p=>p.id===id);
+  const switched=!!s.current;
+  s.scans++;s.scanned.push(id);s.current=id;
+  if(switched)s.trace++;
+  const content=p.type==='spoof'?'所有缺失部分都已自动补齐。':p.type==='noise'?'…… / 未识别载波 / ……':p.text;
+  log(s,`> CH.${id}  ${describe(p)}${p.key?'  ID '+p.key:''}`,'accent');
+  log(s,`${content}\nRSSI ${p.rssi} dBm / SNR +${p.snr} dB\nHOPS ${p.hops} / CRC ${p.crc}`,'reading');
+  if(s.round===1&&!s.returning){
+   if(switched)log(s,'Y. > 你换台的时候，那头也听得见。','voice');
+   else log(s,'Y. > 你看那四项读数。能信吗？','voice');
+  }
+  risk(s,'round');
+ }
  else if(action==='cut')end(s,7);
  else if(action==='force'){s.risks++;s.errors++;s.trace=2;s.sync=0;s.phase=s.resume;delete s.resume;log(s,'TRACE 2   ERR +1','danger');if(s.errors>=3)end(s,3);}
  else if(['protect','clean','bypass'].includes(action)){
@@ -144,7 +168,7 @@ export function step(state,action){
  }
  else if(['seal','release','handshake'].includes(action))end(s,result(s,action));
  else{
-  const p=channels(s.seed,s.round).find(p=>p.id===s.current);s.history.push({round:s.round,action,type:p.type,key:p.key});s.phase='review';
+  const p=channels(s.seed,s.round,s.version).find(p=>p.id===s.current);s.history.push({round:s.round,action,type:p.type,key:p.key});s.phase='review';
   if(action==='discard'){s.rejects++;s.sync=0;s.trace=Math.max(0,s.trace-1);log(s,`CH.${p.id}  DROPPED`,'muted');}
   else{
    action==='verify'?s.verifies++:s.locks++;
@@ -153,7 +177,7 @@ export function step(state,action){
     s.sync=0;
     log(s,p.type==='spoof'?'SPOOF BLOCKED':'NOISE BLOCKED','muted');
    }
-   else if(p.type==='noise'){s.errors++;s.sync=0;log(s,'EMPTY   ERR +1','danger');}
+   else if(p.type==='noise'){s.errors++;s.sync=0;log(s,'EMPTY','danger');}
    else{
     s.recovered.push({key:p.key,type:p.type,title:p.title,text:p.text,round:s.round});
     if(['spoof','damaged'].includes(p.type)&&action==='lock'){s.errors++;s.sync=0;log(s,'损坏区段已写入','danger');}
@@ -163,19 +187,21 @@ export function step(state,action){
      log(s,`CH.${p.id}  ${receipt}`,'good');
     }
     if(p.type==='local')s.local++;if(p.type==='relay')s.relay++;if(p.type==='unknown'&&action==='lock'){s.unknown++;s.trace++;log(s,'未知来源已放行','danger');}
-    if(s.round!==1)log(s,p.note,'voice');
+    if(s.round!==1||s.returning)log(s,p.note,'voice');
    }
   }
-  if(s.round===1){
-   log(s,'Y. > 可以不用等它完整。','voice');
+  if(s.round===1&&!s.returning){
+   if(s.errors)log(s,p.type==='spoof'?'Y. > ……谁替他补的？':'Y. > 等等。我这边只有杂音。','voice');
+   else if(action==='discard')log(s,'Y. > 刚才那句话，你还记得吗？\nY. > 记得的话，就还剩一份。','voice');
+   if(action!=='verify')log(s,'Y. > 拿不准的话，好像可以验证。','voice');
+   log(s,'Y. > 可要是验得太多，连他自己说的话都可能被拦下来。','voice');
    if(action==='verify')log(s,'Y. > 说起来，我还没验证过你呢。','voice');
-   if(action==='discard')log(s,'Y. > 刚才那句话，你还记得吗？\nY. > 记得的话，就还剩一份。','voice');
-   if(s.recovered.length){
+   if(s.sync){
     log(s,'> decode 01','accent');
     log(s,'ARASHI > ……黎星？','voice','type');
     log(s,'Y. > ……','voice');
     log(s,'Y. > 关掉这个窗口。','voice','type');
-   }else log(s,'Y. > ……\nY. > 先留着这个空位。','voice');
+   }else if(!s.recovered.length)log(s,'Y. > ……\nY. > 先留着这个空位。','voice');
    log(s,'Y.0529  OFFLINE','muted');
   }
   if(s.errors>=3)end(s,3);else risk(s,'review');
@@ -185,9 +211,13 @@ export function step(state,action){
 export function describe(p){return ({remote:'SRC  REMOTE',local:'SRC  LOCAL',relay:'SRC  RELAY',unknown:'SRC  UNKNOWN',damaged:'RECOVERABLE',spoof:'路径异常',noise:'LOW SNR'})[p.type];}
 // Replay a saved transcript instead of trusting arbitrary persisted counters.
 export function restoreSave(value){
- if(!value||value.version!==VERSION||!Number.isInteger(value.seed)||!Array.isArray(value.actions)||value.actions.length>300)return null;
- let s=fresh(value.seed);
- for(const action of value.actions){
+ if(!value||![1,VERSION].includes(value.version)||!Number.isInteger(value.seed)||!Array.isArray(value.actions)||value.actions.length>300)return null;
+ // Record the starting scene, so unlocking an ending never rewrites an older run.
+ const returning=value.actions[0]==='reconnect';
+ let s=fresh(value.seed,returning);
+ // Migrate unplayed openings, preserve the readings and outcome of an old first scan.
+ if(value.version===1&&!returning&&value.actions.includes('scan:A'))s.version=1;
+ for(const action of value.actions.slice(returning?1:0)){
   // Older saves can reach the first scan without an identity answer. Don't invent one.
   if(action==='scan:A'){
    if(s.phase==='greeting')s=step(s,'reply');

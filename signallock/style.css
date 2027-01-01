@@ -147,6 +147,8 @@ dialog {
 #lines > .boot:first-child { margin-bottom: .6em; color: var(--bright) }
 .voice, .system-note, .good, .pass, h2, h3 { color: var(--bright) }
 #lines > .voice { line-height: 1.7 }
+#lines > .reading, #lines > .reading + .voice, #lines > .reading + .voice + .continuation { line-height: 1.44 }
+#lines > div + .reading:not(.continuation), #lines > .reading + .voice { margin-top: .35em }
 #lines .printing::after {
   content: "";
   display: inline-block;
@@ -187,7 +189,7 @@ button[aria-pressed="true"], button:enabled:active, a:active { color: var(--brig
 }
 #log[data-output="busy"] #controls { display: none }
 #controls { margin-top: .42em }
-.actions, .channels {
+.actions, .channels, .retune {
   display: flex;
   align-items: center;
   font-size: .97em;
@@ -225,7 +227,7 @@ button.danger:enabled::before { border-left-color: var(--warning); filter: drop-
     --shine: none;
   }
 }
-.actions button + button, .channels button + button { margin-left: 1.05em }
+.actions button + button { margin-left: 1.05em }
 .actions button:not(.danger) { color: var(--bright) }
 .actions button:only-child { text-align: left; font-size: 1.04em; min-width: 7em }
 .actions button[data-action="reply"] { font-size: 1.2em }
@@ -239,9 +241,38 @@ button.danger:enabled::before { border-left-color: var(--warning); filter: drop-
   margin: 0;
 }
 .actions small { color: var(--dim); margin-left: auto; font-size: .86em }
-.channels button:disabled { padding-left: 1.15em } /* Match the cursor and its margins. */
-.channels button:disabled[aria-pressed="false"] { color: #747980; text-shadow: 0 0 1px currentColor }
-.channels button[aria-pressed="true"] { text-decoration: underline; text-underline-offset: .25em }
+.actions.decision button, .actions.support button {
+  text-align: left;
+  min-height: 36px;
+  min-width: 6em;
+  font-size: 1em;
+}
+.actions.support button:only-child {
+  color: var(--ink);
+  font-size: .96em;
+  display: flex;
+  align-items: center;
+}
+.retune { gap: 1em; font-size: .88em; color: var(--dim) }
+.retune button { min-width: 4em; min-height: 34px; color: var(--ink); text-align: left }
+.channels { justify-content: space-between }
+.channels button {
+  width: 84px;
+  height: var(--keyHeight);
+  text-align: center;
+  white-space: nowrap;
+}
+.channels .wave {
+  display: block;
+  margin: 1px auto 0;
+  pointer-events: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.25;
+  stroke-linejoin: round;
+  opacity: .86;
+  filter: drop-shadow(0 0 2px #55baff80);
+}
 .corner {
   color: #80adce;
   flex: none;
@@ -260,6 +291,12 @@ button.danger:enabled::before { border-left-color: var(--warning); filter: drop-
 /* System commands are ordinary text on the same screen. */
 h2, h3 { margin: 0 0 .55em; font-size: 1em }
 h3 { margin-top: 1em }
+.pageTitle { display: flex; align-items: baseline; justify-content: space-between }
+#helpPages { display: flex; gap: 1.2em; font-size: .94em }
+#helpPages button { min-height: 32px }
+#helpPages [aria-pressed="true"] { text-decoration: underline; text-underline-offset: .24em }
+#helpPages [aria-pressed="true"]::before { visibility: hidden }
+#dialogBody > dl:only-child { margin: 0; line-height: 1.57 }
 #functions { display: grid; justify-items: start }
 #functions > * { display: flex; align-items: center; min-width: 8em; min-height: var(--menuHeight) }
 #dialogBody { line-height: 1.68; font-size: .94em }
