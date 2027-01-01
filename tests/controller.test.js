@@ -12,7 +12,7 @@ function harness(initial={},fail=false){
  globalThis.localStorage={getItem(k){if(fail)throw Error('Blocked');return memory.get(k)||null;},setItem(k,v){if(fail)throw Error('Quota');memory.set(k,v);}};
  const click=async(action)=>{handlers.click({target:{closest:()=>({dataset:{action},disabled:false})}});await Promise.resolve();};
  const settle=async()=>{for(let i=0;i<3000&&elements.get('log')?.attributes['data-output']==='busy';i++)await Promise.resolve();assert.equal(elements.get('log')?.attributes['data-output'],'idle');};
- return {elements,memory,click,settle,command:command=>handlers.click({target:{closest:()=>({dataset:{command},disabled:false})}})};
+ return {elements,memory,click,settle,escape:(repeat=false)=>handlers.keydown({key:'Escape',repeat,preventDefault(){}}),command:command=>handlers.click({target:{closest:()=>({dataset:{command},disabled:false})}})};
 }
 test('controller starts, handles tutorial, stores transcript and ignores repeat lock',async t=>{
  t.mock.method(globalThis,'setTimeout',callback=>{queueMicrotask(callback);return 0;});
@@ -64,6 +64,12 @@ test('reaching an ending unlocks the archive and reconnect preserves it',async t
  }
  assert.equal(archive.hidden,false);
  assert.deepEqual(JSON.parse(h.memory.get('y29.arashi.archive.v1')),[3]);
+ h.command('archive');
+ assert.equal(h.elements.get('dialogTitle').textContent,'ARCHIVE');
+ assert.equal(h.elements.get('system').hidden,true);
+ h.elements.get('closeDialog').onclick();
+ assert.equal(h.elements.get('dialog').open,false);
+ assert.match(h.elements.get('controls').innerHTML,/data-command="archive"/);
  h.command('restart');await h.settle();
  assert.match(h.elements.get('controls').innerHTML,/data-action="status"/);
  assert.equal(archive.hidden,false);
@@ -192,9 +198,50 @@ test('the same two-line keys page the active buffer without losing a reading pos
  el('down').onclick();assert.equal(reader.scrollTop,60);
  assert.equal(el('down').disabled,true);
  el('closeDialog').onclick();
+ assert.equal(el('dialogTitle').textContent,'SYS');
+ assert.equal(el('session').inert,true);
+ assert.equal(el('system').hidden,true);
+ el('closeDialog').onclick();
  assert.equal(el('session').inert,false);
  assert.equal(log.scrollTop,276);
  el('down').onclick();assert.equal(log.scrollTop,318);
  el('down').onclick();assert.equal(log.scrollTop,360);
  assert.equal(el('down').disabled,true);
+});
+
+test('one corner key returns one level and restores SYS without changing the game',async t=>{
+ t.mock.method(globalThis,'setTimeout',fn=>{queueMicrotask(fn);return 0;});
+ const key='y29.arashi.session.v1';
+ const h=harness({[key]:JSON.stringify({version:1,seed:42,actions:['status']}),'y29.arashi.archive.v1':'[3]'});
+ await import('../signallock/app.js?back-level');await h.settle();
+ const el=id=>h.elements.get(id),click=id=>el(id).onclick();
+ const previous=h.memory.get(key);
+ const expectPage=title=>{
+  assert.equal(el('dialog').open,!!title);
+  assert.equal(el('session').inert,!!title);
+  assert.equal(el('system').hidden,!!title);
+  assert.equal(el('closeDialog').hidden,!title);
+  if(title){
+   assert.equal(el('dialogTitle').textContent,title);
+   assert.equal(el('functions').hidden,title!=='SYS');
+  }
+ };
+ for(const [item,title,offset] of [['help','HELP',0],['archive','ARCHIVE',20],['restart','RESET',40]]){
+  click('system');expectPage('SYS');
+  el('reader').scrollTop=offset;
+  click(item);expectPage(title);
+  assert.equal(el('reader').scrollTop,0);
+  click('closeDialog');expectPage('SYS');
+  assert.equal(el('reader').scrollTop,offset);
+  click('closeDialog');expectPage('');
+  assert.equal(h.memory.get(key),previous);
+ }
+ click('system');click('help');h.escape();expectPage('SYS');
+ h.escape(true);expectPage('SYS');
+ h.escape();expectPage('');
+ click('system');click('restart');h.command('cancel');expectPage('');
+ assert.equal(h.memory.get(key),previous);
+ click('system');click('restart');h.command('confirm-restart');await h.settle();expectPage('');
+ assert.deepEqual(JSON.parse(h.memory.get(key)).actions,[]);
+ click('system');click('closeDialog');expectPage('');
 });

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { glassBlur, glassSurface, pulseCursor } from '../signallock/display.js';
+import { glassBlur, glassSurface, pulseCursor, portrait, portraitScale } from '../signallock/display.js';
 
 test('the glass stays soft on both standard and high-density displays', () => {
   assert.equal(glassBlur(1), 0.84);
@@ -61,4 +61,19 @@ test('forward text placement inverts the pixel map to within the original line g
       assert.ok(Math.abs(ink.x-x)<.4 && Math.abs(ink.y-y)<.1);
     }
   }
+});
+
+test('phones, rotated phones, desktop and constrained hosts scale the same face', () => {
+  const {w,h}=portrait;
+  assert.ok(w<h);
+  for (const [width,height] of [[320,568],[375,812],[390,644],[844,390],[768,1024],[1440,900],[1920,1080],[640,220]]) {
+    for (const gap of [0,64]) {
+      const scale=portraitScale(width,height,width-gap,height-gap);
+      assert.ok(scale>0);
+      assert.ok(w*scale<=width-gap+1e-7 && h*scale<=height-gap+1e-7);
+      assert.ok(w*scale<=360 && w*scale<h*scale);
+    }
+  }
+  assert.equal(portraitScale(1440,900),portraitScale(900,1440));
+  assert.equal(portraitScale(390,644),portraitScale(390,844));
 });

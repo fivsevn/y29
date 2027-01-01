@@ -1,5 +1,5 @@
 import {VERSION,REPLIES,ENDINGS,fresh,step,available,restoreSave} from './engine.js?v=tube-8';
-import {glassBlur,glassSurface,pulseCursor} from './display.js?v=tube-11';
+import {glassBlur,glassSurface,pulseCursor,portrait,portraitScale} from './display.js?v=tube-13';
 const $=id=>document.getElementById(id), SAVE='y29.arashi.session.v1', ARCHIVE='y29.arashi.archive.v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let storageOK=true;
@@ -182,23 +182,33 @@ function showRows(menu){
 }
 // Every command stays inside the same tube. Both pages occupy one grid
 // cell so reading a file never changes the layout or scrollback underneath.
-function show(title,body=''){
+// A file opened from SYS returns to its menu position. An archive opened
+// directly from an ending has no intervening menu (null, distinct from 0).
+let menuOffset=null;
+function show(title,body='',restore=null){
  finishRows();
  const menu=title==='SYS';
+ menuOffset=panel.open&&!$('functions').hidden?reader.scrollTop:null;
  $('dialogTitle').textContent=title;
  $('functions').hidden=!menu;
- $('system').hidden=menu;
+ $('system').hidden=true;
  $('closeDialog').hidden=false;
  $('dialogBody').innerHTML=body;
  session.inert=true;
  panel.open=true;
- reader.scrollTop=0;
+ reader.scrollTop=restore??0;
  reader.focus?.({preventScroll:true});
- showRows(menu);
+ if(restore===null)showRows(menu);
  updateKeys();
+}
+function back(){
+ if(!panel.open)return;
+ if(menuOffset!==null)show('SYS','',menuOffset);
+ else resume();
 }
 function resume(){
  finishRows();
+ menuOffset=null;
  panel.open=false;
  session.inert=false;
  $('system').hidden=false;
@@ -233,7 +243,11 @@ document.addEventListener('click',e=>{
  }
 });
 document.addEventListener('keydown',e=>{
- if(e.key==='Escape'&&panel.open)resume();
+ if(e.key==='Escape'&&panel.open){
+  e.preventDefault();
+  if(!e.repeat)back();
+  return;
+ }
  if(e.ctrlKey||e.altKey||e.metaKey||e.shiftKey)return;
  const delta={ArrowUp:-1,PageUp:-1,ArrowDown:1,PageDown:1}[e.key];
  if(delta){e.preventDefault();turnPage(delta);}
@@ -261,7 +275,7 @@ $('system').onclick=()=>show('SYS');
 $('help').onclick=()=>show('HELP',initialHelp);
 $('archive').onclick=archive;
 $('restart').onclick=restart;
-$('closeDialog').onclick=resume;
+$('closeDialog').onclick=back;
 $('sound').onclick=()=>{soundOn=!soundOn;soundLabel();$('sound').setAttribute('aria-pressed',String(soundOn));beep();};
 // Keep a single clock for all visible choices. Typing, scrolling and the
 // cursor itself never update the optics or start a new CSS animation.
@@ -285,6 +299,24 @@ function watchChoices(){
  document.addEventListener('visibilitychange',update);
  reduced.addEventListener?.('change',()=>{active=undefined;update();});
  update();
+}
+
+// Observe the usable area, including safe-area changes on rotation.
+// Scaling the outer face keeps the SVG map and hit targets together.
+function placeTerminal(){
+ const frame=$('screen').parentElement,host=document.body;
+ const {bleed,...dimensions}=portrait;
+ for(const [name,px] of Object.entries(dimensions))frame.style.setProperty('--'+name,px+'px');
+ frame.style.setProperty('--bleed',bleed*100+'%');
+ function fit(){
+  const style=getComputedStyle(host);
+  const width=host.clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight);
+  const height=host.clientHeight-parseFloat(style.paddingTop)-parseFloat(style.paddingBottom);
+  frame.style.setProperty('--scale',String(portraitScale(width,height)));
+ }
+ fit();
+ if(window.ResizeObserver)new ResizeObserver(fit).observe(host);
+ else window.addEventListener('resize',fit);
 }
 
 // A fixed displacement field for the whole face, including the soft keys.
@@ -334,6 +366,7 @@ async function powerOn(){
  if(!$('screen').style)return startTerminal();
  let deadline;
  try{
+  placeTerminal();
   fitGlass();
   const ready=Promise.allSettled([document.fonts?.load('14px Plex','BOOT'),document.fonts?.load('14px Fusion','黎星')])
    .then(()=>document.fonts?.ready);
