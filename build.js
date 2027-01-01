@@ -14,7 +14,7 @@ await rm(output, { recursive: true, force: true });
 // documents stay in the repository. Add new game modules to this list.
 const runtimeFiles = [
   'index.html', 'style.css', '.nojekyll',
-  'signallock/index.html', 'signallock/style.css', 'signallock/app.js', 'signallock/engine.js', 'signallock/display.js',
+  'signallock/index.html', 'signallock/style.css', 'signallock/app.js', 'signallock/engine.js', 'signallock/display.js', 'signallock/cues.js',
   'mobileutopia/index.html', 'mobileutopia/style.css', 'mobileutopia/engine.js', 'mobileutopia/app.js',
   'training/index.html', 'training/style.css', 'training/game.js', 'training/content.js',
   'training/narrative.js', 'training/expansion.js', 'training/variety.js',
@@ -47,8 +47,8 @@ await cp(join(root, 'assets'), join(output, 'assets'), { recursive: true });
 
 // Keep the downloadable SIGNAL LOCK preview usable as one HTML file, even
 // when it is moved away from dist/assets or opened without a local server.
-const [html, css, engine, display, app] = await Promise.all([
-  'signallock/index.html', 'signallock/style.css', 'signallock/engine.js', 'signallock/display.js', 'signallock/app.js'
+const [html, css, engine, display, cues, app] = await Promise.all([
+  'signallock/index.html', 'signallock/style.css', 'signallock/engine.js', 'signallock/display.js', 'signallock/cues.js', 'signallock/app.js'
 ].map(path => readFile(join(root, path), 'utf8')));
 let inlineCSS = css;
 for (const font of ['IBMPlexMono-Regular.woff2', 'FusionPixel12px-Mono-SC.woff2']) {
@@ -59,7 +59,7 @@ const escapeHTML = text => text.replace(/[&<>]/g, character => ({ '&': '&amp;', 
 const licenses = await Promise.all(['IBMPlex-OFL.txt', 'FusionPixel-OFL.txt'].map(async name =>
   name + '\n' + await readFile(join(root, 'assets/fonts', name), 'utf8')
 ));
-const combined = [engine,display].map(source=>source.replace(/^export /gm, '')).join('\n') + '\n' + app.replace(/^import .*?;\n/gm, '');
+const combined = [engine,display,cues].map(source=>source.replace(/^export /gm, '')).join('\n') + '\n' + app.replace(/^import .*?;\n/gm, '');
 const standalone = html
   .replace(/<link\b(?=[^>]*\brel="preload")(?=[^>]*\bas="font")[^>]*>/g, '')
   .replace(/<link rel="stylesheet" href="\.\/style\.css(?:\?[^"]*)?">/, () => '<style>' + inlineCSS + '</style>')

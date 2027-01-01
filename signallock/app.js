@@ -1,5 +1,6 @@
 import {REPLIES,ENDINGS,fresh,step,available,restoreSave} from './engine.js?v=tube-20';
 import {glassBlur,glassSurface,pulseCursor,portrait,portraitScale,channelTrace} from './display.js?v=tube-19';
+import {cueSamples} from './cues.js?v=tube-21';
 const $=id=>document.getElementById(id), SAVE='y29.arashi.session.v1', ARCHIVE='y29.arashi.archive.v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let storageOK=true;
@@ -16,23 +17,41 @@ const restored=!!s&&!(discovered.length&&!actions.length);
 if(!restored)newRun();
 let audio=null,soundOn=false;
 function soundLabel(state=soundOn?'ON':'OFF'){$('sound').textContent=`SND ${state}`;$('sound').setAttribute('aria-label',state==='ON'?'声音：开':state==='OFF'?'声音：关':'声音不可用');}
-function beep(){if(!soundOn)return;try{audio??=new (window.AudioContext||window.webkitAudioContext)();audio.resume().catch(()=>{});const o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.value=s.phase==='ended'?420:760;g.gain.setValueAtTime(.025,audio.currentTime);g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+.075);o.connect(g).connect(audio.destination);o.start();o.stop(audio.currentTime+.08);}catch{soundOn=false;soundLabel('N/A');$('sound').setAttribute('aria-pressed','false');}}
-// A short burst only at the missing word, never while reading the saved log.
-function radioStatic(){
- if(!soundOn||!audio||panel.open)return;
+// A single radio. A new command interrupts the sweep rather than mixing over it.
+let playing=null;
+const buffers=new Map();
+function stopSound(){
+ if(playing){
+  try{playing.stop();}catch{/* Already finished. */}
+  playing=null;
+ }
+}
+function beep(name='key'){
+ if(!soundOn||document.hidden)return;
  try{
-  const time=audio.currentTime,length=.34;
-  const buffer=audio.createBuffer(1,Math.floor(audio.sampleRate*length),audio.sampleRate);
-  const samples=buffer.getChannelData(0);
-  for(let i=0;i<samples.length;i++)samples[i]=Math.random()*2-1;
-  const source=audio.createBufferSource(),band=audio.createBiquadFilter(),gain=audio.createGain();
-  source.buffer=buffer;band.type='bandpass';band.frequency.value=1740;band.Q.value=.83;
-  gain.gain.setValueAtTime(0,time);
-  gain.gain.linearRampToValueAtTime(.045,time+.023);
-  gain.gain.linearRampToValueAtTime(.028,time+.23);
-  gain.gain.linearRampToValueAtTime(0,time+length);
-  source.connect(band).connect(gain).connect(audio.destination);source.start();
- }catch{ /* The visible dropout is also the silent fallback. */ }
+  audio??=new (window.AudioContext||window.webkitAudioContext)();
+  if(audio.state!=='running')audio.resume().catch(()=>{});
+  stopSound();
+  if(!buffers.has(name)){
+   const rate=24000,samples=cueSamples(name,rate);
+   const buffer=audio.createBuffer(1,samples.length,rate);
+   buffer.getChannelData(0).set(samples);
+   buffers.set(name,buffer);
+  }
+  const node=audio.createBufferSource();
+  node.buffer=buffers.get(name);node.connect(audio.destination);
+  node.onended=()=>{if(playing===node)playing=null;};
+  playing=node;node.start();
+ }catch{soundOn=false;stopSound();soundLabel('N/A');$('sound').setAttribute('aria-pressed','false');}
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stopSound();});
+function actionCue(action,previous){
+ if(action==='status')return 'boot';
+ if(action==='connect')return 'connect';
+ if(action.startsWith('scan:'))return previous.current?'retune':'receive';
+ if(action==='lock'||action==='verify'||action==='discard')return action;
+ if(action==='clean'||action==='protect')return 'verify';
+ return 'key';
 }
 function persist(){write(SAVE,{version:s.version,seed:s.seed,actions});if(s.ending&&!discovered.includes(s.ending)){discovered.push(s.ending);write(ARCHIVE,discovered);}}
 const labels={
@@ -51,7 +70,7 @@ function button(action){
 const divisions=Array.from({length:11},(_,i)=>`M${2+22*i} 4v1.5m0 6.5v6m0 6.5v1.5`).join('');
 function channelWave(id,round){
  const points=channelTrace(id,round).map((sample,i)=>(2+i/2)+','+(15-sample*13).toFixed(1)).join(' ');
- return `<svg class="wave" aria-hidden="true" width="224" height="30" viewBox="0 0 224 30"><path class="divisions" d="${divisions}"/><polyline points="${points}"/></svg>`;
+ return `<svg class="wave" aria-hidden="true" width="224" height="30" viewBox="0 0 224 30"><path class="divisions" d="${divisions}"/><polyline points="${points}" class="trace"/><polyline points="${points}" class="afterglow"/><polyline points="${points}" class="beam"/></svg>`;
 }
 function render(){
  transcript.classList.toggle('first-scan',s.phase==='round'&&!s.returning&&s.round===1&&s.scanned.length===1);
@@ -101,6 +120,7 @@ function updateKeys(){
  $('down').disabled=view.scrollTop>=end-1;
 }
 function turnPage(direction){
+ beep('page');
  finishRows();
  const view=currentPage();
  const distance=2*parseFloat(getComputedStyle(view).lineHeight);
@@ -180,7 +200,7 @@ async function output(entries,myEpoch){
      if(myEpoch!==epoch)return;
      printed+=char;writeText(div,printed);
      scrollOutput();
-     if(char==='[杂音]'){radioStatic();await pause(380);continue;}
+     if(char==='[杂音]'){if(!panel.open)beep('static');await pause(380);continue;}
      const delay=voice||deliberate?68:[45,75,40,90,55,60][tick++%6];
      await pause(/[，。！？]/.test(char)?delay+115:delay);
     }
@@ -190,7 +210,7 @@ async function output(entries,myEpoch){
   }
  }
 }
-async function present(entries,echo){
+async function present(entries,echo,alert=false){
  // Keep the last line still when the channel keys disappear. The next
  // packet writes into the vacated rows before scrolling the buffer up.
  const lines=$('lines'),keys=$('controls');
@@ -201,18 +221,25 @@ async function present(entries,echo){
   addLine({kind:'muted',text:'> '+echo});
   await pause(330);
  }
+ if(myEpoch!==epoch)return;
+ if(!panel.open&&alert)beep('alert');
  await output(entries,myEpoch);
  if(myEpoch!==epoch)return;
  if(lines.style)lines.style.minHeight='';
  busy=false;$('log').setAttribute('data-output','idle');render();scrollOutput();$('announcement').textContent=entries.at(-1)?.text||'';
+ if(panel.open)return;
+ if(s.phase==='round'&&!s.current)beep('scan');
+ else if(s.phase==='ended')beep('end');
+ else if(s.phase==='event'||s.phase==='final'||s.phase==='greeting')beep('request');
 }
 async function perform(action){
  if(busy||!available(s).includes(action))return;
  follow=true;
  const before=s.logs.length;
- s=step(s,action);actions.push(action);persist();beep();
+ const previous=s;
+ s=step(s,action);actions.push(action);persist();beep(actionCue(action,previous));
  // Spoken replies are already in the transcript, including after a reload.
- await present(s.logs.slice(before),REPLIES[action]?null:labels[action]);
+ await present(s.logs.slice(before),REPLIES[action]?null:labels[action],s.phase==='risk'||s.errors>previous.errors);
 }
 
 // Reveal only the visible rows. Paging, closing, or switching commands
@@ -247,6 +274,7 @@ function showRows(menu){
 // directly from an ending has no intervening menu (null, distinct from 0).
 let menuOffset=null;
 function show(title,body='',restore=null){
+ beep('menu');
  finishRows();
  const menu=title==='SYS';
  menuOffset=panel.open&&!$('functions').hidden?reader.scrollTop:null;
@@ -269,6 +297,7 @@ function back(){
  else resume();
 }
 function resume(){
+ beep('menu');
  finishRows();
  menuOffset=null;
  panel.open=false;
@@ -291,6 +320,7 @@ function restart(){
 }
 function reset(){
  if(panel.open)resume();
+ beep('boot');
  epoch++;busy=false;newRun();follow=true;
  $('lines').replaceChildren();persist();present(s.logs);
 }
@@ -305,6 +335,7 @@ document.addEventListener('click',e=>{
   case 'confirm-restart':reset();break;
  }
 });
+$('dialogBody').addEventListener?.('click',e=>{if(e.target.closest('summary'))beep('page');});
 document.addEventListener('keydown',e=>{
  if(e.key==='Escape'&&panel.open){
   e.preventDefault();
@@ -342,6 +373,7 @@ function helpPage(section){
  for(const id of Object.keys(helpSections))$(id).setAttribute('aria-pressed',String(id===section));
  const body=helpSections[section]();
  if(!panel.open||$('dialogTitle').textContent!=='HELP')return show('HELP',body);
+ beep('page');
  // Switching sections stays at the same menu depth.
  finishRows();
  $('dialogBody').innerHTML=body;
@@ -354,7 +386,7 @@ for(const id of Object.keys(helpSections))$(id).onclick=()=>helpPage(id);
 $('archive').onclick=archive;
 $('restart').onclick=restart;
 $('closeDialog').onclick=back;
-$('sound').onclick=()=>{soundOn=!soundOn;soundLabel();$('sound').setAttribute('aria-pressed',String(soundOn));beep();};
+$('sound').onclick=()=>{soundOn=!soundOn;soundLabel();$('sound').setAttribute('aria-pressed',String(soundOn));if(soundOn)beep('boot');else stopSound();};
 // Keep a single clock for all visible choices. Typing, scrolling and the
 // cursor itself never update the optics or start a new CSS animation.
 function watchChoices(){

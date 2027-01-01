@@ -306,3 +306,33 @@ test('one corner key returns one level and restores SYS without changing the gam
  assert.deepEqual(JSON.parse(h.memory.get(key)).actions,['reconnect']);
  click('system');click('closeDialog');expectPage('');
 });
+
+test('the receiver is silent by default and a channel interrupts its tuning sweep',async t=>{
+ t.mock.method(globalThis,'setTimeout',fn=>{queueMicrotask(fn);return 0;});
+ const h=harness({'y29.arashi.session.v1':JSON.stringify({version:3,seed:42,actions:['status','connect','reply']})});
+ const playback=[];
+ window.AudioContext=class {
+  state='running';
+  createBuffer(channels,length,rate){
+   const samples=new Float32Array(length);
+   return {duration:length/rate,getChannelData:()=>samples};
+  }
+  createBufferSource(){
+   return {connect(){},start(){playback.push(this.buffer.duration);},stop(){playback.push('stop');}};
+  }
+ };
+ await import('../signallock/app.js?receiver');await h.settle();
+ const tap=id=>h.elements.get(id).onclick();
+ tap('system');assert.deepEqual(playback,[]);
+ tap('sound');tap('closeDialog');
+ await h.click('identify');await h.settle();
+ assert.equal(playback.at(-1),1.86);
+ await h.click('scan:B');await h.settle();
+ assert.deepEqual(playback.slice(-2),['stop',.28]);
+ await h.click('scan:C');await h.settle();
+ assert.deepEqual(playback.slice(-4),['stop',.45,'stop',.34]);
+ tap('system');tap('sound');assert.equal(playback.at(-1),'stop');
+ const muted=playback.length;tap('closeDialog');
+ await h.click('lock');await h.settle();
+ assert.equal(playback.length,muted);
+});

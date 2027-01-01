@@ -313,6 +313,30 @@ button.danger:enabled::before { border-left-color: var(--warning); filter: drop-
   opacity: .9;
   filter: drop-shadow(0 0 1.7px #62baff85);
 }
+/* Sweep in time, not by path length. A spike must not slow the timebase.
+   Only the newest samples fluoresce. The graticule never moves. */
+.wave .afterglow, .wave .beam { opacity: 0 }
+.wave .afterglow { stroke: #aee9ff; stroke-width: 1.2 }
+.wave .beam { stroke: #edfbff; stroke-width: 1.9; filter: drop-shadow(0 0 2px #72d7ff) }
+#log[data-output="idle"] .wave polyline {
+  animation: trace-in 1.5s linear var(--sweep-delay, 0ms) backwards;
+}
+#log[data-output="idle"] .wave .afterglow { animation-name: trace-tail }
+#log[data-output="idle"] .wave .beam { animation-name: trace-beam }
+.channels button:nth-child(2) { --sweep-delay: 180ms }
+.channels button:nth-child(3) { --sweep-delay: 360ms }
+@keyframes trace-in {
+  from { clip-path: inset(0 100% 0 0) }
+  to { clip-path: inset(0 0% 0 0) }
+}
+@keyframes trace-tail {
+  from { clip-path: inset(0 100% 0 -15px); opacity: .64 }
+  to { clip-path: inset(0 0% 0 calc(100% - 15px)); opacity: .64 }
+}
+@keyframes trace-beam {
+  from { clip-path: inset(0 100% 0 -3px); opacity: 1 }
+  to { clip-path: inset(0 0% 0 calc(100% - 3px)); opacity: 1 }
+}
 .corner {
   color: #80adce;
   flex: none;
